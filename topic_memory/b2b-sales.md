@@ -1,22 +1,24 @@
 # Topic Memory: B2B & Sales
-_Last updated: 2026-11-02_
+_Last updated: 2026-11-30_
 
 ## Established findings
-- Trust and credibility perceptions carry B2B relationships; dishonesty and inauthenticity are punished harder than concrete service failure (W7172448511, 2026-08; W7203828784, 2026-08; W7215060027, 2026-10).
-- Relational investment beats formal control where control polices effort (W7208824278, W7211996947, 2026-09) — but formal structure works when it reallocates managerial attention rather than monitoring it (W7224013661, 2026-10).
-- Digital capability is a conversion condition for relational and knowledge assets, not a separate budget line (W7203649054, 2026-08; W7223260194, 2026-10).
-- Employee and partner advocacy rarely converts downstream: identification drives goal-setting but activity volume barely moves performance, and governance can destroy the authenticity being purchased (W7213979081, 2026-09; W7221433026, 2026-10).
+- Trust and credibility carry B2B relationships, but relational strength converts only where data and digital capability exist (W7203649054, 2026-08; W7223260194, 2026-10; W7237352284, 2026-11).
+- Incentive and plan design, not managerial intent, drives who gets coached and who leaves: manager bonus structure redirects coaching (W7224013661, 2026-10); repeated narrow quota misses predict turnover, strongest under high variable pay (W7225398155, 2026-11).
+- Formal control is a calibration question, not a binary: control backfires when it polices effort, works when it reallocates attention, and delegated pricing authority follows an inverted-U (W7211996947/W7208824278, 2026-09; W7224013661, 2026-10; W7225753791, 2026-11).
+- Professionals judge AI tools by output credibility and discretion, not speed or novelty; security is the referral-killing objection (W7221006513, 2026-10; W7240025353, 2026-11).
+- Advocacy and influencer programs rarely convert downstream, and governance can destroy the authenticity purchased (W7213979081, 2026-09; W7221433026, 2026-10); B2B social adoption itself runs on usefulness, social influence and facilitating conditions (W7227710439, 2026-11).
 
 ## Emerging threads
-- Credibility is manufactured rather than demonstrated — metric legitimation via packaging and third-party validation (W7214656266, 2026-09), disclosure managed by sequencing rather than falsehood (W7224954966, 2026-10).
-- Buyer-side meaning-making: committees settle at "interpretive sufficiency," and seller artifacts like references anchor interpretation (W7224794580, 2026-10; W7212796904, 2026-09). Needs quantitative follow-up.
-- Sales-workforce capability as the live variable: AI discretion and data-handling gaps (W7221006513), immersive-training abandonment for socio-emotional reasons (W7222981886), late-career inclusion converting only via learning orientation (W7222645606), frontline resistance to DEI programs (W7221916353) — all 2026-10, all small-sample.
-- Behavioral call data arrives: acoustic delivery roughly equals semantic content in predicting call outcomes (W7224407372, 2026-10). Watch for replication outside Finland and for implications for conversation-intelligence vendors.
-- ESG as relational and political rather than a disclosure problem (W7213538226, W7214672998, 2026-09) — dormant this run, worth re-checking.
-- Methodological caution: most B2B work remains cross-sectional, self-report and single-country. Strongest pitches come from matched dyads, quasi-experiments, time-lagged designs and call recordings.
+- Performance metrics mislead at the extremes: recent complex wins depress the next conversion via after-sales workload (W7237257225, 2026-11), and near-misses are invisible retention risk (W7225398155). Watch for replication outside solution selling.
+- Dormancy and recovery as managed states — supplier "sleeping"/"reactivation" phases (W7225128258) and ad hoc customer win-back triage (W7221544573), both 2026-11, both qualitative and unvalidated.
+- Buyer-side meaning-making plus the matching seller capability: committees settle at "interpretive sufficiency" (W7224794580, 2026-10); political skill pays off most in complex multi-stakeholder deals (W7221608483, 2026-10). Still needs quantitative buyer-side work.
+- Credibility as constructed rather than demonstrated — metric legitimation (W7214656266, 2026-09), disclosure managed by sequencing (W7224954966, 2026-10).
+- Behavioral call data: acoustic delivery roughly equals semantic content in predicting outcomes (W7224407372, 2026-10). Watch for replication outside Finland.
+- Methodological caution: this run was heavy on cross-sectional self-report, fsQCA and small qualitative samples; the two top-journal studies (W7237257225, W7225398155) carry the strongest designs and should anchor pitches.
 
 ## Feature ideas already pitched
-- 2026-09-21: "The control reflex backfires" — monitoring, contract tightening, hard-closing (W7211996947, W7208824278, W7172448511, W7203901346). HBR, MIT SMR, Marketing Week, Fast Company.
-- 2026-10-05: "The machinery of credibility" — buyers reward constructed legitimacy over demonstrated performance (W7215060027, W7214656266, W7203828784, W7214672998, W7213979081, W7212796904). Marketing Week, Digiday, MIT SMR, Raconteur.
-- 2026-11-02: "The economics of sales capability" — enablement, AI, immersive training and inclusion spend aimed at the wrong things (W7224407372, W7224013661, W7221006513, W7222981886, W7222645606). HBR, Marketing Brew, Business Insider, Sales & Marketing Management.
-- Held for a future run: "data beats gut in B2B" (W7204437044, W7203901346, W7204571119, W7204660594); buyer-side decision-making feature if W7224794580 gains quantitative company.
+- 2026-09-21: "The control reflex backfires" (W7211996947, W7208824278, W7172448511, W7203901346). HBR, MIT SMR, Marketing Week, Fast Company.
+- 2026-10-05: "The machinery of credibility" (W7215060027, W7214656266, W7203828784, W7213979081, W7212796904). Marketing Week, Digiday, MIT SMR, Raconteur.
+- 2026-11-02: "The economics of sales capability" (W7224407372, W7224013661, W7221006513, W7222981886, W7222645606). HBR, Marketing Brew, Business Insider, Sales & Marketing Management.
+- 2026-11-30: "What quota attainment actually predicts" — sales metrics mislead where managers act on them (W7237257225, W7225398155, W7221608483, W7225753791). MIT SMR, Fortune, Inc., Marketing Week.
+- Held for a future run: "the second-chance pipeline" — dormant suppliers and lapsed-customer reactivation (W7225128258, W7221544573), pending a quantitative or outcome-tested companion study; "data beats gut in B2B" (W7204437044, W7203901346, W7204571119, W7204660594).

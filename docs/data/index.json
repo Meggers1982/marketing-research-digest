@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 48,
+  "run_count": 49,
   "topics": [
     "advertising",
     "ai & marketing technology",
@@ -17,6 +17,16 @@
     "sustainability & ethical consumption"
   ],
   "runs": [
+    {
+      "id": "marketing-research-digest-b2b-sales-2026-11-30",
+      "title": "Marketing Research Digest — B2B & Sales — 2026-11-30",
+      "topic": "b2b & sales",
+      "run_date": "2026-11-30",
+      "study_count": 9,
+      "total_issues": "8 (8 Minor, 0 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 87
+    },
     {
       "id": "marketing-research-digest-money-spending-2026-11-15",
       "title": "Marketing Research Digest — Money & Spending — 2026-11-15",
