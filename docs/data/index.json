@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 49,
+  "run_count": 50,
   "topics": [
     "advertising",
     "ai & marketing technology",
@@ -17,6 +17,16 @@
     "sustainability & ethical consumption"
   ],
   "runs": [
+    {
+      "id": "marketing-research-digest-consumer-psychology-2026-12-03",
+      "title": "Marketing Research Digest — Consumer Psychology — 2026-12-03",
+      "topic": "consumer psychology",
+      "run_date": "2026-12-03",
+      "study_count": 19,
+      "total_issues": "20 (13 Minor, 6 Moderate, 1 Major)",
+      "lead_count": 0,
+      "top_score": 93
+    },
     {
       "id": "marketing-research-digest-b2b-sales-2026-11-30",
       "title": "Marketing Research Digest — B2B & Sales — 2026-11-30",

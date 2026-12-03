@@ -1,0 +1,644 @@
+{
+  "schema": 1,
+  "model": "claude-opus-5",
+  "run_date": "2026-12-03",
+  "days_back": 60,
+  "window_from": "2026-10-04",
+  "window_to": "2026-12-03",
+  "focus": "Consumer Psychology",
+  "topic": "consumer psychology",
+  "query": "(consumer OR consumers OR shopper OR customer) AND (emotion OR identity OR \"decision making\" OR choice OR motivation OR \"self-control\" OR nostalgia OR happiness OR \"social comparison\" OR loneliness OR status)",
+  "journals_searched": 177,
+  "journals_not_indexed": [
+    "Journal of Consumer Satisfaction, Dissatisfaction and Complaining Behavior",
+    "Journal of Services Research",
+    "Journal of Selling",
+    "Journal of Empirical Generalisations in Marketing Science",
+    "Journal of Public Relations Education",
+    "Asian Journal of Marketing (SING)",
+    "Journal of Marketing Trends",
+    "Admap",
+    "Kantar Perspectives / BrandZ",
+    "Marketing Science Institute Working Paper Series",
+    "Nielsen / NIQ Insights",
+    "Think with Google"
+  ],
+  "screening": {
+    "found": 356,
+    "not_research": 4,
+    "no_abstract": 63,
+    "off_topic": 0,
+    "already_covered": 89,
+    "over_journal_cap": 27,
+    "over_cap": 133,
+    "sent": 40
+  },
+  "primary_audience": "marketers and brand leaders",
+  "secondary_audience": "general readers and consumers",
+  "studies": [
+    {
+      "work_id": "W7241669082",
+      "headline": "Lonely shoppers buy on impulse — and then ruminate about it",
+      "the_study": "Across three online experiments that manipulated momentary (state) loneliness and used a simulated online shopping task, researchers tested both whether lonely consumers buy more impulsively and what happens afterward. Studies 1 and 2 found that state-lonely participants bought more impulsively than non-lonely participants, with Study 2 providing behavioral evidence from the shopping task. But Study 3, using shopping-task-specific measures, found no such difference — and the post-purchase picture was mixed: impulse buying was linked to both self-repair and regret, with rumination tied to both outcomes and post-purchase emotional dissonance tied only to regret.",
+      "why_it_matters": "Compensatory shopping is often treated as either harmless self-soothing or pure self-harm; this evidence suggests it is genuinely both at once, which complicates how brands and regulators should think about emotionally triggered purchasing.",
+      "story_angle_primary": "Brands that lean into \"treat yourself\" messaging during emotionally low moments may be buying short-term conversion at the cost of regret-driven returns and churn — worth testing post-purchase reassurance flows, easier returns, or cooling-off nudges against straightforward urgency tactics to see which produces better lifetime value.",
+      "story_angle_secondary": "For consumers, the honest version is that the lonely-night shopping spree can genuinely make you feel a bit better about yourself and leave you regretting it — and the thing that drives both is replaying the purchase in your head afterward.",
+      "caveats": "Online panel experiments with a simulated shopping task rather than real money; one study failed to replicate the core loneliness-to-impulse-buying effect once task-specific measures were used; short time horizon for measuring regret.",
+      "journal": "Psychology and Marketing",
+      "published": "2026-11-30",
+      "doi": "10.1002/mar.70315",
+      "paper_title": "Lonely Hearts, Shopping Carts: Psychological Linkages Among State Loneliness, Impulse Buying, and Consumer Outcomes",
+      "source_id": "S102896891"
+    },
+    {
+      "work_id": "W7240214446",
+      "headline": "People who have moved house a lot want products that tell them who they are",
+      "the_study": "One correlational study plus three experiments tested how residential mobility — how often someone has moved home — shapes appetite for identity-based consumption. The researchers found that mobility increases preference for identity-expressive products, and that the mechanism is reduced self-concept clarity: moving around blurs people's sense of who they are, and identity-laden purchases help restore coherence. Crucially, the effect was stronger for physical products and attenuated for digital ones.",
+      "why_it_matters": "It identifies a life-stage trigger — relocation — that predictably raises demand for identity-signaling goods, and explains why a tangible object does a job a download cannot.",
+      "story_angle_primary": "Relocation is already a well-tracked marketing moment for furniture and utilities; this suggests it's also a moment for identity-expressive, physical products — brands could test mover-targeted campaigns that emphasize \"this is who you are\" rather than \"this is what you need,\" and should be skeptical that digital equivalents will perform the same way.",
+      "story_angle_secondary": "If you've moved cities and found yourself suddenly buying band T-shirts, team merchandise, or a signature object for the new flat, there may be a reason: upheaval loosens your sense of self, and physical things you can point to help put it back together.",
+      "caveats": "Mostly lab and online experiments measuring preferences and intentions rather than observed purchases; mobility history in the correlational study was self-reported; research conducted in a Hong Kong-anchored context, limiting generalization across move types (voluntary vs. forced, up vs. down in circumstances).",
+      "journal": "European Journal of Marketing",
+      "published": "2026-11-30",
+      "doi": "10.1108/ejm-06-2023-0487",
+      "paper_title": "Search for the self! How residential mobility influences identity-based consumption",
+      "source_id": "S89389284"
+    },
+    {
+      "work_id": "W7238893378",
+      "headline": "Nostalgia makes art-covered products feel more meaningful — and more likely to sell",
+      "the_study": "Three between-subjects lab experiments (N=284, 280 and 328) tested whether inducing nostalgia raises purchase intentions for \"art-infused\" products — everyday goods carrying artwork on the packaging or surface. Nostalgia increased purchase intentions for both low-involvement and high-involvement categories compared with a control. In the medium-involvement study, the effect ran through a chain of perceived abstractness, product meaningfulness and novelty.",
+      "why_it_matters": "Art on packaging is a cheap differentiation lever, and this suggests its payoff depends on the emotional frame the ad sets up around it rather than on the artwork alone.",
+      "story_angle_primary": "Worth A/B testing nostalgic creative — period music, retro imagery, \"remember when\" copy — specifically alongside art-infused packaging or limited artist collaborations, since the evidence points to an interaction rather than two independent effects.",
+      "story_angle_secondary": "Nostalgia doesn't just make you sentimental; it appears to change how you read a design, making an abstract image on a package feel more meaningful and more novel than you'd otherwise judge it.",
+      "caveats": "Lab experiments measuring stated purchase intentions, not actual sales; no information on sample source or country in the abstract; effects demonstrated on specific product categories only.",
+      "journal": "European Journal of Marketing",
+      "published": "2026-11-24",
+      "doi": "10.1108/ejm-01-2026-0036",
+      "paper_title": "How nostalgia guides purchase intentions for art-infused products",
+      "source_id": "S89389284"
+    },
+    {
+      "work_id": "W7241971849",
+      "headline": "When consumer confidence drops, framing a splurge as good for the local community keeps people booking",
+      "the_study": "Three experiments with cross-cultural samples (N=1,206, China and the UK) tested how consumer confidence shapes intentions to visit wineries, a form of status-signaling discretionary leisure. Higher consumer confidence raised visit intentions by boosting status-seeking motivation, and the effect was markedly stronger in China than the UK, where wine experiences carry less aspirational symbolism. Framing winery tourism as supporting local community well-being offset the drop in visit intentions during low-confidence periods.",
+      "why_it_matters": "It offers a concrete, testable message pivot for discretionary and experiential brands heading into a downturn: when status appeals stop working, prosocial framing may keep demand alive.",
+      "story_angle_primary": "Experiential and premium-leisure marketers could build a two-track creative strategy tied to confidence indices — aspirational status cues when sentiment is high, community-benefit framing when it falls — and test whether the swap holds up in booking data rather than survey intentions.",
+      "story_angle_secondary": "Economic anxiety doesn't just shrink what people spend; it changes the justification they need. When confidence is low, \"it supports local growers\" does the work that \"it's a treat you deserve\" does in good times.",
+      "caveats": "Experiments measuring stated visit intentions, not actual bookings or spending; single category (winery tourism) and two countries; consumer confidence was manipulated in-study rather than observed across a real economic cycle.",
+      "journal": "Asia Pacific Journal of Marketing and Logistics",
+      "published": "2026-12-02",
+      "doi": "10.1108/apjml-05-2026-1232",
+      "paper_title": "Leisure as a status signal: how consumer confidence shapes spending in winery leisure",
+      "source_id": "S191031105"
+    },
+    {
+      "work_id": "W7234394652",
+      "headline": "For transgender shoppers, using the marketplace can itself be the source of harm",
+      "the_study": "An ethnography of UK-based transgender consumers challenges the standard model of consumer vulnerability, which assumes harm comes from being shut out of the market and that restoring agency reduces harm. The researchers document \"ambiguous consumer vulnerability\": harm that arises precisely when consumers exercise agency by participating — and because exiting the marketplace isn't an option, consumers engage in what the authors call volitional absorption of harm to retain access. They identify three navigation strategies — circumventing, educating, and conforming — whose effectiveness is undercut by legal precarity.",
+      "why_it_matters": "It reframes service inclusion from an access problem to an experience-design problem: letting a customer in is not the same as making participation safe.",
+      "story_angle_primary": "Service businesses should audit the friction points where customers are forced to disclose, explain or justify themselves — titles, ID checks, gendered product routing, staff scripts — and test the authors' prescriptions of \"seamless service inclusion\" and \"inconsequential fluidity,\" where changing personal details carries no consequence and triggers no interrogation.",
+      "story_angle_secondary": "It's a window into a cost most shoppers never see: the routine admin of buying insurance, booking an appointment or updating an account can require some customers to brace themselves first, and many quietly absorb that cost because opting out of the market isn't possible.",
+      "caveats": "Qualitative ethnography in a single country with a specific legal environment; findings are interpretive and not designed to generalize statistically or to quantify effects.",
+      "journal": "Journal of Service Research",
+      "published": "2026-11-16",
+      "doi": "10.1177/10946705261496837",
+      "paper_title": "Ambiguous Consumer Vulnerability: How Transgender Consumers Navigate the Co-Constitution of Agency and Harm",
+      "source_id": "S125608309"
+    },
+    {
+      "work_id": "W7237020839",
+      "headline": "Climate-educated teenagers won't green the family shop — and they know it",
+      "the_study": "Researchers conducted 20 in-depth interviews with 26 Danish adolescents, using engaging participatory tools, about their role in family food decisions. The teenagers were well informed about the climate impact of food but displayed what the authors call \"climate pragmatism\": they chose to go along with existing, less sustainable family eating habits rather than push for change. Family food decisions ran on \"family diplomacy\" — dialogue, consensus and mutual care — so adolescents declined to use their voice unless other family members were already on board.",
+      "why_it_matters": "It punctures a common assumption behind school climate education and \"pester power\" marketing: that informed children will drive household change. They have the information and the voice, and deliberately don't use it.",
+      "story_angle_primary": "Sustainable food brands targeting families should reconsider campaigns built on mobilizing kids as change agents; the evidence here suggests taste, health and well-being arguments land better with adolescents than climate arguments, and that persuading the whole household at once beats recruiting one member.",
+      "story_angle_secondary": "Teenagers aren't apathetic about climate — they're protecting family harmony. Dinner is treated as an act of mutual care, and nobody wants to be the person who makes the shared meal a negotiation.",
+      "caveats": "Small qualitative sample of mostly middle-class, White, Danish families; interviews capture accounts and attitudes, not observed food purchases or consumption; findings may not transfer to other family compositions or countries.",
+      "journal": "European Journal of Marketing",
+      "published": "2026-11-23",
+      "doi": "10.1108/ejm-01-2024-0019",
+      "paper_title": "Co-caring consumer socialisation: adolescents’ perspectives on sustainable eating",
+      "source_id": "S89389284"
+    },
+    {
+      "work_id": "W7223195589",
+      "headline": "When the algorithm turns you down, say why — not how",
+      "the_study": "Researchers tested how customers react when an application is rejected by an AI agent versus a human agent, across a series of experiments reported in the Journal of Service Research. Consumers were consistently less satisfied with AI-delivered rejections, because they blamed the AI more and judged its decision-making ability to be weaker. The fix that worked was explanation type: a teleological explanation (why the rejection happened) softened the backlash, while a mechanistic explanation (how the decision was computed) or no explanation at all did not.",
+      "why_it_matters": "Banks, insurers, landlords, lenders and platforms are automating exactly the decisions most likely to disappoint customers, and this suggests the automation itself carries a satisfaction penalty that wording can partly offset.",
+      "story_angle_primary": "Audit every automated 'no' in your customer journey — credit declines, refund refusals, claim denials — and test rewriting them around purpose and criteria rather than process and algorithms; the lab evidence suggests the explanation style is a cheap lever, but it should be validated in live service logs before being rolled out as policy.",
+      "story_angle_secondary": "People instinctively trust a machine's judgment less than a person's when the answer goes against them — which means the same decision can feel fairer or more insulting depending only on who, or what, delivers it.",
+      "caveats": "The abstract does not report sample sizes, participant sources or countries; the studies appear to be scenario-based experiments rather than observations of real rejected applicants.",
+      "journal": "Journal of Service Research",
+      "published": "2026-11-16",
+      "doi": "10.1177/10946705261502655",
+      "paper_title": "When AI Says No: AI-Driven Service Rejection and Its Impact on Customer Satisfaction",
+      "source_id": "S125608309"
+    },
+    {
+      "work_id": "W7241992411",
+      "headline": "Shoppers say they don't care about nitrogen labels — then price them into their choices anyway",
+      "the_study": "An online choice experiment with 2,160 Japanese milk consumers tested a nitrogen footprint label alongside a carbon footprint figure and Forest Stewardship Council certification. Fewer than 4% of respondents ranked the unfamiliar nitrogen attribute as most important, yet mixed logit models showed it still shifted their choices, with a conditional willingness to pay of about −5.2 yen per additional gram of nitrogen (versus −67.4 yen per additional kilogram of CO₂). Reductions in nitrogen and carbon together were valued less than the sum of their parts, while footprint reductions were worth more when paired with FSC certification.",
+      "why_it_matters": "It suggests a brief explanation is enough for a brand-new sustainability metric to start influencing choice, but that stacking multiple eco-claims produces diminishing returns rather than additive credibility.",
+      "story_angle_primary": "If you are considering a new environmental claim, don't kill it on the basis of stated-importance surveys — test it in a choice context; and be wary of loading a pack with several footprint numbers at once, since this study found combined reductions valued less than additively.",
+      "story_angle_secondary": "What consumers say matters to them and what actually moves their picks diverge sharply — a label people dismiss as irrelevant can still quietly tilt the decision at the shelf.",
+      "caveats": "Stated choices in an online survey rather than real purchases — the authors explicitly caution against extrapolating to market behavior; a single country (Japan) and a single category (milk).",
+      "journal": "Food Quality and Preference",
+      "published": "2026-12-01",
+      "doi": "10.1016/j.foodqual.2026.106202",
+      "paper_title": "Do consumers value low-familiarity environmental information? Nitrogen footprint labels in a food choice experiment",
+      "source_id": "S194662844"
+    },
+    {
+      "work_id": "W7237196375",
+      "headline": "Making your AI shopping assistant more human may make it feel less personal",
+      "the_study": "Two experiments with US consumers compared text-based chatbots with image-based augmented reality in two product contexts: furniture (Study 1) and fashion (Study 2). AR produced stronger perceived personalization for furniture, where spatial visualization matters most, while positive emotion drove responses in both categories. Counterintuitively, perceived anthropomorphism weakened the personalization route for furniture, though not for fashion.",
+      "why_it_matters": "Brands routinely bolt human-like names, avatars and chatty personas onto AI tools; this suggests that where the value proposition is analytical fit, human-like framing can undercut the very benefit being sold.",
+      "story_angle_primary": "Treat anthropomorphism as a variable to A/B test, not a default — in categories where the AI's job is to compute fit or placement, signaling algorithmic competence may beat a friendly persona, and AR may be the better primary modality for home and space-related products.",
+      "story_angle_secondary": "The chirpy assistant greeting you by name may actually make its recommendations feel less tailored — our sense that something is 'personalized' seems tied to perceived analytical skill, not friendliness.",
+      "caveats": "Two experiments with US consumers only; sample sizes not reported in the abstract; two categories tested; responses are perceptions and intentions in an experimental setting rather than observed purchases.",
+      "journal": "Journal of Services Marketing",
+      "published": "2026-11-23",
+      "doi": "10.1108/jsm-09-2025-0640",
+      "paper_title": "How phygital service modality shapes consumer responses: personalization, emotion and the paradoxical role of anthropomorphism",
+      "source_id": "S180851279"
+    },
+    {
+      "work_id": "W7241581291",
+      "headline": "When a robot should help and when it should take over: the answer depends on what you're selling",
+      "the_study": "Researchers ran a multi-method series of studies on AI-powered service robots, combining real customer choice data from banking, observed email-provision behavior, eye-tracking, willingness-to-pay measures and online experiments. They tested whether a robot framed as assisting a human employee versus replacing one changed consumer responses across credence services (where quality is hard to judge, like financial advice) and experience services (where you can judge after trying). For credence services, consumers clearly preferred assisting robots over replacement robots; in experience services, the robot's role made no significant difference. The effect faded when consumers perceived the robot as having experience-related mind or when the robot used AI personalization, with perceived competence explaining both the effect and its disappearance.",
+      "why_it_matters": "Firms deploying service robots have been treating role design as a single policy question, but the evidence suggests the human-in-the-loop framing only buys goodwill in high-uncertainty service categories — and even there, personalization features can substitute for it.",
+      "story_angle_primary": "Audit where robots are being deployed by service type, not by department: in credence-heavy contexts (banking, insurance, health advice) test an assisting framing with a visible human backstop, while in experience services the extra cost of keeping a human in the loop may be buying nothing. Also worth testing whether adding personalization capability lets a replacement robot perform as well as an assisting one.",
+      "story_angle_secondary": "People are not uniformly robot-averse — they are selectively robot-averse. We accept a machine where we can judge the result ourselves, and want a human nearby when we can't verify whether the advice was any good.",
+      "caveats": "Includes online experiments alongside field data; the real-world choice data comes from a single industry (banking) and the eye-tracking and willingness-to-pay studies are lab-based. Some outcomes are reported intentions rather than observed behavior.",
+      "journal": "Journal of Interactive Marketing",
+      "published": "2026-11-30",
+      "doi": "10.1177/10949968261513673",
+      "paper_title": "EXPRESS: Service Robot Roles and Service Types: A Multi-method Investigation of Consumer Behavioral Responses",
+      "source_id": "S92709572"
+    },
+    {
+      "work_id": "W7240063889",
+      "headline": "Make the form long enough and even people who need the benefit walk away",
+      "the_study": "Researchers combined an analysis of state-level policy decisions governing the US Supplemental Nutrition Assistance Program with three experiments testing how administrative friction — lengthy, complex applications and similar hurdles — interacts with the size of the benefit offered. When benefits were low, even moderate friction was appraised as unfair and deterred people from applying. When benefits were high, people tolerated more friction, but usage still eventually dropped off. The authors argue friction acts as a deterrent in its own right, not simply as a cost weighed rationally against the benefit.",
+      "why_it_matters": "It shows that perceived unfairness, not just economic calculation, drives whether people claim resources they are entitled to — a finding that extends well beyond government programs to any sign-up, rebate or claims process.",
+      "story_angle_primary": "Treat friction as a fairness signal, not just a time cost. For low-value offers — rebates, loyalty redemptions, small refunds, basic-tier onboarding — the evidence suggests even modest hurdles read as insulting and kill uptake, while richer offers can absorb more process. Brands could test whether simplifying low-value claim paths lifts redemption more than increasing the reward does.",
+      "story_angle_secondary": "If you've ever abandoned a rebate form or a benefits application halfway through, it isn't laziness: the research suggests people read a burdensome process as a statement about how much they are valued, and that judgment can override real financial need.",
+      "caveats": "Single country (US) and a single program (SNAP) for the archival component; the three studies are experiments, so the behavioral outcomes are largely decisions in constructed scenarios rather than observed enrollment. Sample details are not specified in the abstract.",
+      "journal": "Journal of Services Marketing",
+      "published": "2026-11-27",
+      "doi": "10.1108/jsm-01-2026-0033",
+      "paper_title": "Optimizing the design of social services: how policy-related service friction affects social service usage by vulnerable consumers",
+      "source_id": "S180851279"
+    },
+    {
+      "work_id": "W7242269459",
+      "headline": "Lab findings about food choice don't survive a trip to a real supermarket",
+      "the_study": "Researchers tested whether two well-known decision biases — present bias and projection bias (letting your current hunger shape future food choices) — behave the same way in a lab, in a recreated supermarket and in an actual supermarket, using a 3x2x2 between-subjects design crossing environment with hunger state and consumption timing. Participants made incentive-compatible real food purchase decisions, and a separate validation study measured perceived realism and related psychological processes. Present bias was weak and shifted unpredictably across settings rather than growing with realism. Projection bias showed up in the lab and in the real store but was substantially weaker in the recreated supermarket.",
+      "why_it_matters": "It is a warning shot for anyone extrapolating from simulated shopping environments — including the virtual and lab-based store mock-ups widely used in shopper marketing research — since the \"realistic\" middle ground turned out to be psychologically its own thing, not a halfway house to reality.",
+      "story_angle_primary": "Question the research substrate behind your shopper insights: if a packaging, pricing or assortment test ran in a simulated store, this evidence suggests results may not transfer cleanly to the aisle. The practical move is to replicate key findings in a live retail setting before scaling.",
+      "story_angle_secondary": "The familiar advice not to shop hungry has real support in the actual store — but the effect is slippery enough that it depends heavily on where and how you're shopping.",
+      "caveats": "Single category (food) and a specific retail context; sample sizes per cell are not reported in the abstract, and a 3x2x2 design spreads participants across twelve conditions; results come from one research setting and may not generalize to other countries or store formats.",
+      "journal": "Journal of Consumer Marketing",
+      "published": "2026-12-03",
+      "doi": "10.1108/jcm-09-2025-8298",
+      "paper_title": "Environmental realism and consumer misprojections: evidence from laboratory, recreated and real supermarket settings",
+      "source_id": "S165789823"
+    },
+    {
+      "work_id": "W7225906091",
+      "headline": "What 173,000 customers tell us about brand \"authenticity\" — and which kind actually pays",
+      "the_study": "Researchers synthesized 406 independent samples covering 173,577 customers in a meta-analysis of authenticity in marketing, separating three distinct types: true-to-fact (is it what it claims to be?), true-to-ideal (does it live up to a category standard?) and true-to-self (does it stay faithful to its own origins and values?). They tested how each feeds overall perceived authenticity and traced the causal chains through positive affect, positive beliefs and relationship quality to satisfaction, word of mouth and repurchase intentions. The integrative model combining all three types fit best, and the effects were tested for moderators including hedonic vs. utilitarian offers, goods vs. services, online vs. offline, human vs. non-human, and emerging vs. developed markets.",
+      "why_it_matters": "\"Authenticity\" is one of the most overused words in brand strategy; this gives managers an evidence-based structure for which specific claims of authenticity drive affect, beliefs and relationships — and therefore repeat purchase — rather than treating it as a single vague halo.",
+      "story_angle_primary": "Audit how your brand actually claims authenticity: factual provenance, category ideal, or fidelity to your own story. The meta-analysis suggests these are separable levers with different downstream effects, so a brand defaulting to heritage storytelling may be under-using verifiable fact-based claims — worth testing which type moves your category.",
+      "story_angle_secondary": "For shoppers, it's a map of how authenticity marketing works on us: the warm feeling a \"real\" brand creates is a measurable route to satisfaction and repeat buying, and knowing the three flavors of the claim makes the pitch easier to spot.",
+      "caveats": "Meta-analysis pools studies of varying design and many rely on stated intentions rather than observed purchases; aggregated effects can mask variation across categories and countries.",
+      "journal": "Journal of the Academy of Marketing Science",
+      "published": "2026-11-12",
+      "doi": "10.1007/s11747-026-01222-9",
+      "paper_title": "Authenticity in marketing: A conceptual model and meta-analysis",
+      "source_id": "S92522684"
+    },
+    {
+      "work_id": "W7242141226",
+      "headline": "Two million Yelp reviews show richer reviewers write differently — and less persuasively",
+      "the_study": "Using more than two million Yelp reviews, researchers linked reviewers' socioeconomic status to four content dimensions (authenticity, analytic style, positive affect, negative affect) with fixed-effects models, then estimated which dimensions predicted review persuasiveness (measured via helpfulness-type counts) with negative binomial regression and mediation analysis. Higher-SES reviewers wrote reviews that were lower in linguistic authenticity, more analytic, and heavier in both positive and negative emotion words. Authenticity, analyticity and negative affect each predicted greater persuasiveness, while positive affect predicted less — meaning SES shaped persuasion through several offsetting channels.",
+      "why_it_matters": "Review platforms and the brands that depend on them treat user reviews as neutral consumer voice, but the data show systematic class-linked differences in how experiences are written up and how convincing those write-ups are to others.",
+      "story_angle_primary": "If your category skews toward higher-income reviewers, the review corpus representing your brand may read more analytic and less \"authentic\" — and gushing positive reviews may actually persuade less than measured critical ones. Worth examining your own review base for whose voice dominates and how it reads, and rethinking review-solicitation prompts that push customers toward generic enthusiasm.",
+      "story_angle_secondary": "When you scan reviews before booking a restaurant or a hotel, you are unconsciously rewarding a particular writing style — candid, detailed, and willing to name the bad. Effusive five-star praise is the least convincing thing a reviewer can write.",
+      "caveats": "Observational data from a single US platform; associations, not causal effects. SES is inferred rather than directly reported, and \"persuasiveness\" is proxied by review engagement counts rather than actual purchase decisions.",
+      "journal": "Journal of Services Marketing",
+      "published": "2026-12-03",
+      "doi": "10.1108/jsm-04-2026-0376",
+      "paper_title": "The role of socioeconomic status in the content and persuasiveness of online service reviews",
+      "source_id": "S180851279"
+    },
+    {
+      "work_id": "W7237341545",
+      "headline": "Green shoppers aren't one audience: three organic-buyer types need three different store tactics",
+      "the_study": "Using a representative sample of Spanish consumers and latent class regression, researchers identified three archetypes behind organic food buying: emotionally engaged buyers driven by health and ethics; price-conscious shoppers constrained by retail pricing; and convenience-driven consumers steered by store accessibility and product familiarity. Environmental attitudes did not translate into purchases uniformly — their effect was moderated by income, education and the store environment itself. The authors translate this into segment-specific retail moves: certification and origin claims for the engaged group, unit-price transparency and private-label organic lines for the price-sensitive, and shelf placement of organic items next to conventional staples for convenience seekers.",
+      "why_it_matters": "It reframes the \"green attitude-behavior gap\" as partly a merchandising problem: for two of three segments, the barrier is price architecture or shelf friction rather than a lack of environmental conviction.",
+      "story_angle_primary": "Stop treating sustainable assortments as a single communications challenge. The segmentation implies different in-store levers — certification cues, unit pricing, adjacency on shelf — and each is cheap enough to A/B test by store cluster before any national rollout.",
+      "story_angle_secondary": "Your organic basket may say less about your values than about your income and your store layout: if the organic aisle is a detour and the unit price is opaque, even committed shoppers quietly default to conventional.",
+      "caveats": "Cross-sectional self-report data, so causation cannot be established; stated intentions rather than observed purchases; Spain only, and the segment-tailored retail actions are the authors' recommendations, not tested interventions.",
+      "journal": "Journal of Retailing and Consumer Services",
+      "published": "2026-11-21",
+      "doi": "10.1016/j.jretconser.2026.105224",
+      "paper_title": "Segmented sustainable shopping: social position and convenience architecture both moderate green purchase intentions",
+      "source_id": "S25235501"
+    },
+    {
+      "work_id": "W7237979428",
+      "headline": "Why travel influencers who pitch five destinations are more persuasive than ones who pitch one",
+      "the_study": "Researchers combined a large language model-assisted text analysis of 9,823 social media travel posts with three experiments (N=815 total) testing how the structure of an influencer's recommended destination list shapes attitudes toward any one destination in it. Longer lists, lists of substitutable destinations, and diverse complementary bundles all improved attitudes toward the focal destination. The mechanism: a bigger, more varied assortment reads as a curatorial rather than a paid-promotion cue, so viewers are less likely to activate their persuasion knowledge and discount the recommendation. The effect was strongest when the influencer-follower relationship felt transactional rather than communal.",
+      "why_it_matters": "Destination marketing organizations and brands that buy influencer placements usually want exclusive, single-brand mentions, but this evidence suggests being listed alongside rivals can make the endorsement more credible and more effective.",
+      "story_angle_primary": "Test the counterintuitive brief: instead of demanding sole-focus posts, run a holdout where your destination or product appears inside a larger curated roundup, including competitors, and compare attitude and click-through. Lab and panel experiments show what can happen, not what will happen at scale, so treat this as a hypothesis for a paid-media A/B test rather than a rule.",
+      "story_angle_secondary": "It's a window into how we sniff out advertising: a creator naming one hotel sets off alarm bells, while the same creator naming eight places feels like a friend sharing a list — even though both posts may be sponsored.",
+      "caveats": "Experimental samples were modest (N=815 across three studies) and based on stated attitudes rather than actual bookings; travel/destination category only; the text analysis is correlational.",
+      "journal": "Journal of Travel Research",
+      "published": "2026-11-21",
+      "doi": "10.1177/00472875261506313",
+      "paper_title": "The Impacts of Choice Assortment Structures in Influencers’ Recommendations on Consumers’ Destination Attitude",
+      "source_id": "S157485431"
+    },
+    {
+      "work_id": "W7225629930",
+      "headline": "Ads showing women with visible body hair trigger disgust — but faces don't show it",
+      "the_study": "Two experiments had participants view ads featuring hairy versus hairless women and men models, measuring disgust both by self-report and by automated facial expression analysis. Self-reported disgust was significantly higher for ads showing women with visible body hair than for the equivalent male portrayals — but the facial coding showed no difference across any condition. Self-reported disgust in turn predicted lower purchase intention for both genders, with a notably stronger negative effect for women models.",
+      "why_it_matters": "Brands running body-positivity or norm-breaking campaigns face an asymmetric penalty: the same visual that's unremarkable on a male model carries measurable persuasive cost on a female one, which is itself evidence of how rigid appearance norms remain for women.",
+      "story_angle_primary": "If you're planning a norm-violating creative, pretest it with both self-report and behavioral/biometric measures — the gap between them here suggests some of the reported disgust may be socially learned commentary rather than a visceral reaction, which matters for whether the backlash is durable or merely vocal.",
+      "story_angle_secondary": "People said they were disgusted by women's body hair in ads, but their faces didn't flinch. That gap hints that the reaction is a learned judgment we report rather than an automatic revulsion we feel.",
+      "caveats": "Two experiments with unreported sample sizes in the abstract; purchase intention is stated, not observed; single creative context; facial expression analysis null results may reflect measurement sensitivity rather than absence of emotion.",
+      "journal": "International Journal of Advertising",
+      "published": "2026-11-09",
+      "doi": "10.1080/02650487.2026.2759531",
+      "paper_title": "Gender portrayals in advertising: how body hair shapes consumer disgust and purchase intentions",
+      "source_id": "S19358283"
+    },
+    {
+      "work_id": "W7225988204",
+      "headline": "When trade war hits, Chinese shoppers don't just buy local — they split between 'neutral' imports and high-tech domestic goods",
+      "the_study": "Researchers ran a double-bounded dichotomous choice willingness-to-pay experiment with 676 consumers in Beijing and Shanghai, pricing US-imported, Peruvian-imported and premium domestic blueberries during an active trade dispute. Willingness to pay was lowest for US blueberries, higher for the Peruvian ones, and highest for premium domestic. Crucially, awareness of China's tariff countermeasures raised willingness to pay for both third-country and premium domestic options — but through different psychological routes: supply-chain risk perception drove the shift to neutral imports, while awareness of technological self-sufficiency drove the premium domestic preference.",
+      "why_it_matters": "Geopolitical conflict doesn't simply convert consumers into patriots; it creates two distinct substitution paths, meaning exporters from uninvolved countries and domestic premium brands should pitch entirely different things — reliability versus homegrown capability.",
+      "story_angle_primary": "If your category is exposed to tariffs or boycotts, segment the response: third-country suppliers should lead with supply continuity and reliability messaging, while domestic challengers should lead with technology and capability credentials rather than generic patriotism. Worth monitoring in your own markets as trade tensions spread.",
+      "story_angle_secondary": "Trade headlines quietly reprice the shopping basket. Shoppers aware of their government's countermeasures were willing to pay more for fruit from a neutral third country — politics shows up in the produce aisle even when nobody is consciously boycotting.",
+      "caveats": "Single product category (blueberries), two wealthy Chinese cities only; willingness-to-pay elicited in a choice experiment rather than observed purchases; awareness of countermeasures is self-reported and not randomly assigned, so mediation claims are correlational.",
+      "journal": "Marketing Intelligence & Planning",
+      "published": "2026-11-17",
+      "doi": "10.1108/mip-01-2026-0087",
+      "paper_title": "Consumer substitution under tariff countermeasures: third-country imports and innovated domestic products",
+      "source_id": "S29817978"
+    },
+    {
+      "work_id": "W7242258637",
+      "headline": "'I don't want nobody call me no influencer': why creators in Trinidad and Tobago reject the job title",
+      "the_study": "Through narrative interviews with social media influencers and consumers in Trinidad and Tobago, analyzed through a Caribbean feminist lens, researchers identified four distinct stances creators take toward the 'influencer' label: embracing it, rejecting it outright, identifying alongside it, or migrating to alternative industry-specific labels. Which stance a creator takes was shaped by intersecting pressures of gender, race, class and local cultural norms — some used the label for visibility, others resisted its stigma to stay relatable.",
+      "why_it_matters": "Brands expanding creator programs into Global South markets may find that the Western 'influencer' vocabulary carries stigma that undermines the relatability they are paying for.",
+      "story_angle_primary": "Audit the language in your creator contracts, briefs and campaign disclosures by market — insisting a partner be credited as an 'influencer' may actively damage the authenticity you are buying, and locally preferred labels may perform better.",
+      "story_angle_secondary": "The word 'influencer' has become loaded enough that many of the people doing the job refuse it — a reminder that audiences and creators alike read commercial labels as judgments about character, not just occupation.",
+      "caveats": "Qualitative interview study in a single small country; no sample size reported in the abstract; findings are interpretive and not generalizable to behavior or campaign performance.",
+      "journal": "Journal of Marketing Management",
+      "published": "2026-12-02",
+      "doi": "10.1080/0267257x.2026.2771569",
+      "paper_title": "‘I don’t want nobody call me no influencer’: navigating identity and self-labelling in the Trinidad and Tobago social media influencer domain",
+      "source_id": "S14291815"
+    }
+  ],
+  "fact_check": [
+    {
+      "number": 1,
+      "work_id": "W7241669082",
+      "headline": "Lonely shoppers buy on impulse — and then ruminate about it",
+      "verdict": "accurate",
+      "notes": "Design, study-by-study results and the mixed post-purchase pattern all match the abstract; caveats correctly flag the Study 3 non-replication and the simulated task.",
+      "issues": []
+    },
+    {
+      "number": 2,
+      "work_id": "W7240214446",
+      "headline": "People who have moved house a lot want products that tell them who they are",
+      "verdict": "minor",
+      "notes": "Findings, mechanism and the physical-vs-digital moderator are reported accurately; the stated study location is not supported by the abstract.",
+      "issues": [
+        {
+          "label": "Sample location not in abstract",
+          "severity": "Minor",
+          "as_written": "research conducted in a Hong Kong-anchored context, limiting generalization across move types (voluntary vs. forced, up vs. down in circumstances)",
+          "abstract_says": "The abstract never states where data were collected; Hong Kong appears only in a future-research suggestion — \"future research can seek cooperation with well-known moving companies like Lalamove and Vanvango in Hong Kong to collect raw data.\"",
+          "problem": "The digest infers the study's national context from a sentence about future data collection, presenting an unverified sample characteristic as fact.",
+          "suggested_fix": "Drop the location claim or rewrite as \"the abstract does not report where the samples were drawn from\"; keep the move-type limitation, which the abstract does state."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "work_id": "W7238893378",
+      "headline": "Nostalgia makes art-covered products feel more meaningful — and more likely to sell",
+      "verdict": "minor",
+      "notes": "Sample sizes, designs and the serial mediation are reported correctly; the headline implies sales and the marketer angle claims an interaction the abstract does not test.",
+      "issues": [
+        {
+          "label": "Interaction between nostalgia and art not tested",
+          "severity": "Moderate",
+          "as_written": "since the evidence points to an interaction rather than two independent effects",
+          "abstract_says": "\"Studies 1 and 2 examine low- and high-involvement product categories, respectively, revealing that inducing nostalgia significantly increases purchase intentions for art-infused products compared to a control condition.\"",
+          "problem": "The comparison in all studies is nostalgia versus a control condition within art-infused products; there is no reported art-vs-no-art factor, so an interaction cannot be claimed from the abstract. The \"Why it matters\" line (\"its payoff depends on the emotional frame\") rests on the same unsupported inference.",
+          "suggested_fix": "Say the studies show nostalgia raises purchase intentions for art-infused products, and note that whether nostalgia works differently for non-art products was not tested in these studies."
+        },
+        {
+          "label": "Intentions framed as sales",
+          "severity": "Minor",
+          "as_written": "Nostalgia makes art-covered products feel more meaningful — and more likely to sell",
+          "abstract_says": "\"inducing nostalgia significantly increases purchase intentions for art-infused products compared to a control condition\"",
+          "problem": "The outcome is stated purchase intention in lab experiments, not sales; the caveat notes this but the headline does not.",
+          "suggested_fix": "Change to \"...and more likely to be bought, people say\" or \"...and lifts stated purchase intentions.\""
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "work_id": "W7241971849",
+      "headline": "When consumer confidence drops, framing a splurge as good for the local community keeps people booking",
+      "verdict": "minor",
+      "notes": "N, country mix, mediation by status-seeking and the China/UK difference are all accurate; the prosocial-framing effect is described as stronger than the abstract claims.",
+      "issues": [
+        {
+          "label": "\"Offset\"/\"keeps people booking\" overstates \"mitigates\"",
+          "severity": "Minor",
+          "as_written": "Framing winery tourism as supporting local community well-being offset the drop in visit intentions during low-confidence periods.",
+          "abstract_says": "\"framing winery tourism as contributing to local community well-being mitigates the decline in visit intentions during periods of low CC\"",
+          "problem": "\"Offset\" (and the headline's \"keeps people booking\") implies the decline was cancelled and that real bookings were measured; the abstract reports only a partial mitigation of stated visit intentions.",
+          "suggested_fix": "Use \"softened\" or \"partly offset\" and make the headline refer to intentions, e.g. \"keeps people interested\"."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "work_id": "W7234394652",
+      "headline": "For transgender shoppers, using the marketplace can itself be the source of harm",
+      "verdict": "accurate",
+      "notes": "The core concepts (ambiguous consumer vulnerability, volitional absorption of harm, the three navigation strategies, legal precarity, and both managerial prescriptions) match the abstract, and the qualitative limits are flagged.",
+      "issues": []
+    },
+    {
+      "number": 6,
+      "work_id": "W7237020839",
+      "headline": "Climate-educated teenagers won't green the family shop — and they know it",
+      "verdict": "minor",
+      "notes": "Sample, methods and the climate pragmatism / family diplomacy findings are accurate, but the abstract's counterpoint about adolescents with practical green-eating experience is dropped.",
+      "issues": [
+        {
+          "label": "Dropped counter-finding about experienced adolescents",
+          "severity": "Moderate",
+          "as_written": "Sustainable food brands targeting families should reconsider campaigns built on mobilizing kids as change agents",
+          "abstract_says": "\"the results of this study indicate that adolescents, who have practical experience with green eating in contexts where it is seen as the norm, are powerful in changing behaviour towards more sustainable family food consumption\"",
+          "problem": "The abstract explicitly carves out a condition under which adolescents do drive household change; omitting it makes the blanket \"won't green the family shop\" framing and the advice to abandon kid-focused campaigns stronger than the source supports.",
+          "suggested_fix": "Add the boundary condition: information alone doesn't mobilize teenagers, but the authors note that adolescents with hands-on experience of green eating in settings where it is the norm can shift family practices."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "work_id": "W7223195589",
+      "headline": "When the algorithm turns you down, say why — not how",
+      "verdict": "accurate",
+      "notes": "Direction of effect, the blame/decision-ability mechanism and the teleological-vs-mechanistic explanation result match the abstract; the digest already notes that sample details are absent.",
+      "issues": []
+    },
+    {
+      "number": 8,
+      "work_id": "W7241992411",
+      "headline": "Shoppers say they don't care about nitrogen labels — then price them into their choices anyway",
+      "verdict": "minor",
+      "notes": "N, the <4% figure, both WTP estimates and the interaction results are accurate, but the two WTP numbers are juxtaposed against the authors' explicit warning, and the consumer angle treats stated choices as real shelf behavior.",
+      "issues": [
+        {
+          "label": "Non-comparable WTP figures presented side by side",
+          "severity": "Minor",
+          "as_written": "with a conditional willingness to pay of about −5.2 yen per additional gram of nitrogen (versus −67.4 yen per additional kilogram of CO₂)",
+          "abstract_says": "\"conditional WTP was −5.2 JPY for a 1 g-N increase in the N footprint and − 67.4 JPY for a 1 kg CO₂ increase in the carbon footprint; these magnitudes are not directly comparable because the attributes are expressed in different physical units\"",
+          "problem": "The word \"versus\" invites exactly the direct comparison the authors warn against, since the units differ.",
+          "suggested_fix": "Report both figures without the comparative framing and add the authors' note that the magnitudes are not directly comparable."
+        },
+        {
+          "label": "Stated choices described as actual behavior",
+          "severity": "Moderate",
+          "as_written": "What consumers say matters to them and what actually moves their picks diverge sharply — a label people dismiss as irrelevant can still quietly tilt the decision at the shelf.",
+          "abstract_says": "\"respondents incorporated N footprint information into their stated choices\" and \"cautioning against extrapolation to real-market purchasing behavior\"",
+          "problem": "Both the stated importance ranking and the choices come from the same online survey; describing one as what \"actually moves their picks\" at the shelf contradicts the digest's own caveat and the authors' explicit warning.",
+          "suggested_fix": "Rewrite as \"what people rank as important and what shapes their choices in the same survey diverge\" and keep the shelf claim out."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "work_id": "W7237196375",
+      "headline": "Making your AI shopping assistant more human may make it feel less personal",
+      "verdict": "minor",
+      "notes": "Modalities, product contexts, mechanisms and the anthropomorphism moderation are reported accurately; the consumer angle drops the product-category boundary.",
+      "issues": [
+        {
+          "label": "Boundary condition dropped in consumer angle",
+          "severity": "Minor",
+          "as_written": "The chirpy assistant greeting you by name may actually make its recommendations feel less tailored",
+          "abstract_says": "\"anthropomorphism negatively moderates the personalization mechanism for surroundings products but not for body-centric products\"",
+          "problem": "The negative effect of anthropomorphism held only for the surroundings (furniture) context; stated without that qualifier it reads as a general rule, even though the body text has it.",
+          "suggested_fix": "Add \"for home and space-related products, at least\" to the consumer angle."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "work_id": "W7241581291",
+      "headline": "When a robot should help and when it should take over: the answer depends on what you're selling",
+      "verdict": "accurate",
+      "notes": "Multi-method design, the credence-vs-experience contrast, the attenuating conditions (experience-related mind perception, AI personalization) and the perceived-competence mechanism all match the abstract.",
+      "issues": []
+    },
+    {
+      "number": 11,
+      "work_id": "W7240063889",
+      "headline": "Make the form long enough and even people who need the benefit walk away",
+      "verdict": "minor",
+      "notes": "Design and findings accurately reported; main issue is extending a SNAP/vulnerable-consumer finding to commercial rebates and sign-ups, and dropping the abstract's nuance that a higher benefit can sometimes buffer friction.",
+      "issues": [
+        {
+          "label": "Generalization beyond the studied context",
+          "severity": "Moderate",
+          "as_written": "a finding that extends well beyond government programs to any sign-up, rebate or claims process",
+          "abstract_says": "In an analysis of state-level policy decisions about a US social service program (Supplemental Nutrition Assistance Program) and three experiments, the authors examine the impact of policy-driven service friction ... Overall, the authors show friction costs can deter usage even among vulnerable consumers who genuinely need the benefits.",
+          "problem": "The research is about government-administered social services and economically vulnerable consumers; the abstract makes no claim about commercial rebates, loyalty redemptions or onboarding flows. Stating the finding 'extends' there presents an untested extrapolation as established.",
+          "suggested_fix": "Reframe as a hypothesis, e.g. 'whether the same fairness dynamic applies to commercial rebate and claims processes is untested but worth exploring.'"
+        },
+        {
+          "label": "Dropped nuance on benefit as buffer",
+          "severity": "Minor",
+          "as_written": "When benefits were high, people tolerated more friction, but usage still eventually dropped off.",
+          "abstract_says": "If friction cannot be removed, a higher benefit can sometimes buffer it, but not if perceived as unfair.",
+          "problem": "The digest omits the abstract's conditional point that a higher benefit buffers friction only when the arrangement is not perceived as unfair — the key qualifier for the managerial takeaway.",
+          "suggested_fix": "Add that a larger benefit only offsets friction when the process is not appraised as unfair."
+        },
+        {
+          "label": "Overstated practical claim",
+          "severity": "Minor",
+          "as_written": "the evidence suggests even modest hurdles read as insulting and kill uptake",
+          "abstract_says": "When the service benefit is low, even moderate compared to low service friction is appraised as unfair and deters usage.",
+          "problem": "'Kill uptake' overstates 'deters usage', and 'insulting' is a stronger word than the abstract's 'appraised as unfair'.",
+          "suggested_fix": "Use 'read as unfair and reduce uptake'."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "work_id": "W7242269459",
+      "headline": "Lab findings about food choice don't survive a trip to a real supermarket",
+      "verdict": "significant",
+      "notes": "Body text matches the abstract closely, but the headline reverses the key comparison: projection bias appeared in both the lab AND the real store, and was attenuated in the recreated supermarket.",
+      "issues": [
+        {
+          "label": "Headline contradicts the reported finding",
+          "severity": "Major",
+          "as_written": "Lab findings about food choice don't survive a trip to a real supermarket",
+          "abstract_says": "Projection bias was context-dependent: it appeared in LAB and REAL but was substantially attenuated in RES.",
+          "problem": "The abstract shows the lab and the real supermarket agreeing on projection bias, with the recreated (simulated) supermarket as the outlier. The headline tells readers the opposite — that lab results fail in real stores — which would lead marketers to distrust the wrong research setting.",
+          "suggested_fix": "Rewrite along the lines of 'Simulated supermarkets aren't a halfway house: the recreated store behaved differently from both lab and real store.'"
+        },
+        {
+          "label": "Why-it-matters lumps lab mock-ups with recreated stores",
+          "severity": "Minor",
+          "as_written": "including the virtual and lab-based store mock-ups widely used in shopper marketing research",
+          "abstract_says": "it shows that RES environments are not neutral intermediate settings between LAB and REAL, but psychologically and behaviourally distinct decision contexts.",
+          "problem": "The abstract's distinctiveness claim is specifically about the recreated supermarket; the lab matched the real store on projection bias, so grouping lab settings into the warning blurs the result.",
+          "suggested_fix": "Limit the warning to recreated/simulated store environments, noting present bias was weak and unstable everywhere."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "work_id": "W7225906091",
+      "headline": "What 173,000 customers tell us about brand \"authenticity\" — and which kind actually pays",
+      "verdict": "minor",
+      "notes": "Sample figures and model structure are right, but the headline and angles promise a ranking of which authenticity type pays off that the abstract does not report.",
+      "issues": [
+        {
+          "label": "Claim that one authenticity type outperforms others",
+          "severity": "Moderate",
+          "as_written": "and which kind actually pays",
+          "abstract_says": "Our meta-analysis, utilizing 406 independent samples and 173,577 customers, demonstrates that the most integrative model (comprising the three authenticity types and overall authenticity) performs best.",
+          "problem": "The abstract reports that the integrative model fits best — not that any one authenticity type drives more payoff than another. Unverifiable from abstract only.",
+          "suggested_fix": "Change to something like 'and why all three types belong in the model', or state explicitly that the abstract does not rank the three types."
+        },
+        {
+          "label": "Differential downstream effects asserted",
+          "severity": "Minor",
+          "as_written": "The meta-analysis suggests these are separable levers with different downstream effects",
+          "abstract_says": "we distinguish true-to-fact, true-to-ideal, and true-to-self authenticity as antecedents of overall perceived authenticity ... It uncovers causal chains linking authenticity to mediators ... and outcomes",
+          "problem": "The abstract establishes the three types as distinct antecedents but does not report that each has a different downstream effect profile.",
+          "suggested_fix": "Say the three types are conceptually distinct antecedents; note the abstract does not break out their relative downstream effects."
+        },
+        {
+          "label": "Scope narrowed to brands",
+          "severity": "Minor",
+          "as_written": "a meta-analysis of authenticity in marketing",
+          "abstract_says": "This conceptualization of authenticity types applies to a range of entities including brands, experiences, individuals, places, and products.",
+          "problem": "The headline frames this as brand authenticity, while the meta-analysis spans brands, experiences, people, places and products.",
+          "suggested_fix": "Note the broader set of entities covered rather than implying a brand-only scope."
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "work_id": "W7242141226",
+      "headline": "Two million Yelp reviews show richer reviewers write differently — and less persuasively",
+      "verdict": "minor",
+      "notes": "Methods and content/persuasiveness associations are reported correctly; the headline asserts a net persuasiveness disadvantage for higher-SES reviewers that the abstract does not establish, and the persuasiveness measure is specified beyond the abstract.",
+      "issues": [
+        {
+          "label": "Net effect on persuasiveness not established",
+          "severity": "Moderate",
+          "as_written": "richer reviewers write differently — and less persuasively",
+          "abstract_says": "The results further identify statistically significant indirect associations between reviewer SES and review persuasiveness through all four content dimensions.",
+          "problem": "The abstract reports indirect associations through four channels that push in opposite directions (lower authenticity and more positive affect reduce persuasiveness; more analyticity and negative affect raise it). No overall net direction is given, so 'less persuasively' is not supported — and the digest's own body says the channels are offsetting.",
+          "suggested_fix": "Rephrase to 'write differently — with mixed consequences for how convincing they are'."
+        },
+        {
+          "label": "Outcome measure specified beyond the abstract",
+          "severity": "Minor",
+          "as_written": "review persuasiveness (measured via helpfulness-type counts)",
+          "abstract_says": "a negative binomial regression model estimates how these dimensions relate to review persuasiveness",
+          "problem": "The abstract does not state how persuasiveness was operationalized. Unverifiable from abstract only (the digest does flag it as a proxy in Caveats).",
+          "suggested_fix": "Say the abstract does not specify the persuasiveness measure, or attribute the helpfulness-count interpretation explicitly."
+        },
+        {
+          "label": "Overstated consumer takeaway",
+          "severity": "Minor",
+          "as_written": "Effusive five-star praise is the least convincing thing a reviewer can write.",
+          "abstract_says": "Authenticity, analyticity and negative affect are positively related to review persuasiveness, whereas positive affect is negatively related to it.",
+          "problem": "A negative association for positive-affect language does not make such reviews 'the least convincing thing a reviewer can write'; the abstract gives no ranking of worst-performing content.",
+          "suggested_fix": "Soften to 'reviews heavy on positive-emotion language tend to be rated as less helpful'."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "work_id": "W7237341545",
+      "headline": "Green shoppers aren't one audience: three organic-buyer types need three different store tactics",
+      "verdict": "accurate",
+      "notes": "Sample, method, the three archetypes, the moderators and the authors' segment-tailored retail actions all match the abstract, and the Caveats correctly note the cross-sectional Spanish data and that the tactics are recommendations rather than tested interventions.",
+      "issues": []
+    },
+    {
+      "number": 16,
+      "work_id": "W7237979428",
+      "headline": "Why travel influencers who pitch five destinations are more persuasive than ones who pitch one",
+      "verdict": "minor",
+      "notes": "Sample sizes, mechanism and the exchange-vs-communal moderator are all reported correctly; only the invented list lengths in the headline and consumer angle go beyond the abstract.",
+      "issues": [
+        {
+          "label": "Invented numeric specificity",
+          "severity": "Minor",
+          "as_written": "travel influencers who pitch five destinations are more persuasive than ones who pitch one",
+          "abstract_says": "larger, substitute-based, and high-diversity complement-based assortments enhance tourists' attitudes toward the focal destination",
+          "problem": "The abstract reports assortment size as a continuum, not a five-versus-one comparison; the specific numbers (and 'naming eight places' in the consumer angle) are not in the abstract.",
+          "suggested_fix": "Use 'longer destination lists' rather than specific counts."
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "work_id": "W7225629930",
+      "headline": "Ads showing women with visible body hair trigger disgust — but faces don't show it",
+      "verdict": "accurate",
+      "notes": "Design, the self-report/FEA divergence, and the stronger effect for women models are all faithfully reported, and the Caveats note the missing sample sizes and the stated-intention outcome.",
+      "issues": []
+    },
+    {
+      "number": 18,
+      "work_id": "W7225988204",
+      "headline": "When trade war hits, Chinese shoppers don't just buy local — they split between 'neutral' imports and high-tech domestic goods",
+      "verdict": "accurate",
+      "notes": "Sample (676 consumers, Beijing and Shanghai), DBDC design, WTP ordering and both mediators match the abstract; Caveats correctly flag the single category, two cities and correlational mediation.",
+      "issues": []
+    },
+    {
+      "number": 19,
+      "work_id": "W7242258637",
+      "headline": "'I don't want nobody call me no influencer': why creators in Trinidad and Tobago reject the job title",
+      "verdict": "accurate",
+      "notes": "The four label stances, the Caribbean feminist lens and the intersectional framing match the abstract; the brand-side angle about locally preferred labels performing better is a hedged extrapolation the abstract cannot verify, but it is presented as a suggestion to test.",
+      "issues": []
+    }
+  ],
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 19,
+    "skipped_reason": "",
+    "partial_reason": "",
+    "by_work": {}
+  },
+  "sections": {
+    "trends": "**Convergent findings**\n- Category conditionality in AI remains the most durable pattern across runs. \"When a robot should help and when it should take over\" (W7241581291) splits on credence versus experience services, and \"Making your AI shopping assistant more human may make it feel less personal\" (W7237196375) splits on furniture versus fashion — the same structural logic as the previous digest's \"Typing beats talking: text AI recommendations get adopted more than voice\" (W7223653038), which split on search versus experience goods. Three different AI design decisions, one recurring boundary condition.\n- Sustainability claims are still non-portable and still weaker than marketers assume. \"Shoppers say they don't care about nitrogen labels — then price them into their choices anyway\" (W7241992411) and \"Green shoppers aren't one audience\" (W7237341545) extend \"Sustainability labels moved shoppers on flour — and did nothing for shoes\" (W7222938044) and \"Japanese shoppers trust 'made here' far more than they trust awards\" (W7225201218): plain claims outperform prestige or socially framed ones, stacking cues yields diminishing returns, and the binding constraint is often merchandising rather than conviction.\n- Gendered asymmetry in advertising response repeats, same journal, same direction. \"Ads showing women with visible body hair trigger disgust — but faces don't show it\" (W7225629930) sits directly alongside \"Body-positive ads land with women — and backfire with men\" (W7224022072): norm-violating bodies carry an uneven persuasive cost, and it tracks whose body is being shown.\n- Persuasion knowledge as the hinge of influencer effectiveness continues. \"Why travel influencers who pitch five destinations are more persuasive than ones who pitch one\" (W7237979428) and \"'I don't want nobody call me no influencer'\" (W7242258637) both describe audiences and creators managing the commercial tell, following \"Instagram commenters are running their own forensic audits of AI influencers\" (W7225171472) and \"Shoppers let their guard down with AI influencers\" (W7224077478).\n\n**Advances**\n- Loneliness research gets its first serious internal check. The previous digest's \"Lonely shoppers aren't just buying more, they're buying impulsively\" (W7225196252) and \"Lonely shoppers reach for busier packaging\" (W7221515577) built a clean story; \"Lonely shoppers buy on impulse — and then ruminate about it\" (W7241669082) both extends it into post-purchase consequences (self-repair *and* regret, both routed through rumination) and reports a non-replication once shopping-task-specific measures were used.\n- The interface-as-persuasion thread moves from layout to legitimacy. \"One 'swap and save' nudge can rewire a shopper's habit for 10 trips\" (W4406862001) and \"Clustering a few bad reviews together makes them feel like the majority\" (W7224935301) treated design as a nudge; \"Make the form long enough and even people who need the benefit walk away\" (W7240063889) reframes process design as a fairness signal — friction is read as a statement about how much the customer is valued, not merely as a time cost.\n- Review-integrity work moves from presentation to who is writing. \"Two million Yelp reviews show richer reviewers write differently — and less persuasively\" (W7242141226) adds a composition problem to the layout problem documented in W7224935301.\n- Identity-repair consumption gains a concrete, targetable trigger. \"People who have moved house a lot want products that tell them who they are\" (W7240214446) names relocation and reduced self-concept clarity as the mechanism, where \"The more unequal people think their society is, the more they buy self-improvement\" (W7224997542) and the nostalgia work had named more diffuse states; \"Nostalgia makes art-covered products feel more meaningful\" (W7238893378) adds a creative lever to the same family.\n- Brand authenticity finally gets an evidence base rather than a slogan: \"What 173,000 customers tell us about brand 'authenticity'\" (W7225906091) supplies the structure that last run's badge and origin-cue studies (W7225201218, W7222938044) were circling.\n\n**Counterpoints**\n- Methodological realism cuts against the previous run's confidence in lab-scale effects. \"Lab findings about food choice don't survive a trip to a real supermarket\" (W7242269459) finds that the \"realistic\" simulated store is psychologically its own environment, not a halfway house — a direct challenge to the simulated-shopping evidence underpinning items like \"Lonely shoppers reach for busier packaging\" (W7221515577) and much of this batch.\n- Anthropomorphism is no longer uniformly useful. \"Making your AI shopping assistant more human may make it feel less personal\" (W7237196375) finds human-like framing *weakening* perceived personalization in furniture, complicating the warmth-and-social-presence logic behind \"Shoppers let their guard down with AI influencers\" (W7224077478).\n- Informed consumers do not automatically become advocates. \"Climate-educated teenagers won't green the family shop — and they know it\" (W7237020839) undercuts the information-leads-to-action assumption that sits behind label and certification work such as W7222938044.\n\n**New themes**\n- Market participation as itself a source of harm: \"For transgender shoppers, using the marketplace can itself be the source of harm\" (W7234394652) — a reframing of vulnerability with no counterpart in the previous digest.\n- Macroeconomic and geopolitical conditions as live demand variables: \"When consumer confidence drops, framing a splurge as good for the local community keeps people booking\" (W7241971849) and \"When trade war hits, Chinese shoppers don't just buy local\" (W7225988204).\n- Explanation design in automated adverse decisions: \"When the algorithm turns you down, say why — not how\" (W7223195589).",
+    "feature_pitch": "**The pattern:** Three studies in this batch converge on the moment automation delivers something the customer doesn't want to hear, and all three find the penalty is conditional rather than general. \"When the algorithm turns you down, say why — not how\" (W7223195589) shows AI-delivered rejections are consistently less acceptable than human ones, and that only purpose-based explanations soften the hit; \"When a robot should help and when it should take over\" (W7241581291) shows consumers demand a human backstop only in credence services where they cannot verify the outcome; and \"Making your AI shopping assistant more human may make it feel less personal\" (W7237196375) shows the standard mitigation — a friendly, human-like persona — can actively undercut the perceived competence the whole interaction depends on. Read alongside \"Make the form long enough and even people who need the benefit walk away\" (W7240063889), the batch describes customers judging automated process on perceived fairness and competence, not convenience.\n\n**Why pitch this now:** Banks, insurers, landlords and platforms are automating precisely the decisions most likely to disappoint — declines, denials, refusals — at the same moment transparency and explainability obligations for automated decision-making are becoming enforceable, which turns \"what the rejection letter says\" from a copy question into a compliance and retention question.\n\n**Angle:** A reported feature on the design of the automated \"no\": where machine refusal costs real satisfaction, where consumers genuinely don't mind, and why the industry's instinctive fixes — cheerful personas, more procedural detail, more disclosure — are the ones the evidence says fail. Written for service, CX and digital leaders in financial services and retail, with a consumer throughline about why the same decision feels fair from one sender and insulting from another.\n\n**Potential headlines:**\n- The automation penalty shows up only when the answer is no\n- Giving your AI a friendly name can make it worse at its job\n- What it costs you when a machine turns you down\n\n**Potential outlets:**\n- **Harvard Business Review** — the credence-versus-experience split gives executives a decision rule for where human-in-the-loop staffing actually buys goodwill and where it is pure cost.\n- **CX Dive** — squarely about service-journey design, and the explanation-type finding is an immediately actionable redesign of the denial and declined-claim touchpoint.\n- **American Banker** — credit declines and claim refusals are the canonical credence decisions in the batch, and the evidence bears directly on automation strategy and complaint volume.\n- **The Atlantic (Technology or Business)** — the general-reader version, on how being refused by software reshapes our sense of what a fair decision is, fits its appetite for the social texture of automation.",
+    "pitch_ideas": "- **Lonely shoppers buy on impulse — and then ruminate about it (Work ID W7241669082):** Compensatory shopping produces self-repair and regret simultaneously, with rumination driving both — and one of three studies failed to find the core effect, a rare honest wobble in a hot literature, for a consumer-psychology explainer in a general-interest outlet or a personal-finance column.\n- **People who have moved house a lot want products that tell them who they are (Work ID W7240214446):** Relocation blurs self-concept and raises appetite for identity-expressive *physical* goods specifically, turning the mover file from a utilities-and-sofas target into an identity-marketing moment, for a CMO-audience column or a direct-marketing trade brief.\n- **Nostalgia makes art-covered products feel more meaningful — and more likely to sell (Work ID W7238893378):** Art on packaging pays off through the emotional frame the advertising sets around it, not the artwork alone — an interaction effect worth A/B testing against artist collaborations, for a packaging and brand-design trade piece.\n- **When consumer confidence drops, framing a splurge as good for the local community keeps people booking (Work ID W7241971849):** A two-track creative playbook tied to confidence indices — status cues in good times, community-benefit framing in bad — for a hospitality or travel-marketing trade feature, or a business-section piece on downturn messaging.\n- **For transgender shoppers, using the marketplace can itself be the source of harm (Work ID W7234394652):** Inclusion reframed from an access problem to an experience-design problem, with concrete audit targets (titles, ID checks, gendered routing, staff scripts) and a legal-precarity caveat, for a service-design trade feature or a general-interest piece on the hidden admin costs some customers carry.\n- **Climate-educated teenagers won't green the family shop — and they know it (Work ID W7237020839):** \"Pester power\" sustainability campaigns rest on a false premise — informed teenagers deliberately decline to use their voice to protect family harmony, for a food-marketing trade explainer or a family and climate piece on a general-interest lifestyle desk.\n- **When the algorithm turns you down, say why — not how (Work ID W7223195589):** Rewriting automated refusals around purpose rather than process is a cheap lever against a measurable AI satisfaction penalty, for a customer-experience trade news item or a fintech and insurance operations column.\n- **Shoppers say they don't care about nitrogen labels — then price them into their choices anyway (Work ID W7241992411):** Stated-importance surveys would have killed a claim that demonstrably shifts choice — and stacking footprint numbers is worth less than the sum of its parts, for an insights and research trade piece or a sustainability-marketing explainer.\n- **Making your AI shopping assistant more human may make it feel less personal (Work ID W7237196375):** Anthropomorphism as a variable to test rather than a default, with AR beating chat where spatial fit is the value proposition, for a retail-technology trade piece or an AI-commerce column.\n- **When a robot should help and when it should take over (Work ID W7241581291):** Consumers are selectively, not uniformly, robot-averse — and AI personalization can substitute for the human backstop, which has direct staffing-cost implications, for a service-operations trade feature or a CMO/COO-audience strategy column.\n- **Make the form long enough and even people who need the benefit walk away (Work ID W7240063889):** Friction reads as a fairness verdict, so low-value rebates and loyalty redemptions die from modest hurdles that rich offers absorb — for a loyalty-marketing trade explainer or a personal-finance column on unclaimed money.\n- **Lab findings about food choice don't survive a trip to a real supermarket (Work ID W7242269459):** The simulated store turns out to be psychologically its own environment rather than a proxy for the aisle, a warning for anyone buying shopper insights from virtual store tests, for a market-research trade feature or an insights-leadership column.\n- **What 173,000 customers tell us about brand \"authenticity\" (Work ID W7225906091):** The most overused word in brand strategy broken into three separable, differently performing claims — factual provenance, category ideal, fidelity to origins, for a brand-strategy trade feature or a CMO-audience column.\n- **Two million Yelp reviews show richer reviewers write differently — and less persuasively (Work ID W7242141226):** Reviews carry a class signature, and gushing five-star praise persuades least while measured criticism persuades most — a reason to rethink review-solicitation prompts, for an e-commerce or hospitality trade explainer, or a consumer-behavior piece on how we read reviews.\n- **Green shoppers aren't one audience (Work ID W7237341545):** The attitude-behavior gap recast as a merchandising problem, with three segments needing certification cues, unit-price transparency and shelf adjacency respectively, for a grocery-retail trade explainer.\n- **Why travel influencers who pitch five destinations are more persuasive than ones who pitch one (Work ID W7237979428):** Brands buy exclusive mentions, but appearing in a crowded curated list — competitors included — reads as curation rather than payment and defuses persuasion knowledge, for an influencer-marketing trade feature or a travel-marketing news brief.\n- **Ads showing women with visible body hair trigger disgust — but faces don't show it (Work ID W7225629930):** Self-reported disgust predicted lower purchase intention while facial coding showed nothing, hinting the backlash is learned commentary rather than visceral reaction — a pretesting lesson and a culture story at once, for an advertising trade news item or a culture desk piece on appearance norms.\n- **When trade war hits, Chinese shoppers don't just buy local (Work ID W7225988204):** Tariff awareness creates two distinct substitution paths — supply-chain reliability for third-country suppliers, technological self-sufficiency for domestic premium — meaning \"patriotic consumer\" is the wrong single frame, for a business-press trade and consumer piece or an export-marketing column.\n- **'I don't want nobody call me no influencer' (Work ID W7242258637):** The job title itself carries enough stigma that creators refuse it, with gender, race and class shaping which stance they take — a direct problem for brands exporting Western creator vocabulary into new markets, for a creator-economy trade feature or a media-culture piece."
+  }
+}
