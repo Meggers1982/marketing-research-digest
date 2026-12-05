@@ -1,0 +1,652 @@
+{
+  "schema": 1,
+  "model": "claude-opus-5",
+  "run_date": "2026-12-05",
+  "days_back": 60,
+  "window_from": "2026-10-06",
+  "window_to": "2026-12-05",
+  "focus": "Branding",
+  "topic": "branding",
+  "query": "brand OR branding OR \"brand equity\" OR \"brand loyalty\" OR \"brand trust\" OR \"brand activism\" OR rebranding OR \"brand love\"",
+  "journals_searched": 177,
+  "journals_not_indexed": [
+    "Journal of Consumer Satisfaction, Dissatisfaction and Complaining Behavior",
+    "Journal of Services Research",
+    "Journal of Selling",
+    "Journal of Empirical Generalisations in Marketing Science",
+    "Journal of Public Relations Education",
+    "Asian Journal of Marketing (SING)",
+    "Journal of Marketing Trends",
+    "Admap",
+    "Kantar Perspectives / BrandZ",
+    "Marketing Science Institute Working Paper Series",
+    "Nielsen / NIQ Insights",
+    "Think with Google"
+  ],
+  "screening": {
+    "found": 336,
+    "not_research": 6,
+    "no_abstract": 46,
+    "off_topic": 0,
+    "already_covered": 89,
+    "over_journal_cap": 21,
+    "over_cap": 134,
+    "sent": 40
+  },
+  "primary_audience": "marketers and brand leaders",
+  "secondary_audience": "general readers and consumers",
+  "studies": [
+    {
+      "work_id": "W7237111417",
+      "headline": "Eye level isn't the best spot for everyone: what retail sales data says about who deserves the premium shelf",
+      "the_study": "Researchers combined sales data with detailed planogram change records from a leading convenience-store chain to estimate how vertical position, horizontal position and shelf space affect product sales—and how those effects differ for market-leading national brands, secondary national brands and private labels across tall vs. short and wide vs. narrow shelves. The effects are strikingly brand-type specific: on tall shelves, national brands do best between middle and top while vertical position barely matters for private labels; on short shelves national brands do better toward top and bottom; on wide shelves, leading national brands peak slightly left of center. Extra shelf space, meanwhile, lifts private-label sales most. A shelf-optimization analysis implies substantial sales gains from simply rearranging existing assortments.",
+      "why_it_matters": "Shelf position and facings are among the most contested assets in retail negotiation, and this gives both retailers and brand teams evidence-based ammunition about who actually gains from premium placement.",
+      "story_angle_primary": "Brand and category managers paying for eye-level placement should check whether their brand type and the physical shelf format actually deliver a return—this real-world data suggests the standard 'eye level is buy level' rule is too blunt, and that private labels may be better served by more facings than better position.",
+      "story_angle_secondary": "The layout of a store shelf is an engineered persuasion system: where a product sits, and how much room it gets, is negotiated and optimized to shift what ends up in your basket.",
+      "caveats": "Observational sales data from a single convenience-store retailer in one market; convenience-store shelving and assortment may not generalize to supermarkets, and optimization gains are model-implied rather than tested in a live experiment.",
+      "journal": "Journal of Marketing Research",
+      "published": "2026-11-20",
+      "doi": "10.1177/00222437261511889",
+      "paper_title": "EXPRESS: Making the Shelf Work for You: How Shelf Dimensions and Brand Types Influence the Shelf Placement Effect on Product Performance",
+      "source_id": "S119950638"
+    },
+    {
+      "work_id": "W7241940364",
+      "headline": "Wanting to be different only sells when someone else can see it",
+      "the_study": "A meta-analysis synthesized 74 independent studies covering 27,497 participants on consumers' need for uniqueness (CNFU), using mixed-effects models and hierarchical meta-regression to test when the desire to stand out actually translates into purchases. The link was strongest under 'high-signal' conditions—scarce products, visible prices, hedonic framing and physical (rather than online) settings—and weakest when the signal was ambiguous or private, such as premium pricing, customization options, brand equity or individualist cultural contexts.",
+      "why_it_matters": "It reframes uniqueness marketing as a social-visibility problem rather than a personality-targeting problem: the same appeal converts or falls flat depending on whether bystanders can read the signal.",
+      "story_angle_primary": "Teams selling on exclusivity should audit whether their uniqueness cues are publicly legible—limited drops, displayed prices, in-store settings—rather than assuming customization tools or a strong brand name will carry the message on their own.",
+      "story_angle_secondary": "The urge to own something no one else has is less about self-expression than most people assume; the evidence suggests it mostly drives spending when other people are around to notice.",
+      "caveats": "A synthesis of existing studies, so it inherits their reliance on lab and panel designs and stated intentions; moderators are coded across heterogeneous studies rather than manipulated in a single controlled test.",
+      "journal": "European Journal of Marketing",
+      "published": "2026-12-02",
+      "doi": "10.1108/ejm-05-2021-0364",
+      "paper_title": "When does uniqueness signal status? A signal utility framework",
+      "source_id": "S89389284"
+    },
+    {
+      "work_id": "W7240218373",
+      "headline": "A store brand-equity score predicted what shoppers actually spent at Aldi—but only partly at Sainsbury's",
+      "the_study": "Across three studies, researchers tested a consumer-based retailer brand equity scale built around concrete store facets rather than classic product-brand dimensions, varying shopping contexts that differ in thought and social-impression demands (Studies 1 and 2, between-subjects and mixed designs, two countries). Study 3 went further by linking participants' scale scores to their own transaction data: at mainstream retailer Sainsbury's the index predicted monthly spending, was marginally related to average basket value and unrelated to purchase frequency; at discounter Aldi it predicted all three behavioral measures.",
+      "why_it_matters": "Most retailer brand-tracking metrics are never validated against real spending—this one is, and the mixed pattern shows brand equity converts to behavior differently at discounters than at mainstream chains.",
+      "story_angle_primary": "Retail brand trackers are worth revalidating against actual transaction records rather than willingness-to-shop surveys; the finding that the index maps onto frequency and basket size at a discounter but not at a mainstream grocer suggests one metric may not mean the same thing across positioning tiers.",
+      "story_angle_secondary": "How you feel about a supermarket shows up in your spending differently depending on whether it's your main store or a top-up stop—loyalty to a discounter appears to translate more directly into how often you go and how much you load up.",
+      "caveats": "Transaction evidence comes from participant-supplied data at two UK grocers only; the behavioral link is described by the authors as initial and qualified, and earlier studies rely on stated willingness to shop.",
+      "journal": "Psychology and Marketing",
+      "published": "2026-11-27",
+      "doi": "10.1002/mar.70313",
+      "paper_title": "Linking Consumer‐Based Retailer Brand Equity to Consumer Behavior Across Goals, Retailers and Countries",
+      "source_id": "S102896891"
+    },
+    {
+      "work_id": "W7240251710",
+      "headline": "Inside Nikeland: what makes Gen Z lose track of time in a brand's virtual world—and whether it pays off",
+      "the_study": "A mixed-methods study surveyed 165 Gen Z consumers after they spent time in Nikeland on Roblox, analyzed via PLS structural equation modeling, followed by 20 interviews with the same participants. Of Csikszentmihalyi's nine flow dimensions, only three mattered: the balance between activity and challenge, automaticity, and intrinsic pleasure of the action. Flow in turn raised brand attitude and brand commitment, which fed into purchase intention.",
+      "why_it_matters": "Brands spending on metaverse spaces get a concrete design brief: absorbing gameplay mechanics, not branded scenery, are what appear to drive the relational payoff.",
+      "story_angle_primary": "If you're building a branded virtual world, treat challenge calibration and sheer playability as the KPIs to test—this evidence suggests flow, not brand exposure, is the mechanism, though it rests on a single Roblox activation and self-reported purchase intention.",
+      "story_angle_secondary": "The appeal of a brand's game world has little to do with the brand itself: players reported being hooked by the right level of difficulty and the pleasure of playing, with warmer feelings toward the brand arriving as a byproduct.",
+      "caveats": "Single brand and single platform (Nikeland on Roblox); modest sample (N=165) of Gen Z only; cross-sectional survey that cannot establish causation; outcome is stated purchase intention, not observed buying.",
+      "journal": "Journal of Product & Brand Management",
+      "published": "2026-11-30",
+      "doi": "10.1108/jpbm-10-2024-5568",
+      "paper_title": "Building consumer–brand relationships in branded virtual worlds: the role of flow",
+      "source_id": "S58171247"
+    },
+    {
+      "work_id": "W7237071707",
+      "headline": "Telling your own staff the brand is winning may be an underused internal branding lever",
+      "the_study": "Researchers introduce 'employee-based brand competitiveness'—how employees judge their employer's brand as outperforming rivals—and test its effect on employee-based brand equity through 20 in-depth interviews plus a survey of 496 employees. Perceived brand competitiveness was linked to stronger employee brand equity, with brand pride, prosocial motivation and career opportunities acting as mediators, and employees' own trait competitiveness amplifying the effect.",
+      "why_it_matters": "Internal communications typically emphasize values and purpose; this suggests competitive performance news is itself a motivational asset, and that competitiveness may be a useful screen in recruitment.",
+      "story_angle_primary": "Worth testing whether sharing market-share wins and competitive benchmarks internally—framed around what it means for employees' pride and career prospects—moves brand advocacy on the front line, keeping in mind the evidence here is correlational.",
+      "story_angle_secondary": "The service you receive may partly reflect whether staff believe they work for a winner: employees who think their employer is beating rivals report more pride and more willingness to go beyond the job description.",
+      "caveats": "Cross-sectional survey, so causation cannot be established; single-country data collection; self-reported measures from employees only, with no link to customer outcomes.",
+      "journal": "European Journal of Marketing",
+      "published": "2026-11-23",
+      "doi": "10.1108/ejm-06-2025-0503",
+      "paper_title": "Employee-based brand competitiveness (EBBC): how internal stakeholders’ evaluations of outperformance drive employee-based brand equity",
+      "source_id": "S89389284"
+    },
+    {
+      "work_id": "W7240935740",
+      "headline": "\"X is the new Y\": why borrowing a familiar phrase makes a brand look culturally fluent",
+      "the_study": "Researchers investigated \"snowclones\" — customizable phrasal templates lifted from culture, such as \"X is the new Y,\" \"The mother of all X,\" or \"To X or not to X\" — in brand communications. They analyzed more than 60,000 social media posts and ran follow-up experiments across a range of templates, finding that snowclone use raised audience engagement and brand attitudes. The mechanism was signaling: tweaking a known phrase made brands seem to possess more cultural capital than plain language did. Critically, the effect reversed when the audience did not recognize the original template.",
+      "why_it_matters": "It gives copywriters an evidence-backed, low-cost lever — a familiar phrase with a twist — while quantifying the downside of in-jokes that land with the writer but not the reader.",
+      "story_angle_primary": "Audit recent campaign copy for snowclones and test them against straight phrasing in paid social, where engagement differences show up fast. The bigger operational question is audience familiarity: the same template that signals cultural fluency to one demographic can read as nonsense to another, so pretesting recognition of the source phrase — not just liking of the line — is the step most teams skip.",
+      "story_angle_secondary": "That sly headline riff you half-recognize is doing quiet work on you: it is the brand claiming to be culturally in-the-know, and the research suggests we reward it for that — unless we miss the reference, in which case the whole thing falls flat.",
+      "caveats": "The social media analysis is correlational; the causal evidence comes from experiments whose samples and settings are not detailed in the abstract. Engagement and attitude measures, not purchases.",
+      "journal": "Journal of Consumer Psychology",
+      "published": "2026-11-28",
+      "doi": "10.1002/jcpy.70046",
+      "paper_title": "Snowclones: Using cultural capital to engage and persuade",
+      "source_id": "S163545350"
+    },
+    {
+      "work_id": "W7234152819",
+      "headline": "A trusted livestream host helps unknown brands far more than famous ones",
+      "the_study": "Researchers examined how the credibility of a livestream host (\"anchor\") transfers to the brand being sold, using a pilot study on actual livestream data from Yves Saint Laurent Beauty's livestreaming room followed by four controlled experiments with consumers who had prior livestream shopping experience. Anchor credibility raised brand loyalty, and perceived brand credibility was the channel through which it happened. The effect was significantly stronger for low-awareness brands than for well-known ones.",
+      "why_it_matters": "It suggests that spending on high-credibility livestream hosts yields the biggest brand-building return for challengers and new entrants, while established brands get comparatively little incremental lift.",
+      "story_angle_primary": "If you are an emerging brand, the host's credibility may be functioning as a substitute for brand knowledge consumers don't yet have — worth testing whether host selection, not discount depth, drives repeat purchase. For a household-name brand, the same spend may be buying volume rather than loyalty, which argues for measuring livestream ROI differently by brand tier.",
+      "story_angle_secondary": "When you don't know a brand, you lean on whoever is selling it. That is a reasonable shortcut, but it means a persuasive host can manufacture trust in a product you have no independent reason to trust.",
+      "caveats": "Four controlled experiments plus one brand's livestream data; single market (livestream commerce, Chinese context implied); experiments rely on reported loyalty rather than observed repeat purchase; sample sizes not stated in the abstract.",
+      "journal": "Asia Pacific Journal of Marketing and Logistics",
+      "published": "2026-11-17",
+      "doi": "10.1108/apjml-03-2026-0612",
+      "paper_title": "Do famous anchors always work? The impact of anchor’s credibility on consumer brand loyalty",
+      "source_id": "S191031105"
+    },
+    {
+      "work_id": "W7239421865",
+      "headline": "Plain images beat video: what actually drives engagement on airline brand pages",
+      "the_study": "Researchers content-analyzed six months of Facebook brand posts from 12 airline brands and modeled likes, comments and shares against message orientation and media richness. Task-oriented and self-oriented messages drove more commenting and liking, and — counter to the assumption that richer media wins — low-richness image-based posts produced the strongest overall engagement. Larger firms saw more interactive behavior, seasonality affected only commenting, and national culture both influenced engagement and moderated how post content worked.",
+      "why_it_matters": "It challenges the reflex to push every social budget toward video, suggesting that cognitive ease may matter more than production value in travel brand communities.",
+      "story_angle_primary": "Run a holdout test of simple image posts against high-production video on the same audiences before committing next year's content budget — and treat culture as a planning variable rather than a localization afterthought, since the same post format performed differently across markets in this data.",
+      "story_angle_secondary": "The reason your feed is full of flat, simple brand images isn't laziness — those are the posts people actually stop for, while the expensive cinematic ones often scroll past.",
+      "caveats": "Observational, correlational analysis of a single platform, a single category (airlines) and 12 brands over six months; engagement metrics only, with no link to bookings or revenue; content coding involves researcher judgment.",
+      "journal": "Journal of Consumer Marketing",
+      "published": "2026-11-25",
+      "doi": "10.1108/jcm-10-2025-8438",
+      "paper_title": "Content and contextual drivers of engagement in tourism and hospitality brand communities",
+      "source_id": "S165789823"
+    },
+    {
+      "work_id": "W7225780507",
+      "headline": "Who you let sell on your platform changes what shoppers think of your platform",
+      "the_study": "Two randomized experiments with quota-sampled German consumers tested whether the mix of third-party sellers an online marketplace makes salient spills over onto the marketplace's own brand. Showing a curated set of local sellers raised perceived brand localness, while a globally skewed seller mix raised perceived globalness, and both shifted overall attitude toward the marketplace brand. Environmentally conscious shoppers translated those perceptions into evaluations differently, and the marketplace's own country of origin moderated the globalness spillover.",
+      "why_it_matters": "Marketplace operators have been treating seller curation as a merchandising and assortment decision; this suggests it is also a brand-positioning lever that can move perceptions without touching logo, messaging or core identity.",
+      "story_angle_primary": "If you run a platform or a retail media surface, test whether the sellers you spotlight on the homepage and in search results are quietly repositioning your brand as local or global — and whether that matches the position you are paying advertising money to claim. These are controlled experiments, so treat the effect as plausible rather than proven at marketplace scale; a live holdout test on landing-page seller mixes would be the next step.",
+      "story_angle_secondary": "Shoppers form an impression of Amazon-style marketplaces partly from the merchants they happen to see first — a curation decision made by the platform, not a reflection of who actually sells there. The 'local' feel of a storefront may be an editorial choice.",
+      "caveats": "Online experiments with hypothetical marketplace exposure rather than observed purchases; single country (Germany); perceptions and attitudes, not sales.",
+      "journal": "Journal of International Marketing",
+      "published": "2026-11-11",
+      "doi": "10.1177/1069031x261510067",
+      "paper_title": "EXPRESS: Curating the Marketplace Brand: How Seller-Mix Curation Shapes Perceived Localness, Perceived Globalness and Marketplace Brand Attitude",
+      "source_id": "S119908498"
+    },
+    {
+      "work_id": "W7238791016",
+      "headline": "Countries with more insecure narcissists buy louder logos",
+      "the_study": "Researchers built a 'prominence preference' score for 30 national markets from 2021 to 2024 by regressing calibrated Google Trends interest in up to 21 luxury brands on each brand's measured logo prominence, then matched those scores to country-level averages of vulnerable and grandiose narcissism drawn from more than 50,000 respondents. In spatial panel models with economic, demographic and institutional controls, markets higher in vulnerable narcissism — the approval-seeking kind — showed a stronger pull toward loud, conspicuously branded luxury (b = 1.17, p = 0.043), and that association was significantly larger than the one for grandiose narcissism. The authors are candid that the vulnerable-narcissism estimate did not hold at alternative respondent thresholds or in several robustness checks, and that 30 countries can only detect large effects.",
+      "why_it_matters": "It is a rare attempt to scale a well-established individual-level psychology finding — insecure status-seekers prefer visible logos — up to whole national markets using search behavior rather than surveys.",
+      "story_angle_primary": "Luxury and premium brands deciding where to push monogram-heavy versus discreet product lines could test psychographic country profiles alongside the usual GDP and income-inequality screens. Given the shaky robustness checks, treat this as a hypothesis to validate against your own regional sales mix, not a market-entry rule.",
+      "story_angle_secondary": "The loud-logo handbag is less about confidence than about wanting reassurance: the psychology literature links conspicuous branding to approval-seeking, not to self-assured status. This study asks whether whole countries can show that pattern.",
+      "caveats": "Ecological, country-level correlations — cannot establish that narcissistic individuals are the ones searching; only 30 countries, so only large effects are detectable; the headline estimate was not stable across alternative specifications by the authors' own account; Google Trends interest is a proxy for preference, not purchase.",
+      "journal": "Psychology and Marketing",
+      "published": "2026-11-23",
+      "doi": "10.1002/mar.70312",
+      "paper_title": "Let's Get Loud: Vulnerable and Grandiose Narcissism and National Markets' Preference for Prominent Luxury Brands",
+      "source_id": "S102896891"
+    },
+    {
+      "work_id": "W7241956483",
+      "headline": "When a brand steals a subculture, the internet writes the exposé in memes",
+      "the_study": "A multi-phase netnography analyzed 454 user-generated memes about three e-cigarette brands — JUUL, IQOS and Vuse — combining cultural immersion, archival work and close interpretive reading. Memes about IQOS and Vuse were mostly product- and performance-oriented, but JUUL memes formed a distinct cultural world of school bathrooms, adolescent identity and intergenerational conflict. The authors argue JUUL's 'Vaporized' campaign constituted a 'cultural hijack' of youth idioms, and that consumers responded not by resisting or co-creating but by publicly disclosing the brand's effects — nicotine dependence, institutional helplessness, moral transgression — turning the brand's cool myth into evidence against it.",
+      "why_it_matters": "It identifies a specific, diagnosable failure mode of cultural branding: when a brand appropriates a living subculture, the backlash may arrive as viral documentation rather than boycott — and that documentation becomes the public record regulators and parents see.",
+      "story_angle_primary": "Brand teams chasing cultural relevance should treat organic meme content as an early-warning instrument, not a vanity metric: the volume may look like success while the content is building a case against you. Note this is interpretive work on one category, so the value is the diagnostic lens rather than a measured effect.",
+      "story_angle_secondary": "Memes are doing a kind of folk journalism — a generation documented its own nicotine addiction in jokes before the lawsuits and regulations caught up.",
+      "caveats": "Qualitative and interpretive, with no causal claims or measurement; a single product category and three brands; memes surfaced by algorithmic attention are not a representative sample of consumer sentiment.",
+      "journal": "Journal of Product & Brand Management",
+      "published": "2026-12-03",
+      "doi": "10.1108/jpbm-06-2025-6117",
+      "paper_title": "When culture suggests otherwise: how brand hijack discloses marketing transgression",
+      "source_id": "S58171247"
+    },
+    {
+      "work_id": "W7234554960",
+      "headline": "The salesforce that isn't on your payroll: inside how commission-only brand agents actually operate",
+      "the_study": "Drawing on a large body of qualitative data from effective 'gig sellers' — independent agents who sell a specific brand's products on commission with marketing support but no salary, benefits or product development role — researchers mapped how these semi-entrepreneurs build and run their own sales funnels. The successful ones leaned heavily on effectual practices (starting from available means and improvising) rather than predictive planning, a pattern that contrasts with how salaried salespeople in institutional settings are found to work. The paper also traces where gig sellers end up: staying and enriching the role, switching teams, or exiting into full entrepreneurship or conventional employment.",
+      "why_it_matters": "Brands running direct-sales, affiliate and ambassador networks typically manage them with tools borrowed from employed salesforces — targets, forecasts, pipelines — which this work suggests mismatches how the most effective agents actually behave.",
+      "story_angle_primary": "If part of your route to market runs through commission-only representatives, audit whether your enablement and incentive systems reward planning and forecasting when the top performers are improvising from personal networks. Qualitative work like this generates hypotheses about what support to offer; quantify it against your own agent retention and productivity data.",
+      "story_angle_secondary": "For anyone considering a commission-only selling side hustle, the study is a realistic map of the possible endings — including the ones that are neither riches nor failure, but a pivot into real entrepreneurship or back into a salaried job.",
+      "caveats": "Qualitative and inductive, with no effect sizes or control group; the sample is drawn from effective agents, so it may understate how often gig selling goes badly; sample size and national context not specified in the abstract.",
+      "journal": "Journal of Marketing",
+      "published": "2026-11-16",
+      "doi": "10.1177/00222429261510754",
+      "paper_title": "EXPRESS: How Gig Sellers Do the Hustle",
+      "source_id": "S142990027"
+    },
+    {
+      "work_id": "W7233776504",
+      "headline": "Why \"The\" in front of your brand name may be worth more than you think",
+      "the_study": "Across six studies — five controlled experiments using fictitious brands plus one analysis of real-world brand data — researchers tested whether starting a brand name with the definite article (The Body Shop vs. Body Shop) changes consumer response. Names beginning with \"the\" produced more favorable brand attitudes and stronger behavioral intentions, and the effect ran through perceived brand originality: consumers read \"the\" as a linguistic signal that this brand is the prototype, the source others copied. The advantage shrank for brands framed as imitators and for brands in highly competitive categories.",
+      "why_it_matters": "Naming decisions are cheap to change early and nearly impossible to change later, and this suggests a single three-letter word can shift whether a new brand reads as the original or as one of many.",
+      "story_angle_primary": "Brand and naming teams could cheaply A/B test definite-article variants in early naming rounds and in ad copy — but note the effect was mostly demonstrated with fictitious brands, and it weakened in crowded categories, exactly where most new brands launch.",
+      "story_angle_secondary": "A small grammatical cue quietly nudges shoppers into assuming a brand is the authentic original rather than a follower — a reminder of how much of \"authenticity\" is linguistic packaging.",
+      "caveats": "Five of six studies used fictitious brands and experimental settings with stated intentions rather than real purchases; the real-world analysis is a single correlational dataset; effect attenuates in competitive categories.",
+      "journal": "Psychology and Marketing",
+      "published": "2026-11-16",
+      "doi": "10.1002/mar.70304",
+      "paper_title": "Definitely Original: The Effect of the Definite Article in Brand Names on Perceived Originality and Consumer Responses",
+      "source_id": "S102896891"
+    },
+    {
+      "work_id": "W7235723011",
+      "headline": "When an influencer trashes your brand, it hurts far more if the influencer is human",
+      "the_study": "Two 2×3 between-subjects experiments compared consumer reactions to reviews from human influencers versus virtual (AI-generated) influencers, crossed with review type (unfair negative, fair negative, positive control), in a low-involvement category (a café) and a high-involvement one (an airline). Human influencers triggered significantly stronger \"brand hate\" responses — both soft (non-purchase, switching) and hard (boycott, negative word of mouth) — than virtual influencers, especially after unfair negative reviews. Perceived psychological contract breach was the mechanism linking the reviews to brand rejection.",
+      "why_it_matters": "It suggests virtual influencers carry lower downside risk when things go wrong, because audiences don't form the same implicit expectations of them — a new variable in the human-versus-AI talent decision.",
+      "story_angle_primary": "Brands weighing AI-generated influencers should consider the asymmetry: human creators may deliver stronger affinity but also sharper blowback when a review is perceived as unfair. Worth testing crisis-response playbooks separately for human versus virtual partners rather than assuming one approach fits both.",
+      "story_angle_secondary": "People appear to take criticism from a human they follow far more personally than the same criticism from an avatar — evidence that consumers form something like a relationship contract with creators, and feel betrayed when it's broken.",
+      "caveats": "Two scenario-based experiments measuring stated intentions, not observed boycotts; sample sizes and recruitment details not reported in the abstract; two categories only.",
+      "journal": "Journal of Advertising",
+      "published": "2026-11-17",
+      "doi": "10.1080/00913367.2026.2754719",
+      "paper_title": "Fan or Foe: How Human Versus Virtual Influencers and Review Type Drive Consumer Brand Hate",
+      "source_id": "S103311983"
+    },
+    {
+      "work_id": "W7236293431",
+      "headline": "Dead celebrities drive engagement for ethical fashion brands on Instagram",
+      "the_study": "Researchers analyzed 12,518 Instagram posts from 11 ethical fashion accounts, using Google Cloud Vision for image analysis and the Moral Foundations Dictionary for text, to test whether posts featuring deceased celebrities (\"Necro-Branding\") outperform others. Posts with deceased-celebrity endorsements generated significantly higher engagement, with the effect strongest for more visible and older celebrities and amplified by minimalist visuals. Moral resonance mediated the effect, and a follow-up online experiment confirmed the causal main effect.",
+      "why_it_matters": "It gives sustainability-focused brands an unusual, evidence-backed creative lever — legacy figures who carry moral authority without the reputational volatility of living endorsers.",
+      "story_angle_primary": "Ethical and heritage brands could test archival or estate-licensed legacy figures against conventional influencer spend, pairing them with stripped-back visuals — while navigating the obvious consent, estate-rights and taste questions that the engagement data doesn't answer.",
+      "story_angle_secondary": "Why a photo of a long-dead icon in a sustainability ad feels more morally convincing than a living celebrity: the dead can't contradict the values a brand assigns them.",
+      "caveats": "Observational social media data from only 11 ethical fashion accounts on a single platform; engagement is not sales; the confirmatory experiment was an online study; ethical and legal issues around using the deceased are not resolved by the data.",
+      "journal": "Journal of Marketing Management",
+      "published": "2026-11-18",
+      "doi": "10.1080/0267257x.2026.2754409",
+      "paper_title": "Necro-Branding in ethical fashion: the moderating roles of minimalist visuals and celebrity characteristics with the mediating role of moral resonance",
+      "source_id": "S14291815"
+    },
+    {
+      "work_id": "W7228341051",
+      "headline": "Consumers nursing a crush respond to completely different ad appeals",
+      "the_study": "Three studies (N=236, N=229, N=300) tested whether being in the early, uncertain stage of romantic attraction changes how people respond to goal-framed brand messages. Study 1 measured naturally occurring crushes while manipulating goal specificity and focus; Study 2 induced a crush state experimentally. People in a crush state preferred brands with specific-goal, outcome-focused messaging, while those without preferred nonspecific, process-focused appeals; Study 3 showed relational uncertainty mediated the effect.",
+      "why_it_matters": "It adds evidence that fleeting emotional states — not just stable demographics or personality — determine which creative framing lands, which matters for anyone targeting moments rather than segments.",
+      "story_angle_primary": "A prompt to question segmentation built purely on stable traits: the same copy can win or lose depending on a consumer's transient motivational state. Worth exploring whether context signals (dating-app adjacency, seasonal romance moments) justify swapping outcome-focused for process-focused framing — bearing in mind this is online-experiment evidence, not campaign data.",
+      "story_angle_secondary": "When your love life is unresolved, you apparently crave certainty elsewhere — including from brands that promise concrete results. A small window into how emotional limbo spills into shopping.",
+      "caveats": "Three online experiments with stated brand preferences, not real purchases; \"romantic crush\" is a narrow and artificially induced state in Study 2; no information on country or sample source in the abstract; no behavioral or longitudinal follow-up.",
+      "journal": "Journal of Consumer Behaviour",
+      "published": "2026-11-13",
+      "doi": "10.1002/cb.70282",
+      "paper_title": "Love in Limbo: A Compensation Theory Perspective on Goal‐Framed Brand Communications",
+      "source_id": "S41958068"
+    },
+    {
+      "work_id": "W7241658821",
+      "headline": "White gloves, bigger price tags: the small service ritual that makes luxury feel luxurious",
+      "the_study": "Across two video-based experiments, researchers tested what they call \"ceremonial service cues\" — visible, formalized ways of handling a product, such as a salesperson or courier wearing white gloves. Study 1 used a 2x2 design crossing handling condition with product category (jewelry versus handbags) and found white-glove handling raised both perceived luxuriousness and willingness to pay in both categories. Study 2 moved the cue from the boutique counter to post-purchase delivery and replicated the effect. Two mechanisms carried it: a sense of \"sanctity\" (symbolic elevation of the object) and perceived professional care and cleanliness — but only the sanctity route consistently drove higher willingness to pay, and the effects were stronger among consumers with high power-distance beliefs.",
+      "why_it_matters": "It suggests perceived luxury is partly produced by choreography, not just by product, price or store design — and that the cheapest lever a retailer has may be how staff physically touch and transfer the goods.",
+      "story_angle_primary": "For luxury and premium retailers, this is a low-cost, testable idea: script and standardize product handling at the counter, at handover and at the door, then measure whether it moves conversion, average order value or returns. Because these were video-based lab studies rather than real store encounters, treat white-glove protocols as an A/B test in a handful of doors before rolling them out — and note the symbolic framing, not the hygiene framing, was what moved money.",
+      "story_angle_secondary": "A quiet lesson in how shoppers are nudged: the gloves add nothing to the handbag, yet people said they'd pay more for it. Noticing the theater around a purchase — the tissue paper, the two-handed presentation, the ceremonial unboxing — can help you separate what you're actually buying from the ritual you're buying into.",
+      "caveats": "Video-based scenario experiments rather than real retail encounters; willingness to pay was stated, not actual spending; only two product categories (jewelry, handbags); sample composition and size per condition not reported in the abstract.",
+      "journal": "Journal of Retailing and Consumer Services",
+      "published": "2026-11-30",
+      "doi": "10.1016/j.jretconser.2026.105239",
+      "paper_title": "Ceremonial service cues in luxury retailing: How white-glove handling shapes luxury perceptions and consumer valuation",
+      "source_id": "S25235501"
+    },
+    {
+      "work_id": "W7240094467",
+      "headline": "When luxury gets too easy to buy, loyal fans don't just drift — they want revenge",
+      "the_study": "Two studies examined what happens to consumer–brand relationships when a luxury brand \"democratizes\" — becoming more widely available or affordable. Study 1 was a scenario-based experiment testing a sequential chain; Study 2 was a survey with PLS-SEM covering behavioral outcomes and moderators. Both point to a staged breakdown: democratization triggers brand embarrassment, which produces a sense of betrayal, which flips brand love into hate and raises the desire to actively punish the brand. Notably, consumers with strong attachment to the luxury brand felt the betrayal-to-hate link most intensely — though attachment also made them less likely to act on punishment impulses.",
+      "why_it_matters": "It reframes the cost of mass-market expansion: the risk isn't only diluted prestige or softer price premiums, but an emotional reversal among a brand's most committed customers that can surface as public backlash.",
+      "story_angle_primary": "For brand leaders weighing entry-price lines, outlet distribution or mass collaborations, the actionable idea is to monitor embarrassment, not just brand equity scores — ask whether existing customers feel awkward being seen with the product. The research also implies heavy buyers are the most emotionally volatile group, so segmented communication and genuine exclusivity signals for that tier are worth testing.",
+      "story_angle_secondary": "It explains a familiar feeling: the moment your favorite brand is suddenly everywhere, and wearing it starts to feel embarrassing rather than special. The study suggests that discomfort isn't snobbery so much as a sense that the brand broke an implicit promise.",
+      "caveats": "Chinese online respondents only; scenario-based and self-report measures rather than observed purchases or defection; Study 2 is cross-sectional, so causal claims rest mainly on the scenario experiment; authors note high-spending and private-client consumers were not sampled.",
+      "journal": "Journal of Retailing and Consumer Services",
+      "published": "2026-11-26",
+      "doi": "10.1016/j.jretconser.2026.105233",
+      "paper_title": "When luxury becomes too common: How democratization triggers love-becomes-hate through embarrassment and betrayal",
+      "source_id": "S25235501"
+    },
+    {
+      "work_id": "W7239729386",
+      "headline": "How a company treats its LGBTQ+ staff shows up in what LGBTQ+ shoppers buy",
+      "the_study": "Researchers surveyed 273 LGBTQ+ consumers, using company-specific stimuli drawn from the published DEI policies and reports of 15 real firms and validated by independent expert raters, rather than generic inclusivity messages. Using PLS-SEM plus mediation analysis, they found that a company's support for its own LGBTQ+ employees was positively associated with consumers' brand associations, social media engagement with the brand, and trust — which in turn linked to loyalty and purchase intention. Social media engagement was a stronger predictor of trust than brand association was.",
+      "why_it_matters": "At a moment when many firms are quietly retreating from DEI commitments, the data suggest internal employment practices function as a brand signal that a targeted consumer segment reads and rewards.",
+      "story_angle_primary": "For brand leaders, the testable proposition is that substantive internal policy — not Pride-month creative — is what builds trust with LGBTQ+ customers, and that the payoff runs through digital engagement. Worth examining whether your own DEI disclosures are visible and legible to customers, and whether engagement metrics among this segment track policy changes. As correlational survey evidence from one country, it indicates association, not a guaranteed revenue effect.",
+      "story_angle_secondary": "It's a window into how consumers increasingly audit companies as employers, not just as sellers — reading diversity reports and workplace policy as evidence of whether a brand's values are real.",
+      "caveats": "Cross-sectional survey of 273 self-identified LGBTQ+ consumers — cannot establish causation; stated purchase intention rather than observed spending; self-report measures subject to social desirability; single-country sample and a self-selected online panel.",
+      "journal": "Marketing Intelligence & Planning",
+      "published": "2026-11-27",
+      "doi": "10.1108/mip-09-2025-0728",
+      "paper_title": "The power of inclusivity: from inclusive workplace practices to customer trust, loyalty and purchase intention",
+      "source_id": "S29817978"
+    },
+    {
+      "work_id": "W7242575648",
+      "headline": "In AI-made ads, consumers care about entertainment — and barely about whether it's believable",
+      "the_study": "A mixed-method study first coded 1,025 relevant consumer comments (from an initial 3,579) about AI-generated promotional content, then surveyed 388 participants to test a model combining the Theory of Reasoned Action, uses-and-gratifications, and postmodern marketing ideas. In the structural model, entertainment value had the strongest positive association with attitudes toward AI-generated ads, while credibility showed no significant association. Ad attitudes fed into brand attitudes, which linked to word of mouth and brand image. A fuzzy-set QCA pointed the same way: entertainment plus design was the dominant recipe for favorable attitudes, with credibility mattering only when combined with personalization and nostalgia.",
+      "why_it_matters": "If audiences judge synthetic advertising mainly on whether it's fun to watch rather than whether it's believable, the brand-safety calculus around AI creative shifts — entertainment may buy tolerance for obviously artificial content.",
+      "story_angle_primary": "For marketers deploying generative creative, the hypothesis to test is that craft and entertainment value, not realism, carry AI-made ads — and that credibility only becomes a lever when the content is personalized or nostalgic. Because this is survey-based attitude data, pair it with real campaign tests before concluding that audiences will forgive uncanny or clearly synthetic executions at scale.",
+      "story_angle_secondary": "It hints at how quickly people are normalizing machine-made advertising: viewers appear to grade it like entertainment rather than interrogating whether what it shows is true — a useful thing to notice about your own scrolling.",
+      "caveats": "Cross-sectional survey (N=388) analyzed with SEM/fsQCA — associations, not causal effects; stated attitudes and intentions rather than behavior; comment analysis drawn from unspecified platforms; country and sampling details not reported in the abstract.",
+      "journal": "Journal of Consumer Behaviour",
+      "published": "2026-12-04",
+      "doi": "10.1002/cb.70295",
+      "paper_title": "AI as the Architect of Postmodern Marketing: Consumer Responses to AI ‐Generated Ads",
+      "source_id": "S41958068"
+    }
+  ],
+  "fact_check": [
+    {
+      "number": 1,
+      "work_id": "W7237111417",
+      "headline": "Eye level isn't the best spot for everyone: what retail sales data says about who deserves the premium shelf",
+      "verdict": "accurate",
+      "notes": "Design, brand-type distinctions and headline results match the abstract; some findings (narrow shelves, private labels on short shelves) are condensed out, and the caveats correctly flag the model-implied nature of the optimization gains.",
+      "issues": []
+    },
+    {
+      "number": 2,
+      "work_id": "W7241940364",
+      "headline": "Wanting to be different only sells when someone else can see it",
+      "verdict": "minor",
+      "notes": "Meta-analytic details (74 studies, n = 27,497, mixed-effects and hierarchical meta-regression) and the moderator list are accurate; the headline's \"only\" overstates a strengthen/weaken pattern.",
+      "issues": [
+        {
+          "label": "Absolute framing of a graded moderation result",
+          "severity": "Minor",
+          "as_written": "Wanting to be different only sells when someone else can see it",
+          "abstract_says": "CNFU’s impact on purchase behavior strengthens under high-signal conditions − characterized by product scarcity, visible prices, hedonic framing and physical settings − but weakens when signals are ambiguous or internal",
+          "problem": "The abstract reports that the uniqueness–purchase link strengthens or weakens with context, not that it disappears entirely when the signal is private; \"only sells\" implies an on/off effect.",
+          "suggested_fix": "Reword to something like \"Wanting to be different sells hardest when someone else can see it\"."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "work_id": "W7240218373",
+      "headline": "A store brand-equity score predicted what shoppers actually spent at Aldi—but only partly at Sainsbury's",
+      "verdict": "minor",
+      "notes": "Three-study structure and the Study 3 transaction results are reported accurately in the body; one story angle flattens the \"marginal\" basket-value result into a null.",
+      "issues": [
+        {
+          "label": "Marginal result described as absent",
+          "severity": "Minor",
+          "as_written": "the finding that the index maps onto frequency and basket size at a discounter but not at a mainstream grocer",
+          "abstract_says": "At mainstream retailer Sainsbury's, the scale's index is significantly associated with monthly spending, marginally associated with average basket value and not associated with purchase frequency",
+          "problem": "At Sainsbury's basket value was marginally associated, not unrelated; the story angle lumps it in with the null frequency result, which the body text had described correctly.",
+          "suggested_fix": "Say \"maps onto frequency at the discounter but not the mainstream grocer, where basket value was only marginally related\"."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "work_id": "W7240251710",
+      "headline": "Inside Nikeland: what makes Gen Z lose track of time in a brand's virtual world—and whether it pays off",
+      "verdict": "minor",
+      "notes": "Sample (165 Gen Z, PLS-SEM, 20 follow-up interviews), the three contributing flow dimensions and the path to purchase intention are accurate; the gameplay-versus-brand contrast is an inference the abstract does not test.",
+      "issues": [
+        {
+          "label": "Untested gameplay-vs-brand contrast",
+          "severity": "Moderate",
+          "as_written": "The appeal of a brand's game world has little to do with the brand itself: players reported being hooked by the right level of difficulty and the pleasure of playing",
+          "abstract_says": "The results indicate that activity-challenge balance, automaticity and intrinsic pleasure of action significantly contribute to flow in branded VWs. In turn, flow enhances both brand attitude and brand commitment.",
+          "problem": "The abstract tests which of nine flow dimensions predict flow; it never compares gameplay mechanics against brand exposure or \"branded scenery,\" so the claim that the brand itself matters little is not supported.",
+          "suggested_fix": "Limit the claim to what was tested: three experiential flow dimensions predicted flow, which in turn predicted brand attitude and commitment; drop the implied comparison with brand exposure."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "work_id": "W7237071707",
+      "headline": "Telling your own staff the brand is winning may be an underused internal branding lever",
+      "verdict": "minor",
+      "notes": "Mixed-methods design (20 interviews, survey of 496 employees), the three mediators and trait competitiveness as moderator all match; two small embellishments go slightly beyond the abstract.",
+      "issues": [
+        {
+          "label": "Moderator direction not specified in abstract",
+          "severity": "Minor",
+          "as_written": "employees' own trait competitiveness amplifying the effect",
+          "abstract_says": "finds evidence for trait competitiveness as a moderator",
+          "problem": "The abstract names trait competitiveness as a moderator but does not state the direction of the interaction; \"amplifying\" is an inference (plausible given the recruitment implication, but unverifiable from the abstract).",
+          "suggested_fix": "Write \"with employees' own trait competitiveness moderating the effect\" or mark the direction as not specified."
+        },
+        {
+          "label": "Outcome detail not in abstract",
+          "severity": "Minor",
+          "as_written": "employees who think their employer is beating rivals report more pride and more willingness to go beyond the job description",
+          "abstract_says": "The quantitative study confirms the impact of EBBC on EBBE … and validates mediating effects through brand pride, prosocial motivation and career opportunities.",
+          "problem": "The abstract reports employee-based brand equity and prosocial motivation; \"willingness to go beyond the job description\" is a specific extra-role behavior measure not named there.",
+          "suggested_fix": "Replace with the abstract's own terms (brand pride, prosocial motivation, stronger employee-based brand equity)."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "work_id": "W7240935740",
+      "headline": "\"X is the new Y\": why borrowing a familiar phrase makes a brand look culturally fluent",
+      "verdict": "minor",
+      "notes": "Post count, template examples, cultural-capital mechanism and the familiarity boundary condition all match; the backfire condition is stated more definitively than the abstract does.",
+      "issues": [
+        {
+          "label": "Hedged backfire stated as certain reversal",
+          "severity": "Minor",
+          "as_written": "Critically, the effect reversed when the audience did not recognize the original template.",
+          "abstract_says": "Critically, however, snowclone use can backfire if consumers are unfamiliar with the template.",
+          "problem": "The abstract says the effect can backfire; the digest asserts it reversed, dropping the conditional and implying a demonstrated sign flip in all such cases.",
+          "suggested_fix": "Write \"the effect can backfire when the audience does not recognize the original template\"."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "work_id": "W7234152819",
+      "headline": "A trusted livestream host helps unknown brands far more than famous ones",
+      "verdict": "minor",
+      "notes": "Pilot on YSL Beauty livestream data plus four experiments, the brand-credibility mediator and the brand-awareness moderator are reported accurately; the \"why it matters\" turns a weaker effect into near-zero return.",
+      "issues": [
+        {
+          "label": "Weaker moderation read as no benefit",
+          "severity": "Minor",
+          "as_written": "while established brands get comparatively little incremental lift",
+          "abstract_says": "the positive effect of anchor credibility is stronger for brands with low brand awareness than for those with high brand awareness",
+          "problem": "The abstract reports a weaker — not negligible — effect for high-awareness brands; \"comparatively little incremental lift\" risks reading as no meaningful return for established brands.",
+          "suggested_fix": "Say the effect is weaker, not absent, for well-known brands."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "work_id": "W7239421865",
+      "headline": "Plain images beat video: what actually drives engagement on airline brand pages",
+      "verdict": "minor",
+      "notes": "All reported results (message orientation, low-rich image posts, firm size, seasonality, culture moderation) match the abstract; the consumer angle generalizes a 12-airline Facebook dataset to feeds in general.",
+      "issues": [
+        {
+          "label": "Over-generalization to all social feeds",
+          "severity": "Minor",
+          "as_written": "The reason your feed is full of flat, simple brand images isn't laziness — those are the posts people actually stop for, while the expensive cinematic ones often scroll past.",
+          "abstract_says": "Drawing on a data set of Facebook (FB) brand posts from 12 airline brands over a six-month period … low-rich content (image-based posts) yielded the strongest overall engagement.",
+          "problem": "The finding is correlational and limited to Facebook posts from 12 airline brands; presenting it as the explanation for what is in any reader's feed overstates scope, and \"cinematic ones often scroll past\" is not measured.",
+          "suggested_fix": "Scope the claim to airline brand pages on Facebook in this dataset and drop the assertion about expensive video being scrolled past."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "work_id": "W7225780507",
+      "headline": "Who you let sell on your platform changes what shoppers think of your platform",
+      "verdict": "accurate",
+      "notes": "Design (two randomized experiments, quota-sampled German consumers), the localness/globalness spillovers, the environmental-consciousness role and the brand-origin moderator all match; the abstract's \"selectively moderates\" is slightly simplified but not misleading.",
+      "issues": []
+    },
+    {
+      "number": 10,
+      "work_id": "W7238791016",
+      "headline": "Countries with more insecure narcissists buy louder logos",
+      "verdict": "minor",
+      "notes": "Country count, years, respondent base, coefficient (b = 1.17, p = 0.043) and the authors' robustness caveats are all reported faithfully; the headline converts search interest into purchasing, and the \"holding GN constant\" condition is dropped.",
+      "issues": [
+        {
+          "label": "Search interest presented as buying",
+          "severity": "Minor",
+          "as_written": "Countries with more insecure narcissists buy louder logos",
+          "abstract_says": "we measure a market's prominence preference, the slope of its calibrated Google Trends interest across up to 21 luxury brands on their measured logo prominence",
+          "problem": "The outcome is relative Google Trends search interest, not sales or purchases; the headline asserts buying behavior, which the digest's own caveat correctly disclaims.",
+          "suggested_fix": "Reword to \"search more for louder logos\" or \"lean toward loud-logo luxury in search interest\"."
+        },
+        {
+          "label": "Dropped statistical condition",
+          "severity": "Minor",
+          "as_written": "markets higher in vulnerable narcissism — the approval-seeking kind — showed a stronger pull toward loud, conspicuously branded luxury (b = 1.17, p = 0.043)",
+          "abstract_says": "markets higher in VN preferred loud brands once GN was held constant (b = 1.17, p = 0.043)",
+          "problem": "The estimate holds only with grandiose narcissism controlled; omitting that condition makes the association look simpler than reported.",
+          "suggested_fix": "Add \"once grandiose narcissism was held constant\"."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "work_id": "W7241956483",
+      "headline": "When a brand steals a subculture, the internet writes the exposé in memes",
+      "verdict": "accurate",
+      "notes": "Design, meme count, brands and the \"divulgent\" disclosure finding all match the abstract; caveats correctly mark the work as interpretive.",
+      "issues": []
+    },
+    {
+      "number": 12,
+      "work_id": "W7234554960",
+      "headline": "The salesforce that isn't on your payroll: inside how commission-only brand agents actually operate",
+      "verdict": "accurate",
+      "notes": "Definition of gig sellers, the effectual-vs-predictive finding, and the outcome corridors all track the abstract; caveats correctly note the effective-agent sample and missing sample details.",
+      "issues": []
+    },
+    {
+      "number": 13,
+      "work_id": "W7233776504",
+      "headline": "Why \"The\" in front of your brand name may be worth more than you think",
+      "verdict": "accurate",
+      "notes": "Six studies (five fictitious-brand experiments plus one real-world analysis), the originality mechanism, and both boundary conditions (imitator brands, competitive categories) are reported correctly.",
+      "issues": []
+    },
+    {
+      "number": 14,
+      "work_id": "W7235723011",
+      "headline": "When an influencer trashes your brand, it hurts far more if the influencer is human",
+      "verdict": "accurate",
+      "notes": "2x3 designs, café/airline contexts, soft/hard brand hate and the psychological contract breach mechanism all match; caveats correctly note stated intentions and missing sample sizes.",
+      "issues": []
+    },
+    {
+      "number": 15,
+      "work_id": "W7236293431",
+      "headline": "Dead celebrities drive engagement for ethical fashion brands on Instagram",
+      "verdict": "minor",
+      "notes": "Sample, tools and core finding are accurate; the direction of the minimalist-visuals moderation is asserted beyond what the abstract states, and the \"reputational volatility\" claim is an inference.",
+      "issues": [
+        {
+          "label": "Direction of moderator asserted",
+          "severity": "Minor",
+          "as_written": "with the effect strongest for more visible and older celebrities and amplified by minimalist visuals",
+          "abstract_says": "The effect is moderated by minimalist visuals and celebrity traits, mediated by moral resonance. More visible and older celebrities perform best.",
+          "problem": "The abstract states that minimalist visuals moderate the effect but does not say the moderation is positive (amplifying); the digest specifies a direction that cannot be confirmed from the abstract, and the story angle then recommends \"stripped-back visuals\" on that basis.",
+          "suggested_fix": "Say minimalist visuals moderated the effect (direction not specified in the abstract), or mark the amplifying direction as unverifiable from the abstract."
+        },
+        {
+          "label": "Unsupported benefit claim",
+          "severity": "Minor",
+          "as_written": "legacy figures who carry moral authority without the reputational volatility of living endorsers",
+          "abstract_says": "Necro-Celebrity endorsements significantly enhance engagement ... mediated by moral resonance.",
+          "problem": "The study measured engagement and moral resonance; it did not compare reputational risk of deceased versus living endorsers.",
+          "suggested_fix": "Drop or clearly label the reputational-volatility comparison as commentary rather than a study finding."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "work_id": "W7228341051",
+      "headline": "Consumers nursing a crush respond to completely different ad appeals",
+      "verdict": "minor",
+      "notes": "Study count, sample sizes, manipulations and the relational-uncertainty mediation all match; the caveat's claim that the studies were online is not supported by the abstract.",
+      "issues": [
+        {
+          "label": "Study mode stated as online",
+          "severity": "Minor",
+          "as_written": "Three online experiments with stated brand preferences, not real purchases",
+          "abstract_says": "Study 1 (N = 236) measured naturally occurring romantic crushes while experimentally manipulating goal specificity and goal-pursuit focus. Study 2 (N = 229) experimentally induced a romantic-crush state ... Study 3 (N = 300) directly examined the proposed mechanism",
+          "problem": "The abstract never says the studies were run online, and the digest itself notes no sample-source information is given; describing them as online experiments goes beyond the abstract.",
+          "suggested_fix": "Change to \"three experiments\" and note the administration mode is unverifiable from the abstract."
+        },
+        {
+          "label": "Framing as online-experiment evidence",
+          "severity": "Minor",
+          "as_written": "bearing in mind this is online-experiment evidence, not campaign data",
+          "abstract_says": "Three studies examine these predictions. Study 1 (N = 236) ... Study 2 (N = 229) ... Study 3 (N = 300)",
+          "problem": "Same unsupported \"online\" descriptor repeated in the story angle.",
+          "suggested_fix": "Say \"experimental evidence, not campaign data.\""
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "work_id": "W7241658821",
+      "headline": "White gloves, bigger price tags: the small service ritual that makes luxury feel luxurious",
+      "verdict": "minor",
+      "notes": "Two video-based experiments, the 2x2 design, both mechanisms and the sanctity-only WTP pathway are reported accurately; the power-distance moderator is generalized slightly beyond its stated scope.",
+      "issues": [
+        {
+          "label": "Moderator scope generalized",
+          "severity": "Minor",
+          "as_written": "and the effects were stronger among consumers with high power-distance beliefs",
+          "abstract_says": "Both mechanisms explain these effects, while power distance beliefs strengthen the indirect effects. [Study 1]",
+          "problem": "The abstract reports power distance as strengthening the indirect (mediated) effects in Study 1 only; the digest presents it as a general strengthening of the effects across both studies.",
+          "suggested_fix": "Specify that power-distance beliefs strengthened the indirect effects in Study 1."
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "work_id": "W7240094467",
+      "headline": "When luxury gets too easy to buy, loyal fans don't just drift — they want revenge",
+      "verdict": "minor",
+      "notes": "The staged chain and the dual role of brand attachment are reported correctly, but the story angle converts \"brand attachment\" into \"heavy buyers,\" which the abstract does not support and the caveats contradict.",
+      "issues": [
+        {
+          "label": "Attachment recast as heavy buyers",
+          "severity": "Moderate",
+          "as_written": "The research also implies heavy buyers are the most emotionally volatile group, so segmented communication and genuine exclusivity signals for that tier are worth testing.",
+          "abstract_says": "Luxury brand attachment strengthens the betrayal–love-becomes-hate relationship but weakens the betrayal–punishment relationship. ... future research should test high-spending consumers or private-client groups",
+          "problem": "The moderator was psychological attachment to the brand, not purchase volume or spend; the abstract explicitly flags that high-spending and private-client consumers were not sampled, which the digest's own caveat repeats. Recommending action for a \"heavy buyer\" tier misreads the finding.",
+          "suggested_fix": "Replace \"heavy buyers\" with \"highly attached consumers\" and note that high-spending/private-client segments were not studied."
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "work_id": "W7239729386",
+      "headline": "How a company treats its LGBTQ+ staff shows up in what LGBTQ+ shoppers buy",
+      "verdict": "minor",
+      "notes": "N, method, the 15-firm stimuli and the engagement-vs-association comparison are accurate; two sampling details in the caveats are not in the abstract.",
+      "issues": [
+        {
+          "label": "Sampling details not in abstract",
+          "severity": "Minor",
+          "as_written": "single-country sample and a self-selected online panel",
+          "abstract_says": "Partial Least Square-Structural Equation Modeling (PLS-SEM) was employed to analyze survey data from 273 LGBTQ+ consumers",
+          "problem": "The abstract gives no country and no recruitment source; the digest asserts both a single-country sample and a self-selected online panel.",
+          "suggested_fix": "State that country and recruitment method are not reported in the abstract."
+        },
+        {
+          "label": "Headline implies purchase behavior",
+          "severity": "Minor",
+          "as_written": "How a company treats its LGBTQ+ staff shows up in what LGBTQ+ shoppers buy",
+          "abstract_says": "customers' brand association, social media engagement and trust serve as important pathways linking employee support to consumer purchase intention",
+          "problem": "The outcome is stated purchase intention in a cross-sectional survey, not observed purchasing; the headline reads as behavioral, though the body and caveats correct this.",
+          "suggested_fix": "Reword to \"...shows up in what LGBTQ+ shoppers say they'll buy\" or similar."
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "work_id": "W7242575648",
+      "headline": "In AI-made ads, consumers care about entertainment — and barely about whether it's believable",
+      "verdict": "accurate",
+      "notes": "Comment counts, N=388, theory base, the SEM pattern (entertainment strongest, credibility non-significant) and the fsQCA configurations all match; associational language is used throughout.",
+      "issues": []
+    }
+  ],
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 20,
+    "skipped_reason": "",
+    "partial_reason": "",
+    "by_work": {}
+  },
+  "sections": {
+    "trends": "**Convergent findings**\n- **Brand type keeps deciding whether a lever works at all.** The previous run found third-person narrative lifting only luxury brands (W7225002492), AI imagery helping low-authenticity and harming high-authenticity brands (W7225395232), and participatory sustainability paying only for large brands (W7222271096). The new batch adds three more: premium shelf position pays for national brands while private labels gain more from extra facings in \"Eye level isn't the best spot for everyone\" (W7237111417); host credibility builds loyalty far more for unknown brands in \"A trusted livestream host helps unknown brands far more than famous ones\" (W7234152819); and the definite-article advantage shrinks in crowded categories in \"Why 'The' in front of your brand name may be worth more than you think\" (W7233776504).\n- **The engagement orthodoxy takes another hit.** \"Likes predicted loyalty. Comments and shares didn't.\" (W7225177897) and \"Brands that match their own colors get fewer likes\" (W7224579614) questioned high-effort engagement and rigid brand consistency; \"Plain images beat video\" (W7239421865) now finds low-richness image posts outperforming expensive video on airline brand pages, pushing the same conclusion into production budgets.\n- **Audiences, not brand teams, author brand meaning.** \"Influencer brands are partly built by the fans\" (W7224833109) showed follower hashtags constructing a creator's brand; \"When a brand steals a subculture, the internet writes the exposé in memes\" (W7241956483) shows the darker version, with 454 JUUL-era memes converting a cool myth into public evidence against the brand.\n- **Retailer and private-label branding continues to look structurally different from product branding.** \"In online private label, a credible influencer does what a brand name can't\" (W7225259429) found borrowed credibility substituting for absent heritage; \"A store brand-equity score predicted what shoppers actually spent at Aldi\" (W7240218373) finds a retailer-specific equity index tracking real spending more completely at a discounter than at a mainstream grocer.\n\n**Advances**\n- **Virtual influencers move from how they're built to what they cost you when things go wrong.** \"The people who build virtual influencers deliberately add flaws to make them believable\" (W7225296753) documented engineered para-authenticity from the practitioner side; \"When an influencer trashes your brand, it hurts far more if the influencer is human\" (W7235723011) supplies the consumer-side counterpart — audiences form a psychological contract with human creators and not with avatars, so virtual talent carries lower downside risk.\n- **The AI-creative question shifts from disclosure to craft.** \"Admitting an ad is AI-made backfires — but only for brands built on authenticity\" (W7225395232) made labeling the risk variable; \"In AI-made ads, consumers care about entertainment — and barely about whether it's believable\" (W7242575648) finds credibility showing no significant association with ad attitudes at all, with entertainment and design carrying the load — suggesting the brand-safety worry may be misplaced relative to the production-quality one.\n- **Immersive branding gets a mechanism.** After \"Virtual stores make escapists want to try more things\" (W7224784284) and \"For disabled consumers in the metaverse, brand love does something unusual\" (W7221050035) established immersive environments as a branding context, \"Inside Nikeland\" (W7240251710) narrows it to three flow dimensions — challenge balance, automaticity, intrinsic pleasure — and finds gameplay, not branded scenery, driving brand attitude and commitment.\n- **Internal branding broadens from risk management to motivation and signaling.** \"Teaching employees the brand story backfires on women when they're angry at work\" (W7221327304) treated internal branding as uneven reputation insurance; \"Telling your own staff the brand is winning may be an underused internal branding lever\" (W7237071707) tests competitive performance news as a positive driver, and \"How a company treats its LGBTQ+ staff shows up in what LGBTQ+ shoppers buy\" (W7239729386) shows employment practice being read by customers as a brand signal.\n- **Brand labor outside the payroll gets priced and mapped.** \"What a brand shout-out on Instagram is actually worth to a creator\" (W4412752420) valued exposure at roughly a week of growth; \"The salesforce that isn't on your payroll\" (W7234554960) maps the commission-only agent's career arc and finds effectual improvisation, not pipeline planning, behind the effective ones.\n- **Activism research moves from stance-taking to substance.** \"Why small brands kept their activist stances in 2025 while big ones backed away\" (W7222731158) argued conviction has to be embedded in people; W7239729386 offers the measurable version — internal LGBTQ+ employment policy, not Pride creative, is what links to trust and loyalty in a targeted segment.\n\n**Counterpoints**\n- **Scarcity: corrosive last time, necessary this time.** \"Scarcity can sour a collab\" (W7224853290) found scarcity weakening the emotional route to advocacy, and W7225002492 found only demand-side scarcity helping. The new meta-analysis \"Wanting to be different only sells when someone else can see it\" (W7241940364) finds the need-for-uniqueness-to-purchase link strongest precisely under scarce, publicly visible conditions. The reconciliation worth reporting: scarcity appears to work as a *signal others can read* and fail as a *purchase obstacle*.\n- **Too available is also a failure state.** Where the previous batch's worry was over-restricted supply, \"When luxury gets too easy to buy, loyal fans don't just drift — they want revenge\" (W7240094467) finds democratization producing embarrassment, betrayal and a desire to punish, most intensely among the most attached customers.\n\n**New themes**\n- **Physical retail choreography and shelf economics:** W7237111417 on planogram position by brand type and \"White gloves, bigger price tags\" (W7241658821) on ceremonial service cues raising willingness to pay — neither has a precedent in the previous digest.\n- **Platform curation as positioning:** \"Who you let sell on your platform changes what shoppers think of your platform\" (W7225780507) treats third-party seller mix as a brand lever rather than a merchandising one.\n- **Country-level psychographics:** \"Countries with more insecure narcissists buy louder logos\" (W7238791016) scales an individual-level status finding to 30 national markets, with candid robustness problems.\n- **Transient states over stable segments:** \"Consumers nursing a crush respond to completely different ad appeals\" (W7228341051).\n- **Linguistic micro-levers in brand copy:** snowclones in \"'X is the new Y'\" (W7240935740) and the definite article in W7233776504.",
+    "feature_pitch": "**The pattern:** Several studies in this batch converge on the idea that status and distinction are produced socially rather than privately — they only pay when a bystander can read the signal. The meta-analysis \"Wanting to be different only sells when someone else can see it\" (W7241940364) finds the uniqueness-to-purchase link strongest under scarce, visibly priced, in-person conditions and weakest when the signal is ambiguous; \"Countries with more insecure narcissists buy louder logos\" (W7238791016) ties loud-logo preference to approval-seeking rather than confidence; \"When luxury gets too easy to buy, loyal fans don't just drift — they want revenge\" (W7240094467) locates the damage in *embarrassment* at being seen with the product; \"White gloves, bigger price tags\" (W7241658821) shows willingness to pay rising from visible handling ritual through symbolic \"sanctity\"; and \"'X is the new Y'\" (W7240935740) finds a cultural-fluency signal that reverses when the audience misses the reference.\n\n**Why pitch this now:** Luxury is in a demand slump while the quiet-luxury-versus-logomania argument, the dupe economy and the mass-collab pipeline all run at once — and these studies suggest the deciding variable is not the product or the price but whether an audience is present and can decode what it's looking at.\n\n**Angle:** A feature arguing that premium branding is an audience-legibility business: what the evidence says about which exclusivity cues actually transmit, why the most attached customers are the ones who turn hostile when a brand becomes too visible, and why ritual and theater may outperform product change. Written for luxury, premium retail and brand strategy readers, with a general-interest consumer-psychology thread on why status spending collapses the moment nobody is watching.\n\n**Potential headlines:**\n- Exclusivity only converts when other people can see it\n- The loud logo is a request for reassurance, not a display of confidence\n- Why your favorite brand going mainstream feels like a betrayal\n\n**Potential outlets:**\n- **Vogue Business** — the logo-prominence-by-market finding and the democratization backlash speak directly to its readers' live decisions about monogram lines, entry-price tiers and regional assortment.\n- **The Atlantic** — well suited to the cultural essay on approval-seeking as the engine of status consumption, and on embarrassment as a consumer emotion.\n- **Marketing Week** — brand-strategy readership that would act on the practical turn: auditing whether exclusivity cues are publicly legible, and measuring embarrassment alongside brand equity.\n- **Bloomberg Businessweek** — pairs the luxury slowdown it already covers with evidence on which signaling levers still move willingness to pay.",
+    "pitch_ideas": "- **Eye level isn't the best spot for everyone (Work ID W7237111417):** Real planogram and sales data showing premium shelf position pays for national brands while private labels do better with more facings — a negotiating brief for category managers, for a retail or CPG trade news feature, with a consumer explainer on the engineered shelf.\n- **Wanting to be different only sells when someone else can see it (Work ID W7241940364):** 74 studies and 27,497 participants recast uniqueness marketing as a visibility problem, not a personality-targeting one — customization tools and brand equity don't carry the signal — for a brand-strategy trade explainer or CMO column.\n- **A store brand-equity score predicted what shoppers actually spent at Aldi (Work ID W7240218373):** A retailer brand tracker validated against real transaction data, with the equity-to-behavior link working differently at a discounter than at a mainstream grocer — for a grocery-retail trade piece or a marketing-measurement column.\n- **Inside Nikeland (Work ID W7240251710):** The design brief for branded virtual worlds is playability and challenge calibration, not brand exposure — three of nine flow dimensions did the work — for a gaming/metaverse marketing trade explainer.\n- **Telling your own staff the brand is winning (Work ID W7237071707):** Competitive performance news as an internal branding asset, routed through pride, prosocial motivation and career prospects — and competitiveness as a recruitment screen — for an internal-comms or employer-brand trade piece.\n- **\"X is the new Y\" (Work ID W7240935740):** 60,000+ posts plus experiments showing borrowed phrasal templates buy cultural capital — and reverse when the audience misses the reference, which is the pretest most teams skip — for an advertising/copywriting trade feature or a language-and-culture general-interest piece.\n- **A trusted livestream host helps unknown brands far more than famous ones (Work ID W7234152819):** Host credibility as a substitute for brand knowledge, which argues for measuring livestream ROI differently by brand tier — for a social-commerce trade explainer.\n- **Plain images beat video (Work ID W7239421865):** Six months of airline Facebook posts suggesting cognitive ease beats production value, with national culture moderating what works — for a social-media marketing trade brief ahead of content-budget season.\n- **Who you let sell on your platform changes what shoppers think of your platform (Work ID W7225780507):** Seller curation as an unacknowledged positioning lever that can make a marketplace read local or global without touching its messaging — for a marketplace/e-commerce trade explainer or a platform-strategy column.\n- **Countries with more insecure narcissists buy louder logos (Work ID W7238791016):** A rare attempt to scale status psychology to 30 national markets via search behavior — pitch it with the authors' own robustness caveats front and center — for a luxury-business feature or a data-skeptical consumer-psychology column.\n- **When a brand steals a subculture, the internet writes the exposé in memes (Work ID W7241956483):** \"Cultural hijack\" as a diagnosable failure mode, where backlash arrives as viral documentation rather than boycott and becomes the record regulators see — for a brand-reputation or PR trade feature, with a general-interest read on memes as folk journalism.\n- **The salesforce that isn't on your payroll (Work ID W7234554960):** Effective commission-only agents improvise from available means while brands manage them with forecasts and pipelines borrowed from salaried sales — for a sales-and-channel trade piece, with a careers/side-hustle version on where gig selling actually ends.\n- **Why \"The\" in front of your brand name may be worth more than you think (Work ID W7233776504):** A three-letter naming cue that signals originality — and fades in exactly the crowded categories where most new brands launch — for a brand-identity trade explainer or a language column in a general-interest outlet.\n- **When an influencer trashes your brand, it hurts far more if the influencer is human (Work ID W7235723011):** Virtual influencers carry lower blowback risk because audiences don't form the same implicit contract with them — a new variable in the human-versus-AI talent decision — for an influencer-marketing trade feature or a CMO-audience column.\n- **Dead celebrities drive engagement for ethical fashion brands on Instagram (Work ID W7236293431):** \"Necro-Branding\" as a moral-authority lever for sustainability brands, strongest with older, more visible figures and minimalist visuals — plus the estate-rights and taste questions the data can't settle — for a fashion-marketing trade feature or a general-interest culture piece.\n- **Consumers nursing a crush respond to completely different ad appeals (Work ID W7228341051):** Transient emotional states, not stable traits, flipping the winning creative frame from process-focused to outcome-focused — for a consumer-psychology explainer in a general-interest outlet, with a targeting-strategy version for the trades.\n- **White gloves, bigger price tags (Work ID W7241658821):** Perceived luxury produced by choreography — and the symbolic \"sanctity\" route, not the hygiene route, is what moves willingness to pay — for a retail-operations or luxury-service trade piece, with a consumer angle on separating the product from the ritual.\n- **When luxury gets too easy to buy (Work ID W7240094467):** A staged breakdown from embarrassment to betrayal to the desire to punish, hitting the most attached customers hardest — monitor embarrassment, not just equity scores — for a luxury-business feature or a brand-strategy column.\n- **How a company treats its LGBTQ+ staff shows up in what LGBTQ+ shoppers buy (Work ID W7239729386):** Using real firms' published DEI policies as stimuli, with social media engagement as the strongest route to trust — timely against the corporate DEI retreat — for a brand-purpose or PR trade feature, with a general-interest piece on consumers auditing companies as employers.\n- **In AI-made ads, consumers care about entertainment — and barely about whether it's believable (Work ID W7242575648):** Credibility showed no significant association with attitudes while entertainment and design dominated — which reframes the brand-safety debate around craft rather than realism — for an AI-and-advertising trade feature."
+  }
+}
