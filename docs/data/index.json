@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 52,
+  "run_count": 53,
   "topics": [
     "advertising",
     "ai & marketing technology",
@@ -17,6 +17,16 @@
     "sustainability & ethical consumption"
   ],
   "runs": [
+    {
+      "id": "marketing-research-digest-ai-marketing-technology-2026-12-07",
+      "title": "Marketing Research Digest — AI & Marketing Technology — 2026-12-07",
+      "topic": "ai & marketing technology",
+      "run_date": "2026-12-07",
+      "study_count": 18,
+      "total_issues": "25 (22 Minor, 3 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 96
+    },
     {
       "id": "marketing-research-digest-branding-2026-12-05",
       "title": "Marketing Research Digest — Branding — 2026-12-05",
