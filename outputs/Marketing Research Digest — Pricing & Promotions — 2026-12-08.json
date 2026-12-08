@@ -1,0 +1,524 @@
+{
+  "schema": 1,
+  "model": "claude-opus-5",
+  "run_date": "2026-12-08",
+  "days_back": 60,
+  "window_from": "2026-10-09",
+  "window_to": "2026-12-08",
+  "focus": "Pricing & Promotions",
+  "topic": "pricing & promotions",
+  "query": "pricing OR price OR discount OR \"sales promotion\" OR \"price promotion\" OR coupon OR subscription OR \"price fairness\" OR \"dynamic pricing\" OR \"free shipping\"",
+  "journals_searched": 177,
+  "journals_not_indexed": [
+    "Journal of Consumer Satisfaction, Dissatisfaction and Complaining Behavior",
+    "Journal of Services Research",
+    "Journal of Selling",
+    "Journal of Empirical Generalisations in Marketing Science",
+    "Journal of Public Relations Education",
+    "Asian Journal of Marketing (SING)",
+    "Journal of Marketing Trends",
+    "Admap",
+    "Kantar Perspectives / BrandZ",
+    "Marketing Science Institute Working Paper Series",
+    "Nielsen / NIQ Insights",
+    "Think with Google"
+  ],
+  "screening": {
+    "found": 169,
+    "not_research": 2,
+    "no_abstract": 34,
+    "off_topic": 0,
+    "already_covered": 47,
+    "over_journal_cap": 4,
+    "over_cap": 42,
+    "sent": 40
+  },
+  "primary_audience": "marketers and brand leaders",
+  "secondary_audience": "general readers and consumers",
+  "studies": [
+    {
+      "work_id": "W4389132040",
+      "headline": "What a platform knows about you — and what it should sell to its sellers",
+      "the_study": "Researchers collected granular microdata from Steam, the dominant PC gaming platform, covering individual consumers' purchases and actual game-playing behavior, and used it to estimate highly heterogeneous demand for games. They then built an equilibrium model of competing sellers setting targeted prices and simulated every possible way the platform could slice and share consumer information. The profit-maximizing information design — one that separates genuinely different consumer types while accounting for how sharing data changes competition between sellers — delivered substantially higher profits than straightforward demand-based rules that ignore competitive response.",
+      "why_it_matters": "Marketplaces sitting on consumer data face a real strategic question about how much of it to hand to sellers: more granular targeting can intensify price competition and destroy value rather than create it.",
+      "story_angle_primary": "For platform and retail-media leaders: audience segments sold to sellers are a pricing lever, not just an ad product. The lesson to test is that the best segmentation is not the most predictive one — it is the one that holds up once competing sellers all react to it.",
+      "story_angle_secondary": "The price you see online may increasingly depend on what the platform has inferred about you from behavior you didn't think was being watched — in this case, how many hours you actually played the games you bought.",
+      "caveats": "Single platform and single category (PC video games); the headline profit comparisons come from counterfactual simulations rather than an implemented field test.",
+      "journal": "Marketing Science",
+      "published": "2026-11-24",
+      "doi": "10.1287/mksc.2023.0518",
+      "paper_title": "Platform Information Design and Competitive Price Targeting",
+      "source_id": "S163534328"
+    },
+    {
+      "work_id": "W7237331513",
+      "headline": "Your sale price doesn't have to be red: five experiments find color mismatch costs nothing",
+      "the_study": "Across five between-subjects experiments, researchers varied the colors used for the original price and the discounted price in promotional displays (red, blue, green, black), including conditions that crossed color match versus mismatch with product type (utilitarian versus hedonic) and with consumers' level of elaboration. Purchase intention was the main outcome, with ad attitude and willingness to pay also measured. In every study, color inconsistency between the struck-through price and the promotional price failed to reduce purchase intention — even in a study where persuasion knowledge was demonstrably activated.",
+      "why_it_matters": "It is a convergent null on a design detail that retailers and agencies often agonize over, suggesting creative energy spent policing price-tag color consistency is better spent elsewhere.",
+      "story_angle_primary": "For retail and e-commerce teams: treat price-tag color rules as an open question rather than received wisdom, and consider running your own live A/B test before mandating brand-wide promotional color standards — this evidence says mismatch is unlikely to be the thing suppressing conversion.",
+      "story_angle_secondary": "Shoppers may be less swayed by the cosmetics of a discount than the discount industry assumes; in these studies, noticing the persuasion attempt didn't translate into buying less.",
+      "caveats": "Experimental studies using purchase intention and willingness to pay rather than observed purchases; sample details and country not specified in the abstract; null findings require independent replication at scale before being treated as settled.",
+      "journal": "Marketing Intelligence & Planning",
+      "published": "2026-11-24",
+      "doi": "10.1108/mip-12-2024-0857",
+      "paper_title": "Mismatch between original and promotional price colors does not inhibit purchase intention",
+      "source_id": "S29817978"
+    },
+    {
+      "work_id": "W7242646275",
+      "headline": "Parents picking a babysitter app: price fairness builds trust, reviews kill doubt — and they're not the same job",
+      "the_study": "Two studies examined how parents choose caregivers on childcare on-demand service platforms. Study 1 surveyed 777 parents of young children using PLS structural equation modeling and found trust strongly predicted purchase intention, driven mainly by perceived price fairness and helpful electronic word-of-mouth, while performance ambiguity suppressed it. Study 2, a 2x2 experiment with 292 parents, showed that listing informativeness raised purchase intention by building trust, whereas eWOM helpfulness worked through a different route — reducing ambiguity about how the service would actually perform.",
+      "why_it_matters": "It separates two platform cues that are usually lumped together, implying that detailed credentials and structured reviews solve different consumer problems and should not be traded off against each other.",
+      "story_angle_primary": "For platform and service marketers in high-stakes categories: audit whether your listing page does both jobs — verified credentials and transparent pricing for trust, structured comparable reviews for ambiguity — rather than over-investing in one. Note this is survey plus scenario evidence, so treat it as a hypothesis to test on live listings.",
+      "story_angle_secondary": "When the stakes are personal — your child, your home, your health — a fair, transparent price isn't just about money; this research suggests it reads as a signal that the provider is trustworthy at all.",
+      "caveats": "Study 1 is cross-sectional and cannot establish causation; Study 2 uses a scenario-based experiment with stated purchase intentions (roughly 73 per cell); single service category; country not specified in the abstract.",
+      "journal": "Journal of Services Marketing",
+      "published": "2026-12-07",
+      "doi": "10.1108/jsm-02-2026-0113",
+      "paper_title": "Navigating childcare choice: when signals build trust versus reduce ambiguity",
+      "source_id": "S180851279"
+    },
+    {
+      "work_id": "W7147458877",
+      "headline": "Your Next Customer May Be a Bot — And It Hates Countdown Timers",
+      "the_study": "Researchers used the Agentyx simulation environment to run repeated choice experiments with six AI models shopping across eight product categories, systematically varying seven promotional cues (assurance badges, scarcity messages, strike-through pricing, countdown timers, social proof, vouchers, and bundles) along with price, star ratings, review counts, product identity, and on-screen position. Cues shown visually in a storefront mostly *reduced* an agent's probability of picking a product, while the same cues delivered as structured text in a product feed produced more varied and often positive effects — social proof especially. Agents also showed a positional bias, favoring items at the top of visual grids or early in lists, and responded consistently to the boring stuff: lower prices, higher ratings, more reviews.",
+      "why_it_matters": "As shopping agents start making purchases on consumers' behalf, the entire visual grammar of e-commerce promotion — urgency banners, slashed prices, blinking timers — may be worthless or actively counterproductive, while clean structured data about price and ratings becomes the real currency.",
+      "story_angle_primary": "Brands should start auditing their product feeds the way they audit their creative: test whether the promotional furniture that lifts human conversion suppresses agent selection, and consider whether machine-readable attributes (price, rating, review count, structured social proof) deserve as much investment as storefront design. These are simulations, not live agentic commerce at scale, so treat the findings as a hypothesis to test rather than a settled rulebook.",
+      "story_angle_secondary": "If you delegate shopping to an AI assistant, it may be far less susceptible to the pressure tactics that work on you — but it has biases of its own, like preferring whatever appears at the top of the page. Which means 'let the bot decide' is not the same as 'get the best deal.'",
+      "caveats": "Simulation environment rather than live transactions with real money; agent behavior depends on specific model versions and prompt setups that change rapidly; eight product categories and six models only; no human comparison group reported.",
+      "journal": "Journal of Interactive Marketing",
+      "published": "2026-12-03",
+      "doi": "10.1177/10949968261516477",
+      "paper_title": "EXPRESS: Marketing to Machines: How AI Agents Respond to Promotional Cues",
+      "source_id": "S92709572"
+    },
+    {
+      "work_id": "W7238814388",
+      "headline": "Shoppers Will Wait for a Delivery — If You Promise Exactly When It Lands",
+      "the_study": "A scenario-based survey of 398 respondents simulated peak-hour ordering on an instant-retail (quick-commerce) platform, asking whether consumers would accept a 'deterministic delayed delivery' option — a slower but guaranteed-time slot — instead of immediate dispatch. Using PLS structural equation modeling, the authors found stated willingness to accept the delay was tied to perceived control, delivery certainty, and compensatory value rather than speed-versus-price tradeoffs alone. Price-sensitive respondents showed a stronger link between expectation effects and perceived quality.",
+      "why_it_matters": "Quick-commerce platforms bleed margin on peak-hour rush fulfillment; this suggests certainty, not just discounts, may be enough to shift some demand into cheaper delivery windows.",
+      "story_angle_primary": "Worth testing in live operations: offer a precise guaranteed window rather than a vague 'later' option, and pair it with a modest credit or voucher — the study implies the promise of certainty does much of the persuasive work that retailers currently try to buy with discounts. Stated willingness in a survey is a long way from observed checkout behavior, so A/B test before rebuilding the fulfillment menu.",
+      "story_angle_secondary": "Impatience may be less about speed than about not knowing. People say they'll happily wait longer when they're told exactly when the package arrives — the anxiety of an open-ended wait is what they're really paying to avoid.",
+      "caveats": "Scenario-based survey measuring stated willingness, not real orders; cross-sectional, so causation cannot be established; single market and single retail format (instant retail/O2O); results rest entirely on self-reported intentions in a hypothetical peak-hour situation.",
+      "journal": "Asia Pacific Journal of Marketing and Logistics",
+      "published": "2026-11-24",
+      "doi": "10.1108/apjml-06-2026-1418",
+      "paper_title": "Trading immediacy for control: consumer acceptance of deterministic delayed delivery in instant retail",
+      "source_id": "S191031105"
+    },
+    {
+      "work_id": "W7239799538",
+      "headline": "Price-Checking on Your Phone Is the Best Defense Against Impulse Buying",
+      "the_study": "A survey of 455 Chinese beauty shoppers, analyzed with PLS structural equation modeling, mapped how five dimensions of omnichannel experience feed perceived enjoyment, the urge to buy, and actual impulse purchases. Connectivity, flexibility, and personalization related directly to impulse buying; integration and consistency did not. Critically, the link between feeling the urge and actually buying was weaker among consumers who showroom more — that is, who compare prices on their phones while in store.",
+      "why_it_matters": "It identifies which omnichannel investments convert impulse into revenue and which merely build engagement, and it quantifies showrooming as a leak in the impulse funnel.",
+      "story_angle_primary": "If the goal is immediate conversion, the study points to connectivity, flexibility, and personalization — not the integration and consistency that dominate omnichannel roadmaps. It also suggests mobile price comparison inserts a decision delay that kills urges, implying a role for timely in-store incentives at exactly that moment; as correlational survey evidence, this is a hypothesis for in-store testing, not a proven mechanism.",
+      "story_angle_secondary": "The simplest anti-impulse tactic may already be in your pocket: pulling out your phone to compare prices introduces enough of a pause that the urge to buy often doesn't survive it.",
+      "caveats": "Cross-sectional survey — cannot establish causation; self-reported impulse buying rather than observed purchases; single country (China) and single category (beauty); findings are a set of significant paths in a structural model.",
+      "journal": "International Journal of Retail & Distribution Management",
+      "published": "2026-11-26",
+      "doi": "10.1108/ijrdm-12-2025-0930",
+      "paper_title": "From omnichannel experience to beauty impulse buying: an affective pathway",
+      "source_id": "S65353606"
+    },
+    {
+      "work_id": "W7222915823",
+      "headline": "Price alerts make investors trade more — and earn less",
+      "the_study": "Researchers analyzed account-level records from a major digital mutual fund platform to see what happens when retail investors switch on price-tracking alerts. Investors who used alerts traded more frequently and earned lower returns, with no increase in risk-taking. The behavioral signature was telling: alerts made people more likely to sell when prices rose, but did not change selling when prices fell — the classic disposition effect of cashing in winners and holding losers. Damage was concentrated among inexperienced, less financially literate investors tracking volatile or unfamiliar assets.",
+      "why_it_matters": "A feature the fintech industry markets as a neutral, empowering information service measurably degrades the outcomes of exactly the customers it is pitched to, which is the kind of evidence regulators such as the SEC use to justify intervention in \"digital engagement practices.\"",
+      "story_angle_primary": "Any brand using notifications, countdowns or price-drop alerts to drive engagement should ask whether the metric it optimizes (activity) is quietly destroying the outcome customers care about. The study is a live case of engagement-maximizing design turning into a compliance and trust liability; firms could test alert designs against downstream customer outcomes, not just click-through, and be ready for auditable standards on behaviorally loaded features.",
+      "story_angle_secondary": "If your investing app pings you every time a price moves, it is probably nudging you to sell your winners too early. The investors most hurt were the newest ones — turning alerts off, or setting them only for genuine decision points, may be worth more than the information they deliver.",
+      "caveats": "Observational data from a single platform in one market rather than a randomized experiment, so self-selection into alert use is a concern despite controls; findings are specific to mutual fund investing and may not generalize to other asset classes or countries.",
+      "journal": "MIS Quarterly",
+      "published": "2026-12-01",
+      "doi": "10.25300/misq/2025/18827",
+      "paper_title": "Alert for Alerts: How Investment Price Tracking Alerts Affect Retail Investors",
+      "source_id": "S57293258"
+    },
+    {
+      "work_id": "W7242632037",
+      "headline": "Five ways companies split a price in two — and why each one bends your judgment",
+      "the_study": "This Consumer Psychology Review paper builds a taxonomy of \"split pricing\" — breaking a total price into components — organized by where the split occurs: spatial (partitioned and drip pricing, where fees appear later), temporal (buy now, pay later), payment, feature (add-ons) and usage (pay-per-use). The authors map each type onto the decision heuristic it exploits: anchoring, mental accounting, temporal discounting, and the pain of paying. Their argument is that every variant systematically pushes consumers toward underestimating what they will actually pay.",
+      "why_it_matters": "Split pricing is everywhere, from airline seat fees to BNPL checkout buttons, and this framework gives marketers and regulators a shared vocabulary for which tactic threatens which value — honesty, autonomy, proportionality or social equity — as junk-fee and BNPL rules tighten.",
+      "story_angle_primary": "Audit your own price architecture against the five loci: a pricing structure that boosts conversion because it obscures the total is now a regulatory exposure, not just a tactic. The useful question for brand leaders is which splits genuinely help customers budget (usage-based pricing for light users) versus which only work because people fail to add up.",
+      "story_angle_secondary": "The reason a $29 fare turns into $112 at checkout isn't sloppiness — it's design that works on predictable mental shortcuts. Knowing which shortcut each tactic targets (the anchor of a headline price, the discounting of a future installment) makes it easier to force yourself to compare all-in totals.",
+      "caveats": "Conceptual and integrative — the paper proposes a taxonomy and synthesizes existing findings rather than reporting new data or testing the ethical claims empirically.",
+      "journal": "Consumer Psychology Review",
+      "published": "2026-12-04",
+      "doi": "10.1002/arcp.70017",
+      "paper_title": "How much does this cost? A taxonomy of split‐pricing strategies and their psychological and ethical consequences",
+      "source_id": "S4210193479"
+    },
+    {
+      "work_id": "W7118932422",
+      "headline": "Commodity markets beat their own forecasts: futures prices lose to simple econometrics",
+      "the_study": "Economists built a real-time forecasting setup for monthly real prices of aluminum, copper, nickel and zinc, combining daily financial data with first-release macroeconomic indicators and nowcasting to replicate exactly what a forecaster would have known at the time. Comparing linear and nonlinear models against two industry benchmarks — survey expectations and futures-spot spreads — they found futures and surveys generally underperformed the econometric models. Short-run moves stayed largely unpredictable, but medium-term horizons showed substantial forecastability, with manufacturing new orders and capacity utilization adding the most accuracy for aluminum and copper.",
+      "why_it_matters": "Metals are a direct input cost for packaging, appliances, autos and electronics, and the result suggests the market-based benchmarks many firms hedge and budget against are not the best available guide to prices several months out.",
+      "story_angle_primary": "If your cost planning or hedging program anchors on the futures curve, this is a reason to run a parallel forecast using real-time manufacturing indicators and compare the track records. Medium-term — not next-month — visibility is where the edge appears, which is precisely the horizon on which annual pricing and promotion calendars get set.",
+      "story_angle_secondary": "Input-cost swings that show up months later as higher prices for cars, cans and appliances are partly predictable from manufacturing order books — a reminder that \"inflation\" in durable goods often has a traceable, early-warning supply chain.",
+      "caveats": "Four industrial metals only; forecasting accuracy is evaluated out-of-sample over a specific historical period and may not persist; no direct evidence linking forecast gains to firm pricing decisions.",
+      "journal": "International Journal of Forecasting",
+      "published": "2026-12-01",
+      "doi": "10.1016/j.ijforecast.2026.11.004",
+      "paper_title": "A real-time framework for forecasting metal prices",
+      "source_id": "S39841227"
+    },
+    {
+      "work_id": "W7223964287",
+      "headline": "Lenient returns don't sell subscriptions — but they do change what happens after the box arrives",
+      "the_study": "Researchers ran a between-subjects study with 438 Taiwanese consumers (219 assigned to a restrictive return policy condition, 219 to a lenient one) evaluating fashion-apparel curation subscription services — the stylist-picks-for-you box model. Using PLS structural modeling and multigroup comparison, they found that \"relaxation\" shopping motivation (letting someone else do the work) was the most consistent driver of perceived enjoyment and intention to subscribe under both policies, while enjoyment did nothing to reduce post-delivery dissonance or the urge to return items. Dissatisfaction with the product itself drove return intention; return intention, in turn, had no bearing on whether people intended to keep subscribing. Return policy leniency operated as a boundary condition on when dissonance got triggered, not on subscription commitment.",
+      "why_it_matters": "Curation subscription operators often treat a generous return policy as an acquisition lever; this suggests it mainly shapes post-purchase correction behavior and return volume, while the actual sign-up decision is driven by the promise of effortless, relaxing discovery.",
+      "story_angle_primary": "If you run a subscription box, test whether your return policy is being paid for twice — once in logistics cost and once in a marketing claim that may not be moving acquisition. The signal here is that acquisition messaging should lean on convenience and relaxation, while retention depends on getting the product match right, since enjoyable brand experience didn't offset a disappointing item.",
+      "story_angle_secondary": "For shoppers, this maps a familiar tension: the appeal of a curation box is handing over the decision, but delegating choice is exactly what creates the nagging feeling that the item isn't quite right — and a free returns label doesn't make that feeling go away.",
+      "caveats": "Survey-based measures of stated intentions rather than observed subscriptions or actual returns; single country (Taiwan) and a single category (fashion apparel); scenario-based policy manipulation rather than a live commercial test; cross-sectional structural model limits causal claims.",
+      "journal": "Journal of Services Marketing",
+      "published": "2026-10-28",
+      "doi": "10.1108/jsm-12-2025-0932",
+      "paper_title": "The impact of product return policy on curation subscription",
+      "source_id": "S180851279"
+    },
+    {
+      "work_id": "W7225982915",
+      "headline": "When suppliers disappoint retail buyers, it's the relationship failures — not the price — that cost them orders",
+      "the_study": "Using field survey data from retail buyers in the beauty products sector, researchers measured \"satisfaction gaps\": the distance between how important a buyer says a supplier attribute is and how satisfied they are with the supplier's actual performance on it. They separated economic attributes (price, product quality, availability, packaging) from relational ones (sales rep support, customer service, information sharing). Both kinds of gaps eroded calculative commitment, cut purchase intention and raised switching intention — but only relational gaps also damaged affective commitment, and relational gaps hurt purchase intention significantly more than they drove switching.",
+      "why_it_matters": "It suggests the most common B2B response to a strained account — sharpen the price, add a trade allowance — addresses only part of the problem, and that service and information-sharing shortfalls quietly shrink order volumes before a buyer ever threatens to leave.",
+      "story_angle_primary": "Build an importance-versus-performance diagnostic into account reviews rather than tracking satisfaction alone: a supplier can score well on service that buyers don't care much about while under-delivering on the two or three attributes that actually carry weight. Worth testing whether relational shortfalls show up as declining order size well before they show up as churn risk.",
+      "story_angle_secondary": "A glimpse of how the goods on store shelves get chosen: buyers aren't purely price machines, and whether a sales rep returns calls and shares information helps determine which brands get ordered in volume.",
+      "caveats": "Cross-sectional survey, so causation can't be established; measures behavioral intentions rather than actual purchase or switching; confined to beauty product retailers in one market; sample size not reported in the abstract; no moderators tested.",
+      "journal": "Journal of Business and Industrial Marketing",
+      "published": "2026-11-16",
+      "doi": "10.1108/jbim-10-2025-0962",
+      "paper_title": "Retailers’ satisfaction gaps with supplier performance and their impact on commitment and behavioral intentions",
+      "source_id": "S119587767"
+    },
+    {
+      "work_id": "W7242434957",
+      "headline": "How much people are talking beats what they're saying: 21 million investor messages and the price moves that followed",
+      "the_study": "Researchers matched 30-minute quotes for more than 1,300 US stocks traded on the Saint Petersburg Exchange — where they trade while the US market is closed — against more than 21 million Russian-language investor messages, using stock and date fixed effects with two-way clustered standard errors. The volume of discussion was the most stable textual correlate of intraday price ranges and extreme moves; the directional tone of the chatter (bullish versus bearish) largely stopped holding up once attention and date effects were controlled. Nonlinear effects were strongest before the 2022 change in market access, though the authors treat the regime result cautiously.",
+      "why_it_matters": "It's a clean, large-scale demonstration that attention volume carries more information than sentiment polarity — a caution for anyone buying sentiment-scoring tools that promise to read the mood of online conversation.",
+      "story_angle_primary": "Anyone paying for social listening or sentiment dashboards should ask whether the positive/negative score adds anything beyond raw conversation volume. In this setting it mostly didn't — a useful stress test to run against your own brand-tracking data before weighting tone in forecasts.",
+      "story_angle_secondary": "Retail investors often treat an enthusiastic forum thread as a buy signal. The pattern here says the chatter mainly predicts turbulence, not direction — more talk meant bigger swings either way.",
+      "caveats": "Association, not causation — the authors note they can't rule out reverse causality or US news arriving during the Russian trading window; a single, unusual venue and language community under segmented liquidity conditions; findings are about financial markets and may not transfer to consumer brand conversation.",
+      "journal": "International Journal of Emerging Markets",
+      "published": "2026-12-04",
+      "doi": "10.1108/ijoem-04-2026-1108",
+      "paper_title": "Retail sentiment and pre-market price formation under venue-confined liquidity: evidence from Russian trading in US stocks",
+      "source_id": "S116345831"
+    },
+    {
+      "work_id": "W7244076374",
+      "headline": "Britain's new subscription-trap rules land in 2027 — and one legal analysis says they still leave the most vulnerable exposed",
+      "the_study": "This is a legal analysis of the UK's Digital Markets, Competition and Consumers Act 2024, whose subscription contract provisions are expected to take effect in January 2027: mandatory pre-contract information, reminder notices before renewal charges, and a workable right to cancel. The author examines \"deceptive patterns\" — interface designs such as labyrinthine cancellation flows that exploit behavioral biases — and argues the regime assumes a uniform consumer, offering insufficient protection to neurodivergent people who may process information and respond to time pressure differently. It proposes amendments grounded in the UN Convention on the Rights of Persons with Disabilities and the values of autonomy and dignity.",
+      "why_it_matters": "Any business with recurring billing in the UK faces a hard compliance deadline on renewal reminders and cancellation design, and this signals that the regulatory and reputational conversation is already moving beyond minimum compliance toward accessibility of the cancellation journey itself.",
+      "story_angle_primary": "Audit the cancellation flow now, not in late 2026: the argument here is that \"legally compliant\" and \"actually usable by every customer\" are different standards, and the gap is where future complaints, enforcement attention and press coverage will concentrate. Churn modeling built on friction-based retention should be re-forecast on the assumption that friction becomes unlawful.",
+      "story_angle_secondary": "For consumers, a concrete timeline: from January 2027, UK traders are expected to have to warn you before a renewal charge hits and make ending a subscription straightforward — useful to know if you've been stuck in a cancel-by-phone-only loop.",
+      "caveats": "A doctrinal and normative legal analysis, not an empirical study — no new data on consumer behavior or on how neurodivergent consumers actually fare with deceptive patterns; single jurisdiction (UK); provisions discussed are not yet in force and implementation detail may change.",
+      "journal": "Journal of Consumer Policy",
+      "published": "2026-12-01",
+      "doi": "10.1007/s10603-026-09643-3",
+      "paper_title": "Traps and Trickery: Subscription Contracts, “Deceptive Patterns”, and the Extent to which the Digital Markets, Competition and Consumers Act 2024 Protects Neurodivergent Consumers",
+      "source_id": "S99990550"
+    },
+    {
+      "work_id": "W7236331001",
+      "headline": "Grocery delivery subscriptions lift spending — but only some subscribers ever turn a profit",
+      "the_study": "Researchers analyzed transaction-level data from an omnichannel grocery retailer using a stacked difference-in-differences design to measure what happens after shoppers join a home-delivery subscription program. Subscribers substantially increased total grocery spending, with growth concentrated in home delivery and partly cannibalized from click-and-collect and in-store purchases. The shift is consistent with a sunk-cost effect (having paid, subscribers buy more) plus a friction-minimizing effect (bigger, more frequent delivery orders). But those orders carried more SKUs and items, raising picking and delivery costs, and an individual-level causal-forest analysis showed only a subset of subscribers generated positive margins — effectively cross-subsidizing everyone else.",
+      "why_it_matters": "Subscription delivery is one of retail's fastest-spreading loyalty mechanics, and this is rare evidence that topline growth and program profitability can move in opposite directions for a large share of members.",
+      "story_angle_primary": "Retailers running or planning a delivery-subscription program should model profitability at the individual subscriber level rather than on program-wide averages, and test operational levers — picking efficiency, order batching, minimum basket thresholds, delivery-window nudges — before assuming incremental spend equals incremental profit. Enrollment targeting may matter more than enrollment volume.",
+      "story_angle_secondary": "If you've ever bought a delivery pass and found yourself ordering more than you meant to, that's measurable: paying up front makes shoppers consume more and consolidate larger, more frequent orders into delivery. For heavy users, the pass is a genuinely good deal — because lighter-use subscribers are helping fund it.",
+      "caveats": "Single retailer and a single national market; observational data with a quasi-experimental design rather than a randomized rollout; findings reflect this chain's cost structure and fee schedule, which may not generalize to other grocers or delivery intermediaries.",
+      "journal": "Service Science",
+      "published": "2026-11-18",
+      "doi": "10.1287/serv.2026.0061",
+      "paper_title": "Home-Delivery-Subscription Services in Omnichannel Grocery Retailing: An Analysis of Revenue and Operating Costs",
+      "source_id": "S2764807039"
+    },
+    {
+      "work_id": "W7236424990",
+      "headline": "What wineries can actually charge for: food, participation and a real guide — not the standard tour",
+      "the_study": "Researchers compiled 195 visitor experiences listed by 79 wineries in Apulia, southern Italy, and used hedonic pricing, market positioning and cluster analysis to identify which experiential features command higher listed prices. Gastronomic integration, participatory activities, professional guidance, richer tastings and longer duration were all positively associated with price. Standardized visit components — the generic cellar walk-through — contributed little to price differentiation. Three distinct experiential profiles emerged, varying in service complexity, duration and price.",
+      "why_it_matters": "It puts numbers on a familiar experience-economy intuition: in experiential services, the elements that are hardest to standardize are the ones consumers pay a premium for, while commoditized components drag an offering toward the price floor.",
+      "story_angle_primary": "For any brand selling experiences — tastings, tours, workshops, hospitality — this suggests auditing which components actually carry pricing power versus which are table stakes. The actionable test: unbundle the generic walkthrough from premium participatory and food-paired formats and see whether a tiered portfolio raises yield rather than just raising prices across the board.",
+      "story_angle_secondary": "Visitors can read a winery's price list as a map of effort: when you pay more, you're mostly paying for food, hands-on participation and a trained guide. A cheaper ticket usually means a standardized tour that costs the venue very little to run.",
+      "caveats": "Supply-side listed prices only — no data on bookings, actual transaction prices, or whether premium experiences sell; single region (Apulia, Italy) and a single category; correlational hedonic analysis, so it cannot prove that adding an attribute causes willingness to pay.",
+      "journal": "Services Marketing Quarterly",
+      "published": "2026-11-18",
+      "doi": "10.1080/15332969.2026.2762355",
+      "paper_title": "Wine Tourism: Experience Design, Pricing and Market Differentiation",
+      "source_id": "S61474858"
+    }
+  ],
+  "fact_check": [
+    {
+      "number": 1,
+      "work_id": "W4389132040",
+      "headline": "What a platform knows about you — and what it should sell to its sellers",
+      "verdict": "accurate",
+      "notes": "Faithful summary of the Steam microdata study and its counterfactual information-design simulations; caveats correctly flag the simulation basis and single-category scope.",
+      "issues": []
+    },
+    {
+      "number": 2,
+      "work_id": "W7237331513",
+      "headline": "Your sale price doesn't have to be red: five experiments find color mismatch costs nothing",
+      "verdict": "minor",
+      "notes": "Design, number of experiments and the convergent null are reported correctly; headline and consumer angle slightly stretch an intention-based null into a broader behavioral claim.",
+      "issues": [
+        {
+          "label": "Headline overstates scope of the null",
+          "severity": "Minor",
+          "as_written": "five experiments find color mismatch costs nothing",
+          "abstract_says": "the results across five experiments provide convergent evidence that mismatch between original and promotional price colors may not inhibit purchase intention, regardless of product type and elaboration",
+          "problem": "The abstract reports null effects on purchase intention (with attitude toward the ad and willingness to pay merely listed as additional measures); \"costs nothing\" implies no effect on any outcome, including sales.",
+          "suggested_fix": "Reword to something like \"five experiments find mismatch doesn't dent purchase intention\"."
+        },
+        {
+          "label": "Intention reported as behavior",
+          "severity": "Minor",
+          "as_written": "in these studies, noticing the persuasion attempt didn't translate into buying less",
+          "abstract_says": "Experiment 4 B showed that inconsistency in colors of promotional and original prices did not reduce purchase intention, regardless of elaboration level, even though persuasion knowledge was successfully activated",
+          "problem": "The measured outcome was stated purchase intention, not purchasing; the phrasing contradicts the digest's own caveat about intention measures.",
+          "suggested_fix": "Change to \"didn't translate into lower stated purchase intention\"."
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "work_id": "W7242646275",
+      "headline": "Parents picking a babysitter app: price fairness builds trust, reviews kill doubt — and they're not the same job",
+      "verdict": "minor",
+      "notes": "Samples (777; 292), design and the two distinct routes are reported accurately, but the moderators named in the abstract are dropped entirely.",
+      "issues": [
+        {
+          "label": "Named moderators dropped",
+          "severity": "Moderate",
+          "as_written": "Study 2, a 2x2 experiment with 292 parents, showed that listing informativeness raised purchase intention by building trust, whereas eWOM helpfulness worked through a different route — reducing ambiguity about how the service would actually perform.",
+          "abstract_says": "Moderation analyses suggest that extrinsic religiosity and anticipated guilt may condition these pathways.",
+          "problem": "The abstract explicitly flags two conditioning variables on these pathways; omitting them presents the trust and ambiguity routes as unconditional.",
+          "suggested_fix": "Add a sentence noting the authors report that extrinsic religiosity and anticipated guilt may condition these pathways."
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "work_id": "W7147458877",
+      "headline": "Your Next Customer May Be a Bot — And It Hates Countdown Timers",
+      "verdict": "minor",
+      "notes": "Simulation design, six models, eight categories, seven cues, modality contrast and position bias all match the abstract; headline singles out one cue the abstract does not report separately.",
+      "issues": [
+        {
+          "label": "Headline singles out an unreported cue-level result",
+          "severity": "Minor",
+          "as_written": "Your Next Customer May Be a Bot — And It Hates Countdown Timers",
+          "abstract_says": "The results reveal heterogeneity across models, product categories, cues, and modalities... Visually presented promotional cues predominantly reduced selection probabilities",
+          "problem": "The abstract reports an aggregate pattern for visually presented cues plus substantial heterogeneity; it does not report a specific negative effect for countdown timers.",
+          "suggested_fix": "Reframe around the modality finding, e.g. \"...and it mostly ignores storefront urgency cues\"."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "work_id": "W7238814388",
+      "headline": "Shoppers Will Wait for a Delivery — If You Promise Exactly When It Lands",
+      "verdict": "minor",
+      "notes": "N, method, moderator and the control/certainty/compensatory-value framing are accurate, and caveats are strong; the headline asserts behavior the study did not observe.",
+      "issues": [
+        {
+          "label": "Headline states behavior, study measured stated willingness",
+          "severity": "Minor",
+          "as_written": "Shoppers Will Wait for a Delivery — If You Promise Exactly When It Lands",
+          "abstract_says": "significant associations among ... self-reported willingness to choose deterministic delayed delivery ... within the simulated decision context, consumers' stated willingness to accept delayed delivery was associated with perceived control, delivery certainty, and compensatory value",
+          "problem": "The outcome is self-reported willingness in a hypothetical scenario; the headline presents it as actual waiting behavior, though the body and caveats hedge appropriately.",
+          "suggested_fix": "Reword to \"Shoppers say they'll wait...\"."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "work_id": "W7239799538",
+      "headline": "Price-Checking on Your Phone Is the Best Defense Against Impulse Buying",
+      "verdict": "minor",
+      "notes": "Sample, method and the pattern of significant/non-significant paths are reported correctly, but the headline and consumer angle turn a correlational moderation into a causal, prescriptive mechanism.",
+      "issues": [
+        {
+          "label": "Causal, prescriptive headline from cross-sectional survey",
+          "severity": "Moderate",
+          "as_written": "Price-Checking on Your Phone Is the Best Defense Against Impulse Buying",
+          "abstract_says": "Showrooming is associated with a weaker link between urge to buy and impulse buying.",
+          "problem": "The abstract reports an association (a moderated path in a cross-sectional PLS model), not a causal effect, and certainly not that showrooming is the \"best\" way to prevent impulse buying — no comparison with other tactics was made.",
+          "suggested_fix": "Reword to \"Shoppers who price-check on their phones show a weaker urge-to-purchase link\"."
+        },
+        {
+          "label": "Mechanism asserted to consumers",
+          "severity": "Moderate",
+          "as_written": "pulling out your phone to compare prices introduces enough of a pause that the urge to buy often doesn't survive it",
+          "abstract_says": "Showrooming is associated with a weaker link between urge to buy and impulse buying. ... Managing showrooming requires timely incentives that reduce decision delays during mobile price comparison.",
+          "problem": "The decision-delay pause is the authors' interpretation, not a tested mechanism; stating it as fact for consumers contradicts the digest's own caveat that causation cannot be established.",
+          "suggested_fix": "Hedge: \"the researchers suggest price comparison inserts a delay that may blunt the urge — though the survey design can't confirm it.\""
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "work_id": "W7222915823",
+      "headline": "Price alerts make investors trade more — and earn less",
+      "verdict": "accurate",
+      "notes": "Data source, outcomes, disposition-effect signature, affected subgroups and the SEC/regulatory framing all match the abstract; caveats correctly note the observational, single-platform basis.",
+      "issues": []
+    },
+    {
+      "number": 8,
+      "work_id": "W7242632037",
+      "headline": "Five ways companies split a price in two — and why each one bends your judgment",
+      "verdict": "accurate",
+      "notes": "Taxonomy, loci, heuristics and the four moral values are reported correctly, and the conceptual nature is flagged. The specific mapping of partitioned/drip pricing to 'spatial' and BNPL to 'temporal' is a plausible inference but is not spelled out in the abstract — unverifiable from abstract only.",
+      "issues": []
+    },
+    {
+      "number": 9,
+      "work_id": "W7118932422",
+      "headline": "Commodity markets beat their own forecasts: futures prices lose to simple econometrics",
+      "verdict": "minor",
+      "notes": "Metals, real-time design, benchmark comparison and the short-run/medium-term split are all accurate; only the headline's description of the models is loose.",
+      "issues": [
+        {
+          "label": "\"Simple econometrics\" mischaracterizes the models",
+          "severity": "Minor",
+          "as_written": "futures prices lose to simple econometrics",
+          "abstract_says": "we evaluate the predictive accuracy of a set of linear and nonlinear univariate, multivariate, and factor-augmented models",
+          "problem": "The winning models include nonlinear, multivariate and factor-augmented specifications built on a purpose-made real-time dataset — not \"simple\" econometrics.",
+          "suggested_fix": "Change to \"lose to real-time econometric models\"."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "work_id": "W7223964287",
+      "headline": "Lenient returns don't sell subscriptions — but they do change what happens after the box arrives",
+      "verdict": "minor",
+      "notes": "N, 219-per-condition split, method and the main null results are accurate; two small paraphrase/omission issues.",
+      "issues": [
+        {
+          "label": "Other motivation effects omitted",
+          "severity": "Minor",
+          "as_written": "\"relaxation\" shopping motivation (letting someone else do the work) was the most consistent driver of perceived enjoyment and intention to subscribe under both policies",
+          "abstract_says": "Relaxation shopping motivation enhances perceived enjoyment and subscription intention across both return policies. Idea (subscription) and role shopping motivations also positively influence subscription intention",
+          "problem": "The digest implies relaxation was effectively the driver of sign-up intention; the abstract also reports positive effects for idea and role motivations.",
+          "suggested_fix": "Note that idea and role shopping motivations also positively influenced subscription intention."
+        },
+        {
+          "label": "\"Dissatisfaction\" substituted for product dissonance",
+          "severity": "Minor",
+          "as_written": "Dissatisfaction with the product itself drove return intention",
+          "abstract_says": "Product dissonance consistently drives return intention, whereas emotional dissonance displays a less consistent effect.",
+          "problem": "Product dissonance (a cognitive-dissonance construct) is not the same as dissatisfaction, and the contrast with emotional dissonance is dropped.",
+          "suggested_fix": "Use the abstract's term — \"product dissonance drove return intention, while emotional dissonance had a less consistent effect\"."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "work_id": "W7225982915",
+      "headline": "When suppliers disappoint retail buyers, it's the relationship failures — not the price — that cost them orders",
+      "verdict": "minor",
+      "notes": "Body is a faithful summary of the abstract; the headline's \"not the price\" overstates, since economic gaps also reduced purchase intention.",
+      "issues": [
+        {
+          "label": "Headline overstates the price/relationship contrast",
+          "severity": "Minor",
+          "as_written": "When suppliers disappoint retail buyers, it's the relationship failures — not the price — that cost them orders",
+          "abstract_says": "Both types of gaps significantly reduced purchase intention and increased switching intention... the relational satisfaction gap had a significantly stronger effect on purchase intention than on switching intention",
+          "problem": "The abstract reports that economic (price-related) satisfaction gaps also significantly reduced purchase intention; the difference is one of degree and of which commitment type is affected, not an either/or. The headline reads as though price shortfalls do not cost orders, which the body text then contradicts.",
+          "suggested_fix": "Reword to something like \"relationship failures hurt orders more than price does\" or \"price isn't the only thing costing suppliers orders\"."
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "work_id": "W7242434957",
+      "headline": "How much people are talking beats what they're saying: 21 million investor messages and the price moves that followed",
+      "verdict": "minor",
+      "notes": "Design, data scale and findings match the abstract closely; headline and \"Why it matters\" lean slightly more temporal/definitive than the authors' association-only framing, though the caveats do flag this.",
+      "issues": [
+        {
+          "label": "Temporal/causal implication in headline",
+          "severity": "Minor",
+          "as_written": "21 million investor messages and the price moves that followed",
+          "abstract_says": "The design cannot fully eliminate reverse causality or firm-specific US news arriving during the Russian trading window. The evidence therefore supports association and monitoring, not a universal causal effect.",
+          "problem": "\"the price moves that followed\" implies messages preceded and led to price movement, whereas the authors explicitly cannot rule out reverse causality.",
+          "suggested_fix": "Use associational phrasing, e.g. \"21 million investor messages and the price moves that go with them\"."
+        },
+        {
+          "label": "\"Clean demonstration\" language",
+          "severity": "Minor",
+          "as_written": "It's a clean, large-scale demonstration that attention volume carries more information than sentiment polarity",
+          "abstract_says": "Discussion intensity is the most stable textual correlate of intraday price ranges and extreme moves. Directional positive/negative tone is less robust once attention and date effects are controlled.",
+          "problem": "The abstract describes discussion intensity as the most stable textual correlate and cautions that the evidence supports association and monitoring only; \"clean demonstration\" that it \"carries more information\" is firmer than the authors' own hedged claim.",
+          "suggested_fix": "Soften to \"the most stable textual correlate of price swings in this setting was how much people were talking, not the tone\"."
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "work_id": "W7244076374",
+      "headline": "Britain's new subscription-trap rules land in 2027 — and one legal analysis says they still leave the most vulnerable exposed",
+      "verdict": "accurate",
+      "notes": "Accurately characterizes the DMCCA provisions, the January 2027 expectation, the neurodivergence argument and the UNCRPD grounding; caveats correctly identify it as doctrinal rather than empirical.",
+      "issues": []
+    },
+    {
+      "number": 14,
+      "work_id": "W7236331001",
+      "headline": "Grocery delivery subscriptions lift spending — but only some subscribers ever turn a profit",
+      "verdict": "minor",
+      "notes": "Design and main results match the abstract; the consumer angle adds an unsupported claim about which subscribers are profitable and who subsidizes whom.",
+      "issues": [
+        {
+          "label": "Unsupported claim about which subscribers subsidize which",
+          "severity": "Moderate",
+          "as_written": "For heavy users, the pass is a genuinely good deal — because lighter-use subscribers are helping fund it.",
+          "abstract_says": "only a subset of subscribers generate positive margins, effectively cross-subsidizing the rest",
+          "problem": "The abstract does not identify the profitable subset as light users or the unprofitable subset as heavy users; the digest assigns a specific direction to the cross-subsidy that cannot be verified from the abstract.",
+          "suggested_fix": "Say only that some subscribers are profitable for the retailer and effectively subsidize the rest, without naming heavy or light users."
+        },
+        {
+          "label": "Causal phrasing for a behavioral mechanism",
+          "severity": "Minor",
+          "as_written": "paying up front makes shoppers consume more and consolidate larger, more frequent orders into delivery",
+          "abstract_says": "This pattern is consistent with two behavioral responses: a sunk-cost effect that leads subscribers to consume more overall, and a transaction-friction-minimization effect...",
+          "problem": "The abstract presents the sunk-cost and friction-minimization mechanisms as interpretations consistent with the observed pattern, not as tested causal mechanisms; the body text correctly uses \"consistent with\" but the consumer angle asserts it flatly.",
+          "suggested_fix": "Add a hedge: \"the pattern is consistent with paying up front leading shoppers to buy more and consolidate into delivery orders\"."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "work_id": "W7236424990",
+      "headline": "What wineries can actually charge for: food, participation and a real guide — not the standard tour",
+      "verdict": "minor",
+      "notes": "Sample, methods and attribute findings match the abstract; one consumer-facing sentence adds a cost claim the study did not measure.",
+      "issues": [
+        {
+          "label": "Unsupported cost claim",
+          "severity": "Minor",
+          "as_written": "A cheaper ticket usually means a standardized tour that costs the venue very little to run.",
+          "abstract_says": "standardized visit components contribute less to price differentiation",
+          "problem": "The study analyzes listed prices and attributes on the supply side; it reports nothing about wineries' cost to deliver standardized components, so the inference about operating cost is not supported.",
+          "suggested_fix": "Rephrase as \"a cheaper ticket usually means a more standardized visit, the component that adds least to price\"."
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 15,
+    "skipped_reason": "",
+    "partial_reason": "",
+    "by_work": {}
+  },
+  "sections": {
+    "trends": "**Convergent findings**\n- **Agentic commerce behaves as the theory predicted — machines reward price and ratings, not persuasion.** Last run's analytical model, \"When AI agents do the shopping, prices fall — and platforms lose their grip on the shelf\" (W7224901915), argued that agent mediation intensifies comparison pressure and splits visibility spending into human-facing and agent-facing budgets. This run's \"Your Next Customer May Be a Bot — And It Hates Countdown Timers\" (W7147458877) supplies simulated behavioral evidence for exactly that: visual promotional cues suppressed agent selection while lower prices, higher ratings and more reviews moved it consistently.\n- **Model-based forecasts keep beating the benchmarks practitioners actually use.** \"Commodity markets beat their own forecasts\" (W7118932422) sits alongside last run's \"Nearly 730,000 days of Airbnb data show deep learning can forecast demand — and explain itself\" (W7167636549): in one case futures curves and survey expectations lose to real-time econometrics, in the other traditional regression and SARIMAX lose to neural architectures. Both argue the default forecasting input is not the best available one.\n- **Stated willingness and stated intention remain the fragile base of the field.** \"Shoppers Will Wait for a Delivery\" (W7238814388), \"Parents picking a babysitter app\" (W7242646275), \"Lenient returns don't sell subscriptions\" (W7223964287) and \"Price-Checking on Your Phone\" (W7239799538) all rest on survey or scenario intention, continuing the caution carried by last run's W7225468467 and W7221815863.\n\n**Advances**\n- **Platform-as-price-setter moves from model to microdata.** \"What a platform knows about you — and what it should sell to its sellers\" (W4389132040) advances the exact question posed theoretically in W7224901915 — how much information openness a platform should grant — using Steam purchase and playtime data, and reaches a compatible conclusion: more granular sharing can intensify competition and destroy value rather than create it.\n- **Deceptive-design concerns escalate from single experiments to taxonomy and statute.** Last run's \"When explaining your algorithm backfires\" (W7225591358) showed disclosure framing damaging trust; this run supplies the structural version in \"Five ways companies split a price in two\" (W7242632037) and the legal one in \"Britain's new subscription-trap rules land in 2027\" (W7244076374), which puts a compliance date on cancellation design.\n- **Subscription economics gains a cost side.** \"Grocery delivery subscriptions lift spending — but only some subscribers ever turn a profit\" (W7236331001) extends the acquisition-payback logic of \"The Groupon customers everyone warned you about?\" (W7225402212) with transaction-level, individual-margin evidence — and sharpens it: topline lift and program profitability can diverge for most members.\n- **Non-price levers on professional buyers.** \"When suppliers disappoint retail buyers\" (W7225982915) follows last run's \"Nudges can buy down the price of a subsidy\" (W7225388749) in showing that information and relationship quality substitute for discounting when the buyer is a professional.\n\n**Counterpoints**\n- **Not every design detail resets attention.** Last run's \"Change the wallpaper, wake up your regulars\" (W7225627982) found ambiguous environmental change restored price attention among habituated shoppers. \"Your sale price doesn't have to be red\" (W7237331513) is the convergent null on a neighboring intuition: color mismatch between struck-through and promotional prices did nothing to purchase intention across five experiments, even when persuasion knowledge was activated. Together they narrow the claim — design moves demand, but not any design detail a brand standard happens to police.\n- **Social proof is not uniformly weak after all.** The emerging \"peer pressure is losing its pricing power\" thread (W7221815863, W7225388749) gets a qualifier: in W7147458877, social proof delivered as structured feed data was among the more positive cues for AI agents, and in W7242646275 helpful eWOM worked through ambiguity reduction rather than trust. The signal still matters; the channel and the route it travels determine whether it does.\n- **Engagement features cut against customer outcomes.** \"Price alerts make investors trade more — and earn less\" (W7222915823) is a hard counterweight to the attention-reset optimism of W7225627982: the same act of recapturing a customer's attention can be a tactic in a store and a documented harm in a brokerage app.\n\n**New themes**\n- **Certainty as a substitute for discount:** W7238814388 introduces guaranteed delivery windows doing persuasive work retailers currently buy with money — no precedent in the prior digest.\n- **Consumer-policy and legal analysis entering the topic:** W7244076374 and W7242632037 bring regulatory timetables and normative frameworks into a feed previously dominated by experiments and transaction data.\n- **Showrooming as an impulse brake:** W7239799538 positions mobile price comparison as the consumer's own friction device, a first for this topic.\n- **Hedonic pricing of experiences:** W7236424990 adds experiential service pricing — which components carry pricing power — as a new line.",
+    "feature_pitch": "**The pattern:** The behavioral persuasion architecture built into modern checkout — countdown timers, scarcity banners, split and dripped prices, price-drop pings, friction-heavy cancellation — is being squeezed from two directions at once. Simulated AI shoppers were *less* likely to pick products carrying visual urgency cues and responded mainly to price, rating and review count (\"Your Next Customer May Be a Bot,\" W7147458877); meanwhile \"Five ways companies split a price in two\" (W7242632037) maps how each price-splitting tactic exploits a specific mental shortcut as junk-fee and BNPL rules tighten, \"Britain's new subscription-trap rules land in 2027\" (W7244076374) puts a date on mandatory renewal reminders and workable cancellation, and \"Price alerts make investors trade more — and earn less\" (W7222915823) shows an engagement feature measurably degrading the outcomes of the customers it is marketed to. The constructive counterpart sits in the same batch: in \"Shoppers Will Wait for a Delivery\" (W7238814388), a precise guaranteed time slot did much of the work retailers normally pay for with discounts.\n\n**Why pitch this now:** UK subscription provisions are expected to bite in January 2027, junk-fee and BNPL rules are tightening on both sides of the Atlantic, and agentic checkout is rolling out across major retail platforms — so the same tactics are becoming legally risky and commercially inert within roughly the same eighteen months.\n\n**Angle:** A reported feature on what replaces pressure selling: how e-commerce and subscription businesses rebuild conversion around machine-readable price and rating data, certainty guarantees and usable cancellation, for brand, e-commerce and subscription operators — with a consumer-facing cut on which checkout tactics are about to disappear and which mental shortcuts they were targeting.\n\n**Potential headlines:**\n- Urgency banners, split prices and cancellation mazes are running out of road\n- The scarcity message that made an AI shopper walk away\n- The checkout tricks you are about to stop seeing, and what replaces them\n\n**Potential outlets:**\n- **Retail Dive** — covers e-commerce operations and consumer-protection enforcement together, which is exactly the two-front squeeze this feature describes.\n- **Marketing Brew** — has been tracking agentic shopping closely and would take the \"your promo creative is invisible or counterproductive to a bot\" turn for a marketer readership.\n- **The Drum** — UK-centered trade audience facing the January 2027 subscription deadline directly, with the cancellation-design argument as the hook.\n- **Guardian Money** — strong fit for the consumer version: what the new UK subscription rules will and won't fix, and why a $29 fare becomes $112.",
+    "pitch_ideas": "- **What a platform knows about you — and what it should sell to its sellers (Work ID W4389132040):** Audience segments sold to sellers are a pricing lever, not an ad product — and the most predictive segmentation is not the most profitable once sellers all react to it, for a retail-media or platform-strategy trade analysis.\n- **Your sale price doesn't have to be red (Work ID W7237331513):** A convergent null that undercuts a widely policed brand-standard rule — five experiments found promotional color mismatch cost nothing, even when shoppers spotted the persuasion attempt, for a marketing-trade news brief or a retail design column.\n- **Parents picking a babysitter app (Work ID W7242646275):** Price fairness and reviews solve different problems — transparent pricing builds trust while reviews kill performance ambiguity — for a platform/services marketing column or a consumer explainer on vetting care apps.\n- **Your Next Customer May Be a Bot (Work ID W7147458877):** Audit your product feed the way you audit creative, because visual promotional furniture suppressed agent selection while structured price and rating data drove it — and agents have their own bias toward whatever sits at the top, for an e-commerce or ad-tech trade analysis, flagged as simulation evidence.\n- **Shoppers Will Wait for a Delivery (Work ID W7238814388):** Certainty may be cheaper than a discount — a precise guaranteed window plus a small credit shifted stated demand out of costly peak dispatch, for a quick-commerce/logistics trade piece or a CMO column on non-price persuasion.\n- **Price-Checking on Your Phone Is the Best Defense Against Impulse Buying (Work ID W7239799538):** Connectivity, flexibility and personalization converted impulse while integration and consistency did not — plus showrooming as a measurable leak in the impulse funnel, for a retail trade explainer, with a personal-finance sidebar on using price comparison as a self-control device.\n- **Price alerts make investors trade more — and earn less (Work ID W7222915823):** A notification feature marketed as empowerment measurably hurt the least experienced users and fits squarely in regulators' \"digital engagement practices\" frame, for a fintech or compliance-focused business piece and a personal-finance column on turning alerts off.\n- **Five ways companies split a price in two (Work ID W7242632037):** A ready-made audit framework matching each price-splitting tactic to the mental shortcut it exploits, usable by both pricing teams and regulators, for a CMO-audience column on pricing-architecture risk or a consumer-psychology explainer on why a headline fare triples at checkout.\n- **Commodity markets beat their own forecasts (Work ID W7118932422):** Firms hedging and budgeting off the futures curve may be anchoring on the weaker forecast — manufacturing new orders and capacity utilization added the most medium-term accuracy, which is the horizon on which pricing calendars get set, for a business/supply-chain or CFO-audience piece.\n- **Lenient returns don't sell subscriptions (Work ID W7223964287):** Subscription-box operators may be paying for a generous return policy twice, in logistics and in acquisition messaging that doesn't appear to drive sign-ups, for a DTC/subscription trade piece or an e-commerce economics column.\n- **When suppliers disappoint retail buyers (Work ID W7225982915):** Relational shortfalls — unreturned calls, poor information sharing — cut order volumes more than they drive switching, so trade allowances fix the wrong gap, for a B2B marketing or sales-leadership column.\n- **How much people are talking beats what they're saying (Work ID W7242434957):** A stress test for anyone buying sentiment-scoring tools — tone largely stopped predicting once attention volume and date effects were controlled, for a martech/analytics trade piece or a brand-measurement column, with the caveat that the setting is financial, not consumer, conversation.\n- **Britain's new subscription-trap rules land in 2027 (Work ID W7244076374):** Audit the cancellation flow now, and note the argument that \"legally compliant\" and \"usable by every customer, including neurodivergent ones\" are different standards, for a UK marketing/legal trade explainer and a consumer-rights piece with the January 2027 timeline.\n- **Grocery delivery subscriptions lift spending — but only some subscribers ever turn a profit (Work ID W7236331001):** Rare causal evidence that incremental spend and incremental margin diverge, with enrollment targeting mattering more than enrollment volume, for a grocery/retail trade analysis, with a consumer sidebar on who is subsidizing whom in a delivery pass.\n- **What wineries can actually charge for (Work ID W7236424990):** The components hardest to standardize — food, participation, a trained guide — carry the pricing power, while the generic tour drags an offering to the price floor, for a hospitality/experience-economy trade piece or a travel-section explainer on reading a tasting-room price list."
+  }
+}

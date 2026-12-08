@@ -1,25 +1,27 @@
 # Topic Memory: Pricing & Promotions
-_Last updated: 2026-11-10_
+_Last updated: 2026-12-08_
 
 ## Established findings
-- Display, environment, and interface design move demand with no price change: filter availability (W7223129134), tier-savings salience (W7220990040), markdown wording (W7204248241), and now ambiguous store/site changes that reset price attention among habitual shoppers (W7225627982, 2026-11).
-- Stated willingness to pay is a fragile pricing input: weaker than observed spend (W7203715795), distorted by LLM synthetic respondents (W7214644774), dependent on conjoint price specification (W7221780439), and the basis of most sustainability-premium claims (W7225468467, W7221815863, 2026-11).
-- Trust damage from pricing and promotion runs through perceived deception or skepticism, not price level: conditional review incentives (W7221330457), drip pricing producing betrayal then anger (W7214557291), and elaborate AI disclosure read as "AI-washing" (W7225591358, 2026-11). Optimum is early, brief, shopper-serving disclosure.
-- Price response is segmented by disposition, not just income: price-insensitive smoker latent classes (W7215078694) and dual users who ignore cigarette price entirely (W7225156193, 2026-11); socially reticent shoppers skewing price-conscious (W7223569994).
-- Subscription and discount acquisition pay off through post-purchase behavior, not the discount: post-cancellation spending lift (W7222938569), front-loaded deal-cohort cash flows with no erosion of existing-customer value when deals are honored (W7225402212, 2026-11).
-- Price formation where no list price exists rests on shared conventions and intermediary anchors: auction pre-sale estimates tracking realized prices (W7224345056, 2026-10), collector grading language (W7212042826), donation vocabulary (W7207733471).
+- Design and interface choices move demand without a price change — but only some of them: filters (W7223129134), tier-savings salience (W7220990040), ambiguous store changes resetting price attention (W7225627982), versus a convergent null on promotional price-tag color mismatch (W7237331513, 2026-11).
+- Stated willingness to pay and stated intention remain the field's weakest input: conjoint price specification (W7221780439), synthetic respondents (W7214644774), and most 2026-11/12 survey-based pricing studies (W7238814388, W7242646275, W7223964287, W7239799538).
+- Trust damage runs through perceived deception, not price level: drip pricing (W7214557291), over-elaborate AI disclosure (W7225591358), and now a full taxonomy of split pricing mapped to the heuristics it exploits (W7242632037, 2026-12).
+- Subscription and discount programs pay off through post-purchase behavior, and topline lift ≠ margin: front-loaded deal cohorts (W7225402212), delivery-subscription spend lift with only a subset of subscribers profitable (W7236331001, 2026-11), return-policy leniency not driving sign-ups (W7223964287).
+- Price response is segmented by disposition, not income: dual-user smokers ignoring price (W7225156193), reticent shoppers (W7223569994), price-sensitive respondents weighting certainty differently (W7238814388).
+- Price formation without a list price rests on intermediary anchors and effort cues: auction pre-sale estimates (W7224345056), hedonic pricing of experiential winery components (W7236424990, 2026-11).
 
 ## Emerging threads
-- Social proof underperforming: peer signals weakest for green premium (W7221815863), social-norm and recognition nudges null versus confrontational framing (W7225388749) — two studies, watch for replication.
-- Platforms as price-setters whose openness decisions reallocate margin downstream: influencer tools financed by ad-price rises (W7220981580), AI-agent access models where platforms may permit reading but block buying (W7224901915).
-- Algorithmic pricing shifting from accuracy to auditability: SHAP attribution plus competitor-response simulation (W7167636549) alongside the conjoint-specification warning (W7221780439).
-- Behavioral interventions priced as substitutes for cash incentives (W7225388749); situational framing moving voluntary payment under pay-what-you-want (W7213671471).
-- Access-market pricing: availability, affordability, store usability, and cultural fit as four separate hurdles (W7225110412).
-- Time-to-impact as a persuasion variable in giving, overriding objective effectiveness measures (W7224975922).
+- Agentic commerce as its own pricing regime: theory (W7224901915) now joined by simulated agent behavior showing visual urgency cues suppress selection while structured price/rating data drives it (W7147458877, 2026-12); platform information design as a competitive lever (W4389132040).
+- Regulation entering the pricing feed: UK DMCCA subscription provisions dated January 2027 and deceptive-pattern accessibility arguments (W7244076374); junk-fee/BNPL framing (W7242632037).
+- Engagement features as customer harm: price alerts raising trading and cutting returns, concentrated among novices (W7222915823) — watch for replication outside finance.
+- Certainty and information as substitutes for discount: guaranteed delivery windows (W7238814388), consequence-framed nudges lowering required incentives (W7225388749), relational over economic gaps in B2B (W7225982915).
+- Model-based forecasts beating practitioner benchmarks: futures curves and surveys losing to real-time econometrics (W7118932422), deep learning plus SHAP in revenue management (W7167636549).
+- Social proof's route matters more than its presence: weak as peer signal (W7221815863) and as norm nudge (W7225388749), positive as structured feed data for agents (W7147458877), effective via ambiguity reduction rather than trust (W7242646275).
+- Attention volume outperforming sentiment polarity as a predictive signal (W7242434957) — a caution for brand-tracking dashboards.
 
 ## Feature ideas already pitched
-- 2026-09-15: "Discount depth as a liability" — post-inflation reference prices, framing beats depth (W7207565403, W7172409631, W7204248241); Marketing Week, Retail Dive, Marketing Brew, Guardian Money.
-- 2026-10-13: "Machines are setting the price" — synthetic WTP error, anonymity premium, privacy bought with discounts (W7214644774, W4410534098, W7214964045, W7213561739); MIT Sloan Management Review, Digiday, Wired, Consumer Reports.
-- 2026-10-27: "Discovery design is a pricing function" — filters, recommenders, store social pressure, checkout fee reveal (W7223129134, W7221672134, W7223569994, W7214557291); Retail Dive, Marketing Brew, HBR, Vox.
-- 2026-11-10: "Peer pressure is losing its pricing power" — ratings beat influencers, confrontational nudges beat social norms, intermediary anchors, over-claiming backfires (W7221815863, W7225388749, W7224345056, W7225591358); Marketing Week, Digiday, MIT SMR, Fast Company.
-- Still unpitched, candidate for next run: subscription and deal-acquisition habit economics (post-cancellation lift, front-loaded deal cohorts, relational lock-in) — W7222938569, W7225402212, W7221025098, W7215055600.
+- 2026-09-15: "Discount depth as a liability" (W7207565403, W7172409631, W7204248241) — Marketing Week, Retail Dive, Marketing Brew, Guardian Money.
+- 2026-10-13: "Machines are setting the price" (W7214644774, W4410534098, W7214964045) — MIT SMR, Digiday, Wired, Consumer Reports.
+- 2026-10-27: "Discovery design is a pricing function" (W7223129134, W7221672134, W7223569994, W7214557291) — Retail Dive, Marketing Brew, HBR, Vox.
+- 2026-11-10: "Peer pressure is losing its pricing power" (W7221815863, W7225388749, W7224345056, W7225591358) — Marketing Week, Digiday, MIT SMR, Fast Company.
+- 2026-12-08: "Pressure selling squeezed by regulators and bots" (W7147458877, W7242632037, W7244076374, W7222915823, W7238814388) — Retail Dive, Marketing Brew, The Drum, Guardian Money.
+- Still unpitched, candidate for next run: subscription-program profitability versus topline growth, including individual-level margin dispersion and return-policy economics (W7236331001, W7223964287, W7225402212, W7222938569).
