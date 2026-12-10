@@ -1,0 +1,569 @@
+{
+  "schema": 1,
+  "model": "claude-opus-5",
+  "run_date": "2026-12-10",
+  "days_back": 60,
+  "window_from": "2026-10-11",
+  "window_to": "2026-12-10",
+  "focus": "Customer Experience & Service",
+  "topic": "customer experience & service",
+  "query": "\"customer experience\" OR \"service quality\" OR \"customer satisfaction\" OR \"frontline employee\" OR complaint OR \"service failure\" OR \"service recovery\" OR \"customer journey\"",
+  "journals_searched": 177,
+  "journals_not_indexed": [
+    "Journal of Consumer Satisfaction, Dissatisfaction and Complaining Behavior",
+    "Journal of Services Research",
+    "Journal of Selling",
+    "Journal of Empirical Generalisations in Marketing Science",
+    "Journal of Public Relations Education",
+    "Asian Journal of Marketing (SING)",
+    "Journal of Marketing Trends",
+    "Admap",
+    "Kantar Perspectives / BrandZ",
+    "Marketing Science Institute Working Paper Series",
+    "Nielsen / NIQ Insights",
+    "Think with Google"
+  ],
+  "screening": {
+    "found": 128,
+    "not_research": 7,
+    "no_abstract": 19,
+    "off_topic": 1,
+    "already_covered": 35,
+    "over_journal_cap": 9,
+    "over_cap": 17,
+    "sent": 40
+  },
+  "primary_audience": "marketers and brand leaders",
+  "secondary_audience": "general readers and consumers",
+  "studies": [
+    {
+      "work_id": "W7248857534",
+      "headline": "The hidden danger of promising \"20 minutes\": why tight wait-time guarantees backfire",
+      "the_study": "Across a series of experiments on \"unobservable\" waits — the kind where customers get no progress feedback, like a help ticket, a backend approval, or an offline order — researchers tracked how satisfaction moved over the course of the wait under different guarantee formats. A time guarantee lifted satisfaction early, but as the promised deadline approached with no visible sign of progress, satisfaction fell sharply, even when the company ultimately delivered on time. Looser, range-based guarantees (\"15–25 minutes\") avoided that late-stage collapse, and a mid-wait update confirming the provider still intended to meet the promise interrupted the decline — and worked better when sent late in the wait than early.",
+      "why_it_matters": "Service firms routinely assume a precise wait promise is the customer-friendly option; this suggests precision can create a ticking clock that damages satisfaction even on kept promises.",
+      "story_angle_primary": "Worth A/B testing in live service queues: swap point estimates for ranges in channels where customers can't see progress, and shift reassurance messages later in the wait window rather than front-loading them at the moment of order. Treat this as a hypothesis to validate against your own satisfaction and churn data, not a settled rule.",
+      "story_angle_secondary": "Explains a familiar frustration: why the last five minutes of a promised wait feel worse than the first twenty, and why a vague estimate can leave you calmer than an exact one.",
+      "caveats": "Experimental studies; abstract does not specify samples, sizes, or whether waits were real or simulated. Unobservable-wait contexts only — findings may not transfer to queues where customers can see progress.",
+      "journal": "Journal of Service Research",
+      "published": "2026-12-07",
+      "doi": "10.1177/10946705261490021",
+      "paper_title": "The Impact of Waiting Time Guarantees on Customer Satisfaction in Unobservable Waits",
+      "source_id": "S125608309"
+    },
+    {
+      "work_id": "W7234299404",
+      "headline": "When customers attack each other online, brands almost always take the mild route — and that may be the wrong call",
+      "the_study": "A three-part study examined how firms respond to consumer-to-consumer incivility on social media during service recovery. A content analysis of real brand responses (Study 1) found firms are roughly eight times more likely to justify or smooth over incivility than to denounce it. Two scenario-based experiments then tested observer reactions — one where the uncivil party was a troll, one where it was a loyal customer — and found that denouncing incivility raised bystanders' purchase and engagement intentions, via the perception that the firm was putting in real effort, but only when observers themselves viewed the incivility as unjust.",
+      "why_it_matters": "Most of a brand's social audience are bystanders, not complainants, and this suggests they read a firm's handling of nasty customer-on-customer exchanges as a signal of effort and values — a cheap credibility lever most brands are leaving unused.",
+      "story_angle_primary": "Audit your social care playbook: community managers are likely defaulting to de-escalation. Test a clearly-worded stance against abusive comments in a subset of threads and measure engagement and sentiment among silent observers, bearing in mind that the experimental evidence rests on hypothetical scenarios.",
+      "story_angle_secondary": "Most people judge a brand less by how it treats the angry customer and more by how it behaves toward the crowd watching — including whether it defends people from pile-ons.",
+      "caveats": "Studies 2 and 3 use hypothetical service failure and complaint scenarios with stated intentions rather than observed purchases; sample sizes and countries not specified in the abstract. The content analysis is descriptive and platform-dependent.",
+      "journal": "European Journal of Marketing",
+      "published": "2026-11-17",
+      "doi": "10.1108/ejm-08-2024-0648",
+      "paper_title": "Through the eyes of an observer: the role of perceived effort in addressing online incivility in social media service recovery",
+      "source_id": "S89389284"
+    },
+    {
+      "work_id": "W7239889615",
+      "headline": "Deepfake endorsers out-engaged virtual influencers — and consumers found the CGI characters creepier",
+      "the_study": "Four studies, including eye-tracking plus experiments, compared consumer responses to fully synthetic virtual influencers versus deepfake endorsers (digitally recreated real people). Deepfake endorsers generally drove higher customer engagement and word-of-mouth, and virtual influencers were rated as eerier. The advantage flipped by context: deepfakes performed better in place-based campaigns, while virtual influencers did better when endorsing NFTs rather than physical products.",
+      "why_it_matters": "As synthetic endorsers move into mainstream campaigns, this is early evidence that the choice between a CGI persona and a digitally recreated human isn't cosmetic — it shifts engagement depending on what's being sold.",
+      "story_angle_primary": "If you're experimenting with AI endorsers, match endorser type to product type rather than picking one house character: test synthetic personas on digital/virtual goods and recreated-human formats on physical and location-based campaigns. The legal and consent exposure of deepfake endorsement is a separate and serious question the study doesn't resolve.",
+      "story_angle_secondary": "The uncanny-valley reaction is real and measurable — audiences find the obviously artificial influencer creepier than a convincing digital copy of a real person, which raises uncomfortable questions about how well people can tell the difference.",
+      "caveats": "Experimental studies with unspecified sample composition and size; engagement and word-of-mouth are stated intentions rather than observed campaign performance. Ethical and legal dimensions of deepfake endorsement are not addressed.",
+      "journal": "European Journal of Marketing",
+      "published": "2026-11-26",
+      "doi": "10.1108/ejm-09-2024-0741",
+      "paper_title": "The structural alignment of virtual influencers and deepfake endorsers",
+      "source_id": "S89389284"
+    },
+    {
+      "work_id": "W7240261854",
+      "headline": "What one-star pharmacy app reviews reveal: Americans complain about insurance, Indians about delivery",
+      "the_study": "Researchers scraped large volumes of user reviews of leading e-pharmacy apps from the Google Play Store in the United States and India, then used BERT-based topic modeling and correspondence analysis to link experience themes to star ratings. US users' satisfaction and dissatisfaction centered on technical reliability, account security, and insurance integration; Indian users focused on affordability, delivery reliability, payment resolution, and access to diagnostics. In both markets, service failures dragged ratings down far more than good service lifted them.",
+      "why_it_matters": "Functionally similar apps are judged by completely different criteria depending on the health system around them, so a single global product roadmap or CX scorecard will misread satisfaction in at least one market.",
+      "story_angle_primary": "For any health, fintech, or regulated-category platform expanding internationally: build market-specific experience metrics from review text rather than porting one satisfaction model abroad, and prioritize failure prevention over feature polish given the asymmetric rating penalty.",
+      "story_angle_secondary": "Your app ratings reflect your country's institutions as much as the app — the same pharmacy service gets judged on insurance paperwork in one market and delivery speed in another.",
+      "caveats": "Observational analysis of self-selected app-store reviews, which skew toward extremes; two countries and a handful of leading apps only; correlational, no causal test; review text does not capture non-reviewers' experiences.",
+      "journal": "International Journal of Retail & Distribution Management",
+      "published": "2026-11-30",
+      "doi": "10.1108/ijrdm-12-2025-0966",
+      "paper_title": "Healthcare meets retail: electronic-pharmacy customer experiences across USA and India",
+      "source_id": "S65353606"
+    },
+    {
+      "work_id": "W7236641690",
+      "headline": "Online reviews and customer surveys tell different stories about satisfaction — and neither is complete",
+      "the_study": "Researchers compared how customer satisfaction is structured in two \"listening systems\": a co-occurrence network built from 10,752 online reviews and a partial correlation network built from 506 survey responses. In the review data, satisfaction clustered tightly with experiential cues such as hygiene; in the survey data, professionalism emerged as the main bridging attribute connecting other attributes to satisfaction. The relational structures diverged enough that the authors argue the two sources cannot be treated as interchangeable measures.",
+      "why_it_matters": "Many firms have quietly substituted review mining for survey programs on cost grounds; this suggests the two capture different satisfaction architectures, so swapping one for the other can change which drivers appear to matter.",
+      "story_angle_primary": "Before retiring a survey program in favor of review analytics, run both in parallel on the same customer base and check whether your top satisfaction drivers hold up across sources — divergence is a signal, not noise.",
+      "story_angle_secondary": "What people volunteer in a public review and what they tick on a survey form are shaped by different pressures: reviews surface vivid, concrete gripes, while surveys surface the abstract judgments you'd never post online.",
+      "caveats": "Single-context comparison with a modest survey sample (N=506) versus a much larger review corpus; network structures are descriptive and correlational, not causal; reviews and surveys likely come from different, non-matched customer populations; service category and country not specified in the abstract.",
+      "journal": "Marketing Intelligence & Planning",
+      "published": "2026-11-20",
+      "doi": "10.1108/mip-01-2026-0003",
+      "paper_title": "The voice–evidence gap: how reviews and surveys differ in the relational representation of customer satisfaction",
+      "source_id": "S29817978"
+    },
+    {
+      "work_id": "W7240230071",
+      "headline": "Money buys satisfaction, an apology buys forgiveness — and they're not the same thing",
+      "the_study": "An experiment with 240 Indonesian undergraduates who were active ride-hailing users tested eight scenario combinations: compensation versus apology, failure blamed on the consumer versus the platform, and low versus high severity. Monetary compensation raised recovery satisfaction, while apologies produced more consumer forgiveness. Responses were more favorable when the failure was the customer's own fault and when it was minor, and both satisfaction and forgiveness independently fed repurchase intention.",
+      "why_it_matters": "It suggests the common assumption that recovery is a single dial — compensate more, recover better — misses that satisfaction and forgiveness are separate routes to keeping a customer, and that apologies may be undervalued.",
+      "story_angle_primary": "Platforms could test paired recovery (credit plus a genuine, specific apology) against credit alone, and vary the mix by whether the failure was the platform's fault and how severe it was, rather than applying a flat credit policy.",
+      "story_angle_secondary": "Notice the asymmetry in how you react: a refund makes you feel squared up, but it's the apology that makes you stop being angry — and companies tend to offer only the first.",
+      "caveats": "Hypothetical scenarios with stated intentions, not real rides or observed repurchase; student sample from a single country; roughly 30 participants per cell in an eight-condition design, which is small.",
+      "journal": "Australasian Marketing Journal (AMJ)",
+      "published": "2026-11-26",
+      "doi": "10.1177/14413582261508564",
+      "paper_title": "Service Recovery Effectiveness in Ride-Hailing Platforms: The Roles of Recovery Strategy, Attribution, and Failure Severity",
+      "source_id": "S11782782"
+    },
+    {
+      "work_id": "W7236809281",
+      "headline": "Service robots don't sell themselves the same way in every market",
+      "the_study": "Researchers surveyed 925 customers who had already experienced robot-delivered service — 415 in Taiwan and 510 in India — and used multi-group structural equation modeling (after confirming measurement invariance) to compare what drives their evaluation of the encounter. In both countries, perceived ease of use and perceived enjoyment were the strongest correlates of a positive robot service experience. But the upstream drivers diverged: performance advantage over human service mattered more to Indian respondents, while fit with existing habits and expectations mattered more to Taiwanese respondents. Visibility of the robot to other customers (observability) predicted nothing in either market.",
+      "why_it_matters": "Firms rolling out service robots across borders typically reuse one adoption playbook; this suggests the pitch has to change by market even though the experience mechanics — effortless and enjoyable — stay constant.",
+      "story_angle_primary": "If you're deploying robots in hotels, restaurants or retail across multiple markets, treat the positioning message as a variable to test: 'faster and better than a human' in some markets versus 'fits how you already do things' in others. Also worth questioning the common assumption that a visible, showy robot earns goodwill through spectacle — in this data, being seen did nothing.",
+      "story_angle_secondary": "Customers aren't judging service robots on novelty. What appears to determine whether an encounter feels good is simply whether it was easy and whether it was fun — the same two things that make any self-service technology tolerable.",
+      "caveats": "Cross-sectional survey of self-reported perceptions, so causal direction can't be established; two countries only (Taiwan and India); relies on recalled past robot encounters rather than observed behavior or spending; service contexts are pooled rather than compared one by one.",
+      "journal": "Journal of Services Marketing",
+      "published": "2026-11-20",
+      "doi": "10.1108/jsm-02-2026-0130",
+      "paper_title": "Contextual contingencies in robot-enabled service encounters: how innovation attributes shape customer experience evaluations",
+      "source_id": "S180851279"
+    },
+    {
+      "work_id": "W7235566797",
+      "headline": "In cross-border livestream shopping, the most price-conscious viewers want proof, not fast replies",
+      "the_study": "A survey of 537 Chinese consumers who had bought imported goods through cross-border e-commerce livestreams tested a four-part model of livestream service quality — information credibility, service responsiveness, streamer professionalism and cross-cultural appeal — against purchase intention, using structural equation modeling and moderated mediation. All four elements predicted purchase intention, but they worked differently: credible information acted directly, without needing to build trust first, whereas responsiveness, streamer expertise and cultural appeal worked through trust. The twist came from price sensitivity: for highly price-sensitive viewers, credibility, streamer professionalism and cultural appeal mattered more, while responsiveness mattered less — a substitution effect.",
+      "why_it_matters": "Livestream commerce teams often invest heavily in real-time chat response speed; this suggests that for bargain-hunting audiences the payoff may sit instead in verifiable product claims and host credibility.",
+      "story_angle_primary": "Treat it as a resource-allocation hypothesis worth testing in your own streams: for discount-driven segments, A/B whether authentication, sourcing documentation and expert hosts move conversion more than larger live-chat moderation teams. The direct, trust-free path for credible information also implies that verifiable claims can work on cold audiences who have no relationship with the brand yet.",
+      "story_angle_secondary": "If you shop cross-border livestreams, the finding is a reminder of what you're actually buying: with goods you can't inspect and sellers you can't easily pursue, the host's demonstrated expertise and documented product claims are the signals doing the work — a quick reply in the chat is not the same thing as reassurance.",
+      "caveats": "Cross-sectional self-report survey — cannot establish causation; measures stated purchase intention, not actual purchases; single country (China) and single channel (cross-border livestreaming); common method bias assessed only via Harman's test and a common latent factor, which are weak remedies.",
+      "journal": "Journal of Services Marketing",
+      "published": "2026-11-18",
+      "doi": "10.1108/jsm-04-2026-0320",
+      "paper_title": "How service quality drives purchase intention in cross-border livestreaming: trust and price sensitivity as mechanisms",
+      "source_id": "S180851279"
+    },
+    {
+      "work_id": "W7225911871",
+      "headline": "Sixty-eight shoppers put on a mixed-reality headset in a real clothing store. Here's what broke.",
+      "the_study": "Researchers installed a mixed-reality product configurator app in a UK fashion shop and had 68 consumers use a head-mounted display in the actual retail environment, combining observation, interviews and grounded-theory analysis. Rather than measuring purchase lift, the work documents what determines whether the experience works: eight interior-design factors (lighting, color, sound, privacy, safety, merchandise display, spatial dimensions and layout) and four system factors (interaction design, UI design, accessibility and technical stability). The resulting framework argues that most MR retail failures are physical and ergonomic, not software problems.",
+      "why_it_matters": "Retailers piloting immersive tech typically budget for the headset and the app while leaving the store itself untouched — and this study suggests the store is exactly what determines whether customers can use it comfortably.",
+      "story_angle_primary": "If you are scoping an in-store AR/MR pilot, treat store layout, lighting and a private, safe space to wear the device as line items in the brief, not afterthoughts. This is a single-store qualitative trial, so use the twelve factors as a pre-launch checklist to test against your own format rather than as validated design rules.",
+      "story_angle_secondary": "Immersive shopping tech keeps being announced and keeps failing to stick. This research gives a concrete reason why: shops are built for bodies moving through aisles, not for people standing still wearing a headset with their peripheral vision occupied.",
+      "caveats": "Single store, single country (UK), single fashion category and one MR app; qualitative and exploratory, with no measurement of sales or purchase behavior; 68 participants in a staged in-store trial rather than ordinary shopping trips.",
+      "journal": "International Journal of Retail & Distribution Management",
+      "published": "2026-11-13",
+      "doi": "10.1108/ijrdm-08-2025-0619",
+      "paper_title": "Can traditional retail physical shops employ wearable mixed reality in-store?",
+      "source_id": "S65353606"
+    },
+    {
+      "work_id": "W7242201875",
+      "headline": "When it's a hassle to leave, happy customers aren't any more likely to stay",
+      "the_study": "Researchers tracked 377 members of a regional fitness franchise across two survey waves and modeled membership renewal using partial least squares structural equation modeling. Satisfaction, service quality and switching costs each independently predicted renewal — but switching costs negatively moderated the other two, meaning the payoff from satisfaction and service quality on renewal shrank as switching costs rose. Relationship duration, contrary to expectation, did not moderate anything.",
+      "why_it_matters": "Membership and subscription businesses often read high renewal rates as evidence that the experience is working, when lock-in may be doing the work instead — and lock-in masks service problems until a competitor removes the friction.",
+      "story_angle_primary": "Segment your retention analysis by how hard it is for a customer to leave. If satisfaction scores barely move renewal among your most locked-in members, your renewal rate is measuring contract design, not customer experience — and it will look very different the moment switching gets easier.",
+      "story_angle_secondary": "That gym membership you keep renewing because canceling is annoying is a documented pattern, not a personal failing. The research suggests that when leaving is costly, how good the service is stops mattering much to whether people stay.",
+      "caveats": "Single regional fitness franchise in one country; self-reported survey measures across two waves rather than observed renewal transactions; correlational structural model, so causal direction is not established; N=377 overall and smaller within moderation subgroups.",
+      "journal": "International Journal of Sports Marketing and Sponsorship",
+      "published": "2026-12-03",
+      "doi": "10.1108/ijsms-12-2025-0625",
+      "paper_title": "Do satisfaction and service quality always lead to membership renewal? The moderating roles of switching costs and relationship duration",
+      "source_id": "S205950374"
+    },
+    {
+      "work_id": "W7225999022",
+      "headline": "Male shoppers warmed to male-presenting service robots. Female shoppers didn't care either way.",
+      "the_study": "In a study of 572 respondents evaluating male- or female-presenting service robots in both physical and digital forms, researchers tested a moderated serial mediation model linking robot gender cues to customer satisfaction through social presence and engagement. Robot gender had no direct effect on satisfaction. Its influence ran indirectly — and only among male respondents, who perceived male-presenting robots as more socially present and consequently more engaging, a pattern the authors read through similarity-attraction and social identity.",
+      "why_it_matters": "Service robots and avatars are routinely given female voices and names by default; this evidence suggests gender cues do affect experience, but asymmetrically and through social presence rather than directly on satisfaction.",
+      "story_angle_primary": "If you are specifying a service robot, kiosk avatar or voice assistant, treat the gender default as a testable variable rather than a design convention — and measure perceived social presence, not just satisfaction, since that is where the effect showed up. One study with evaluations rather than live service encounters is a reason to run your own A/B test, not to rewrite the spec.",
+      "story_angle_secondary": "People respond to machines partly as if they were people — including by preferring ones that resemble themselves. The effect here showed up in men and not women, a reminder that 'neutral' design choices land differently on different customers.",
+      "caveats": "Respondents evaluated robots in a study setting rather than being served by them in a real store; stated satisfaction and perceptions, not observed behavior; cross-sectional design; gender effects rest on subgroup comparisons; country and sampling frame not specified in the abstract.",
+      "journal": "Service Industries Journal",
+      "published": "2026-11-13",
+      "doi": "10.1080/02642069.2026.2763554",
+      "paper_title": "How robot gender shapes customer experience in phygital retail",
+      "source_id": "S49331332"
+    },
+    {
+      "work_id": "W7234809257",
+      "headline": "What actually gets people to use a parcel locker: other people using it",
+      "the_study": "A survey of 1,886 consumers in Portugal, analyzed with partial least squares structural equation modeling, tested what drives intention to use retail smart lockers, combining the Theory of Planned Behaviour with the Value-Based Adoption Model. Social influence and facilitating conditions — knowing others use lockers, and having easy access and guidance — were the strongest driver of both attitude and perceived value. Service quality and performance raised perceived value but carried a small negative association with attitude, and attitude, not perceived value, carried most of the effect on intention.",
+      "why_it_matters": "Locker networks are usually marketed on operational merits — speed, reliability, 24/7 access — but this evidence points to social proof and ease of access as the heavier levers for adoption.",
+      "story_angle_primary": "If locker utilization is lagging, test social-proof and guidance interventions (visible usage, peer endorsement, clear first-time instructions at the point of checkout) against the usual reliability messaging. The sample is large but single-country and attitudinal, so treat it as a hypothesis for a live pickup-rate experiment.",
+      "story_angle_secondary": "The thing that converts people to a new everyday convenience is rarely a spec sheet — it's seeing neighbors do it and knowing exactly how it works the first time.",
+      "caveats": "Cross-sectional survey in a single country (Portugal); measures intention to use rather than observed locker pickups; correlational, so causality is not established; the negative service-quality-to-attitude path is small and unexplained, and warrants caution.",
+      "journal": "International Journal of Retail & Distribution Management",
+      "published": "2026-11-18",
+      "doi": "10.1108/ijrdm-07-2026-0544",
+      "paper_title": "Attitude and value pathways in retail smart locker adoption",
+      "source_id": "S65353606"
+    },
+    {
+      "work_id": "W7112759635",
+      "headline": "When a chatbot says \"I understand how you feel,\" customers push back",
+      "the_study": "Researchers ran three experiments testing how customers react when a chatbot expresses empathy after a service failure, compared with the identical empathy expressed by a human agent. Empathy from a chatbot triggered psychological reactance — a sense of being manipulated or of the machine overstepping — which in turn lowered perceptions of the bot's competence and dragged down overall service evaluations. Evidence that reactance also damaged perceptions of warmth was mixed, but the competence pathway held across studies.",
+      "why_it_matters": "Emotion-aware AI is being bolted onto customer service on the assumption that empathy scripts work the same way for bots as for people; this study suggests the same words can backfire when they come from a machine.",
+      "story_angle_primary": "Brands rolling out emotionally responsive service bots should A/B test empathy language against plainer, resolution-focused scripts rather than assuming warmer is better — and watch whether disclosure that the agent is AI changes how apologetic phrasing lands. These are controlled experiments, so the effect size in a live service queue is still an open question worth measuring in your own channels.",
+      "story_angle_secondary": "It explains a feeling many people have had: a chatbot telling you it's sorry for your frustration can be more irritating than a bot that just fixes the problem. The discomfort isn't irrational — it's a documented reaction to a machine claiming to feel something.",
+      "caveats": "Three experiments rather than field data; service failures were simulated scenarios, not customers' own live complaints; sample details and country not specified in the abstract; evidence for the warmth pathway was inconsistent.",
+      "journal": "MIS Quarterly",
+      "published": "2026-12-01",
+      "doi": "10.25300/misq/2026/18683",
+      "paper_title": "Bots With Empathy: Reactance Against Emotion-Aware AI Agents In Customer Service",
+      "source_id": "S57293258"
+    },
+    {
+      "work_id": "W7239402175",
+      "headline": "Meta-analysis: for Islamic bank customers, Shariah compliance is table stakes — sincerity is the differentiator",
+      "the_study": "Researchers pooled findings from multiple published studies of service quality and customer satisfaction in Islamic banking using a multilevel random-effects meta-analysis, comparing three competing measurement frameworks (SERVQUAL, PAKSERV and CARTER) and the individual service dimensions within them. PAKSERV — built around sincerity, personalization and formality — showed the strongest link to satisfaction; SERVQUAL was moderate; CARTER, which centers on Shariah compliance, was weakest. At the dimension level, sincerity had the largest effect and Shariah compliance the smallest.",
+      "why_it_matters": "It suggests that faith-based positioning functions as a minimum entry requirement rather than a source of competitive advantage, and that interpersonal service behavior is what actually moves satisfaction in a fast-growing global banking segment.",
+      "story_angle_primary": "Religious or values-based compliance may be a hygiene factor across many categories — halal, kosher, organic, fair trade — meaning marketing spend aimed at proving compliance could be better redirected into frontline training on sincerity and personalization. Worth testing whether your own compliance messaging still shifts preference once competitors have matched it.",
+      "story_angle_secondary": "Customers who choose a provider on principle still judge it on how they're treated: being met with genuine, personal attention mattered more to satisfaction than the religious credentials that nominally drew them in.",
+      "caveats": "Limited to Scopus-indexed publications, so non-indexed and local studies are excluded and publication bias is possible; analyzes only the direct service-quality-to-satisfaction link, ignoring trust, religiosity and digital experience; underlying studies are largely cross-sectional surveys, so causation is not established.",
+      "journal": "Journal of Islamic marketing",
+      "published": "2026-11-25",
+      "doi": "10.1108/jima-12-2025-0803",
+      "paper_title": "Service quality in Islamic banking: a cross-model meta-analysis of SERVQUAL, PAKSERV and CARTER models",
+      "source_id": "S141552693"
+    },
+    {
+      "work_id": "W7128603871",
+      "headline": "Stars on the rise: showing whether a rating is trending up or down swings what people buy",
+      "the_study": "Across four randomized controlled experiments with a combined 2,015 participants, a researcher tested what happens when an online rating platform reveals not just the average star rating but the direction it has been moving. Products whose ratings were visibly trending upward attracted more purchase interest than otherwise comparable products, and the reverse held for declining trends; the effect ran through a sense of \"psychological momentum\" — consumers extrapolating the trend into the future rather than simply reading the current score. The strength of the effect depended on whether the trend ran with or against the category norm, its valence, how the ratings were displayed, and whether the trend looked continuous or broken.",
+      "why_it_matters": "Nearly every review platform collapses years of feedback into one average star number, which hides whether a business is getting better or worse — information this study suggests moves decisions as much as the average itself.",
+      "story_angle_primary": "For brands with recovering ratings, trend displays could be a hidden asset worth lobbying platforms for or surfacing in owned channels; for brands quietly sliding, they are a new exposure. Worth testing in a live listing before assuming the lab effect transfers to real marketplaces.",
+      "story_angle_secondary": "A 4.2 that has been climbing and a 4.2 that has been falling are very different businesses, and shoppers may be reading momentum into ratings whether or not the platform shows it — a useful habit to apply deliberately by sorting reviews by recency.",
+      "caveats": "Online experiments with hypothetical purchase decisions rather than observed spending; single-author lab studies, so real-platform replication is still needed.",
+      "journal": "MIS Quarterly",
+      "published": "2026-12-01",
+      "doi": "10.25300/misq/2025/19559",
+      "paper_title": "The Rise and Fall of Stars: The Swaying Effects of Displaying Online Rating Trends",
+      "source_id": "S57293258"
+    },
+    {
+      "work_id": "W7235668091",
+      "headline": "In 10-minute delivery, the fee isn't the problem — feeling cheated by it is",
+      "the_study": "A survey of 169 users of Indian quick-commerce apps (Zepto, Blinkit, Swiggy Instamart and others) examined how delivery charges affect satisfaction, loyalty and cart abandonment, using correlation, regression and chi-square analysis. Perceived fairness of the delivery charge — not its size — emerged as the strongest predictor of both satisfaction and long-term loyalty. Urgent buyers reported willingness to pay more, while price-sensitive users wanted transparent, clearly justified fees; the authors recommend tiered pricing, subscriptions and explicit fee communication.",
+      "why_it_matters": "Quick-commerce platforms are burning margin on free delivery as a loyalty tool, when the evidence here points to fee transparency and perceived justification as the cheaper lever.",
+      "story_angle_primary": "Test whether explaining a delivery fee (distance, basket size, surge) retains customers better than discounting it, and segment pricing by urgency rather than applying one blanket free-delivery threshold — but treat this small self-reported survey as a hypothesis to A/B test, not a conclusion.",
+      "story_angle_secondary": "The sting of a surprise delivery charge at checkout is less about the rupees than the sense of being gouged — which is why an itemized, predictable fee often feels better than a mystery one of the same amount.",
+      "caveats": "Cross-sectional survey of only 169 respondents, so no causal inference; stated attitudes and intentions rather than observed purchases; single country (India) and a single, fast-changing category.",
+      "journal": "ACR North American Advances",
+      "published": "2026-11-17",
+      "doi": "10.5281/zenodo.24301435",
+      "paper_title": "Beyond Free Delivery: Pricing Fairness and Consumer Loyalty in Quick Commerce",
+      "source_id": "S2764631557"
+    }
+  ],
+  "fact_check": [
+    {
+      "number": 1,
+      "work_id": "W7248857534",
+      "headline": "The hidden danger of promising \"20 minutes\": why tight wait-time guarantees backfire",
+      "verdict": "accurate",
+      "notes": "Faithful to the abstract on all four effects (early lift, late decline, range-based buffer, late-timed update); caveats correctly note the abstract gives no sample details.",
+      "issues": []
+    },
+    {
+      "number": 2,
+      "work_id": "W7234299404",
+      "headline": "When customers attack each other online, brands almost always take the mild route — and that may be the wrong call",
+      "verdict": "minor",
+      "notes": "Design, the eight-times statistic, the mediator (perceived effort) and the justice moderator are all reported correctly; one consumer-facing line asserts a comparison the study did not test.",
+      "issues": [
+        {
+          "label": "Untested comparison in consumer angle",
+          "severity": "Minor",
+          "as_written": "Most people judge a brand less by how it treats the angry customer and more by how it behaves toward the crowd watching — including whether it defends people from pile-ons.",
+          "abstract_says": "Studies 2 and 3 reveal that denouncing incivility leads to greater observer purchase and engagement intentions through increased effort perceptions but only if observers perceive incivility as an injustice.",
+          "problem": "The studies measured observers' reactions to how a firm handled consumer-to-consumer incivility; they did not weigh that against how the firm treated the complainant, so the \"less by X, more by Y\" ranking is not supported.",
+          "suggested_fix": "Reword to: \"Bystanders — not just the complaining customer — read how a brand handles nasty exchanges, and in these studies that reading shaped their purchase and engagement intentions when they saw the incivility as unjust.\""
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "work_id": "W7239889615",
+      "headline": "Deepfake endorsers out-engaged virtual influencers — and consumers found the CGI characters creepier",
+      "verdict": "accurate",
+      "notes": "Four studies, eye-tracking plus experiments, the engagement/word-of-mouth advantage, the eeriness result and both context reversals (place-based vs NFT) all match the abstract.",
+      "issues": []
+    },
+    {
+      "number": 4,
+      "work_id": "W7240261854",
+      "headline": "What one-star pharmacy app reviews reveal: Americans complain about insurance, Indians about delivery",
+      "verdict": "accurate",
+      "notes": "Method (Google Play reviews, BERT topic modelling, correspondence analysis), the country-specific themes and the asymmetric penalty for service failures are all reported accurately, with appropriate correlational caveats.",
+      "issues": []
+    },
+    {
+      "number": 5,
+      "work_id": "W7236641690",
+      "headline": "Online reviews and customer surveys tell different stories about satisfaction — and neither is complete",
+      "verdict": "minor",
+      "notes": "Sample sizes (10,752 reviews; 506 survey responses) and both structural findings are correct; the authors' conclusion is stated a shade more strongly than the abstract, and one consumer-facing explanation is speculative.",
+      "issues": [
+        {
+          "label": "Conclusion stated more strongly than abstract",
+          "severity": "Minor",
+          "as_written": "The relational structures diverged enough that the authors argue the two sources cannot be treated as interchangeable measures.",
+          "abstract_says": "These findings show that relying on a single data source can yield incomplete representations of customer satisfaction.",
+          "problem": "The abstract frames interchangeability as \"an open empirical question\" and concludes that any single source gives an incomplete picture — a softer claim than a flat \"cannot be treated as interchangeable\".",
+          "suggested_fix": "Change to: \"...the authors conclude that relying on either source alone yields an incomplete picture of satisfaction.\""
+        },
+        {
+          "label": "Speculative mechanism in consumer angle",
+          "severity": "Minor",
+          "as_written": "reviews surface vivid, concrete gripes, while surveys surface the abstract judgments you'd never post online",
+          "abstract_says": "Online reviews capture co-occurring experiential cues, whereas surveys record responses to pre-specified attributes.",
+          "problem": "The abstract attributes the difference to data-collection format (free co-occurrence vs pre-specified attributes), not to social pressure about what people will or won't post publicly.",
+          "suggested_fix": "Attribute the difference to format: reviews capture whatever customers spontaneously mention together, surveys capture ratings of attributes the firm chose in advance."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "work_id": "W7240230071",
+      "headline": "Money buys satisfaction, an apology buys forgiveness — and they're not the same thing",
+      "verdict": "minor",
+      "notes": "N=240 Indonesian undergraduate ride-hailing users, the 2x2x2 design and the main effects are all correct; the mediation is described as independent when the abstract calls the two routes complementary.",
+      "issues": [
+        {
+          "label": "Mediation described as independent",
+          "severity": "Minor",
+          "as_written": "both satisfaction and forgiveness independently fed repurchase intention",
+          "abstract_says": "Mediation analysis indicates that recovery satisfaction and consumer forgiveness operate as complementary mechanisms that explain how recovery-related stimuli influence repurchase intention.",
+          "problem": "\"Independently\" implies two separate, non-overlapping paths; the abstract describes them as complementary mechanisms, which is not the same claim.",
+          "suggested_fix": "Write \"satisfaction and forgiveness worked as complementary routes to repurchase intention\"."
+        },
+        {
+          "label": "Interaction with strategy effectiveness understated",
+          "severity": "Minor",
+          "as_written": "Responses were more favorable when the failure was the customer's own fault and when it was minor",
+          "abstract_says": "However, the effectiveness of recovery strategy for recovery satisfaction varies with failure attribution and severity.",
+          "problem": "The abstract reports attribution and severity as conditions that change which recovery strategy works, not only as main effects on favourability; the body text reduces them to main effects (the story angle does hint at it).",
+          "suggested_fix": "Add that which strategy worked best for recovery satisfaction itself depended on who was blamed and how severe the failure was."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "work_id": "W7236809281",
+      "headline": "Service robots don't sell themselves the same way in every market",
+      "verdict": "minor",
+      "notes": "Samples (415 Taiwan, 510 India), multi-group SEM after invariance testing, the divergent upstream drivers and the null observability result are all accurate; \"strongest correlates\" is not a claim the abstract makes.",
+      "issues": [
+        {
+          "label": "Relative strength not stated in abstract",
+          "severity": "Minor",
+          "as_written": "In both countries, perceived ease of use and perceived enjoyment were the strongest correlates of a positive robot service experience.",
+          "abstract_says": "Perceived ease of use and enjoyment are positively associated with experiential evaluations in both contexts.",
+          "problem": "The abstract reports a positive association, not that these were the strongest predictors; ease of use and enjoyment sit downstream of the innovation attributes in the model, so a \"strongest\" ranking is not available from the abstract.",
+          "suggested_fix": "Change to \"were positively associated with a positive robot service experience in both countries\"."
+        },
+        {
+          "label": "Comparison benchmark added",
+          "severity": "Minor",
+          "as_written": "performance advantage over human service mattered more to Indian respondents",
+          "abstract_says": "Relative advantage is more salient in the Indian sample, whereas compatibility is more salient in the Taiwanese sample.",
+          "problem": "The abstract names the construct as relative advantage without specifying that the comparison is with human-delivered service.",
+          "suggested_fix": "Use \"perceived relative advantage of the robot\" rather than specifying a comparison with human service."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "work_id": "W7235566797",
+      "headline": "In cross-border livestream shopping, the most price-conscious viewers want proof, not fast replies",
+      "verdict": "minor",
+      "notes": "N=537 Chinese consumers, the four dimensions, the direct credibility path and the price-sensitivity substitution effect are all reported correctly; the trust pathway was partial, not full, mediation.",
+      "issues": [
+        {
+          "label": "Partial mediation reported as full",
+          "severity": "Minor",
+          "as_written": "whereas responsiveness, streamer expertise and cultural appeal worked through trust",
+          "abstract_says": "Customer trust partially mediates the effects of service responsiveness, streamer professionalism and cross-cultural appeal on purchase intention.",
+          "problem": "Partial mediation means these dimensions also acted directly on purchase intention; \"worked through trust\" implies trust was the only route.",
+          "suggested_fix": "Write \"worked partly through trust\" or \"were partially mediated by trust\"."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "work_id": "W7225911871",
+      "headline": "Sixty-eight shoppers put on a mixed-reality headset in a real clothing store. Here's what broke.",
+      "verdict": "minor",
+      "notes": "Participant count, UK fashion-shop setting, MR Product Configurator and all twelve factors match; the framework's headline conclusion is characterised more sharply than the abstract supports, and the specific methods are not named in the abstract.",
+      "issues": [
+        {
+          "label": "Framework conclusion overstated",
+          "severity": "Moderate",
+          "as_written": "The resulting framework argues that most MR retail failures are physical and ergonomic, not software problems.",
+          "abstract_says": "The findings suggest that retailers carefully design ergonomic MR environments to improve accessibility of user experience and facilitate adoption. The results address eight factors for interior design ... and four factors for MR system design (interaction design, UI design, system accessibility, and technological stability).",
+          "problem": "The abstract presents both environmental and system-design factors as part of the framework and never apportions failures between them; claiming \"most\" failures are physical rather than software reverses the balance the abstract keeps open.",
+          "suggested_fix": "Rephrase to: \"The framework places the physical store environment alongside system design as a determinant of whether in-store MR works — eight interior-design factors sit next to four system factors.\""
+        },
+        {
+          "label": "Methods not specified in abstract",
+          "severity": "Minor",
+          "as_written": "combining observation, interviews and grounded-theory analysis",
+          "abstract_says": "This study uses triangulation and grounded theory to empirically investigate the implementation of an MR Product Configurator app in a UK fashion shop.",
+          "problem": "The abstract names triangulation and grounded theory but does not specify observation or interviews as the component methods.",
+          "suggested_fix": "Say \"combining triangulated data sources with grounded-theory analysis\", or mark the specific methods as unverifiable from the abstract."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "work_id": "W7242201875",
+      "headline": "When it's a hassle to leave, happy customers aren't any more likely to stay",
+      "verdict": "minor",
+      "notes": "N=377, two-wave data from a regional fitness franchise, PLS-SEM, the three positive paths and the negative switching-cost moderation are all accurate; the headline converts a weakening effect into a null one.",
+      "issues": [
+        {
+          "label": "Headline implies a null effect",
+          "severity": "Moderate",
+          "as_written": "When it's a hassle to leave, happy customers aren't any more likely to stay",
+          "abstract_says": "Switching costs significantly and negatively moderate the relationships between satisfaction and membership renewal, and between service quality and membership renewal.",
+          "problem": "A negative moderation means the satisfaction–renewal link weakens as switching costs rise, not that it disappears; the headline states a null effect the abstract does not report. The body text correctly says the payoff \"shrank\".",
+          "suggested_fix": "Reframe as \"When it's a hassle to leave, satisfaction counts for less in whether customers stay\"."
+        },
+        {
+          "label": "Scope of the non-significant moderator",
+          "severity": "Minor",
+          "as_written": "Relationship duration, contrary to expectation, did not moderate anything.",
+          "abstract_says": "further exploring the moderating effect of relationship duration on the link between switching costs and membership renewal ... Contrary to the hypothesis, relationship duration did not exhibit a significant moderating effect.",
+          "problem": "The abstract describes relationship duration as tested on the switching-costs-to-renewal link specifically, not on every path; \"did not moderate anything\" broadens the null result.",
+          "suggested_fix": "Write \"relationship duration did not significantly moderate the switching-cost-to-renewal link, contrary to the hypothesis\"."
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "work_id": "W7225999022",
+      "headline": "Male shoppers warmed to male-presenting service robots. Female shoppers didn't care either way.",
+      "verdict": "accurate",
+      "notes": "N, design (moderated serial mediation, PROCESS 83), null direct effect and male-only indirect path all match the abstract. Headline's \"shoppers\" language is softened by the caveat noting respondents evaluated robots rather than being served by them.",
+      "issues": []
+    },
+    {
+      "number": 12,
+      "work_id": "W7234809257",
+      "headline": "What actually gets people to use a parcel locker: other people using it",
+      "verdict": "accurate",
+      "notes": "Sample (1,886 Portuguese consumers), PLS-SEM, TPB+VBAM integration, the strongest-antecedent finding, the small negative service-quality-to-attitude path and attitude's dominance over perceived value all match. Intention-not-behavior limit is flagged in Caveats.",
+      "issues": []
+    },
+    {
+      "number": 13,
+      "work_id": "W7112759635",
+      "headline": "When a chatbot says \"I understand how you feel,\" customers push back",
+      "verdict": "accurate",
+      "notes": "Three experiments, the reactance-to-competence path, the mixed warmth evidence and the chatbot-vs-human empathy comparison all match the abstract; the unspecified sample details are correctly caveated.",
+      "issues": []
+    },
+    {
+      "number": 14,
+      "work_id": "W7239402175",
+      "headline": "Meta-analysis: for Islamic bank customers, Shariah compliance is table stakes — sincerity is the differentiator",
+      "verdict": "minor",
+      "notes": "Meta-analytic method and the PAKSERV > SERVQUAL > CARTER ordering plus the sincerity/Shariah dimension results are reported accurately. Two small unsupported extensions in the framing and marketer angle.",
+      "issues": [
+        {
+          "label": "Unsupported market characterization",
+          "severity": "Minor",
+          "as_written": "interpersonal service behavior is what actually moves satisfaction in a fast-growing global banking segment",
+          "abstract_says": "The abstract describes the context only as \"Islamic banking\" and makes no claim about growth rates or global scale.",
+          "problem": "\"Fast-growing global banking segment\" is an editorial assertion not supported by the abstract.",
+          "suggested_fix": "Drop the growth claim or attribute it to an external industry source."
+        },
+        {
+          "label": "Extrapolation beyond the studied category",
+          "severity": "Minor",
+          "as_written": "Religious or values-based compliance may be a hygiene factor across many categories — halal, kosher, organic, fair trade",
+          "abstract_says": "The meta-analysis covers service quality and customer satisfaction in Islamic banking only.",
+          "problem": "Extends a banking-specific finding to unrelated certification categories; hedged with \"may\" but still reaches well past the evidence.",
+          "suggested_fix": "Mark explicitly as speculation (\"an untested analogy worth exploring\") or confine the angle to Islamic banking."
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "work_id": "W7128603871",
+      "headline": "Stars on the rise: showing whether a rating is trending up or down swings what people buy",
+      "verdict": "minor",
+      "notes": "Four randomized experiments, n = 2,015, single author, psychological momentum mechanism and all four moderators are reported correctly. Two framing points go slightly past the abstract.",
+      "issues": [
+        {
+          "label": "Magnitude comparison not in abstract",
+          "severity": "Minor",
+          "as_written": "information this study suggests moves decisions as much as the average itself",
+          "abstract_says": "The abstract says displaying trends \"create a psychological momentum experience that sways consumer decisions\" but makes no comparison between the size of the trend effect and the effect of the average rating.",
+          "problem": "Implies a relative effect-size benchmark the abstract never reports.",
+          "suggested_fix": "Rewrite as \"information this study suggests shifts purchase decisions in its own right\"."
+        },
+        {
+          "label": "Direction and outcome specifics",
+          "severity": "Minor",
+          "as_written": "Products whose ratings were visibly trending upward attracted more purchase interest than otherwise comparable products, and the reverse held for declining trends",
+          "abstract_says": "The abstract reports that trend presence and presentation \"sway consumer decisions\" and that valence is a moderator, without spelling out the up/down directional results.",
+          "problem": "A plausible reading, but the specific directional result is not stated in the abstract. Unverifiable from abstract only.",
+          "suggested_fix": "Soften to \"trend direction swayed purchase decisions, with valence one of the moderators\" or confirm against the full text."
+        },
+        {
+          "label": "Experiment mode assumed",
+          "severity": "Minor",
+          "as_written": "Online experiments with hypothetical purchase decisions rather than observed spending",
+          "abstract_says": "The abstract says only \"four randomized controlled experiments (total n = 2,015)\" without specifying an online mode.",
+          "problem": "The caveat asserts a delivery mode not given in the abstract. Unverifiable from abstract only.",
+          "suggested_fix": "Say \"controlled experiments\" and note the mode is unspecified in the abstract."
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "work_id": "W7235668091",
+      "headline": "In 10-minute delivery, the fee isn't the problem — feeling cheated by it is",
+      "verdict": "significant",
+      "notes": "Sample size, method mix and the fairness-as-strongest-predictor finding match, but the headline and body claim fee size doesn't matter, which the abstract contradicts; the Indian setting is inferred rather than stated.",
+      "issues": [
+        {
+          "label": "Fee size dismissed",
+          "severity": "Moderate",
+          "as_written": "Perceived fairness of the delivery charge — not its size — emerged as the strongest predictor of both satisfaction and long-term loyalty.",
+          "abstract_says": "\"The core problem addressed in this research is the negative consumer response to high delivery fees, which can trigger abandoned purchases and loss of repeat customers... The findings reveal that perceived fairness of delivery charges is the strongest predictor of customer satisfaction and long-term loyalty.\"",
+          "problem": "The abstract names fairness as the strongest predictor but also frames high fees themselves as a driver of abandonment and churn; the digest's \"not its size\" (echoed in the headline \"the fee isn't the problem\") rules out an effect the abstract explicitly reports, and could lead a brand to keep fees high and simply explain them.",
+          "suggested_fix": "Change to \"perceived fairness was the strongest predictor of satisfaction and loyalty, though the abstract also reports high fees themselves driving cart abandonment\" and adjust the headline accordingly."
+        },
+        {
+          "label": "Country attributed",
+          "severity": "Minor",
+          "as_written": "A survey of 169 users of Indian quick-commerce apps",
+          "abstract_says": "\"a quantitative survey of 169 Q-commerce users... across platforms like Zepto, Blinkit, Swiggy Instamart, and others\" — the abstract does not state the country of the respondents.",
+          "problem": "India is inferred from the platform names; respondent nationality is not stated. Unverifiable from abstract only.",
+          "suggested_fix": "Write \"169 users of quick-commerce apps operating in India (Zepto, Blinkit, Swiggy Instamart and others)\" and note that respondent location is unspecified."
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 16,
+    "skipped_reason": "",
+    "partial_reason": "",
+    "by_work": {}
+  },
+  "sections": {
+    "trends": "**Convergent findings**\n\n- **Symbolic positioning keeps losing to execution and interpersonal conduct.** The Islamic banking meta-analysis — \"for Islamic bank customers, Shariah compliance is table stakes\" (W7239402175) — puts pooled numbers behind the pattern the previous digest set out in \"Trust isn't the universal driver of digital banking loyalty that banks assume\" (W7225168433) and \"Cafés sell aspiration, but customers bond with brands that match who they already are\" (W7223831545): the credential or the ideal-self story is a hygiene factor, and sincerity, personalization and plain usefulness do the work.\n- **Customers read a firm's effort off relational cues, including when they're only watching.** \"When customers attack each other online, brands almost always take the mild route\" (W7234299404) finds bystanders reward a firm that denounces abuse because it signals real effort — the same effort-signaling mechanism as \"When an AI handles a B2B complaint, buyers judge the warmth, not just the bot\" (W7221491089), extended from the complainant to the silent audience.\n- **Feedback instruments are partial, and in different ways.** \"Online reviews and customer surveys tell different stories about satisfaction\" (W7236641690) and \"What one-star pharmacy app reviews reveal\" (W7240261854) sit directly alongside last run's \"What 1,144 real support calls reveal\" (W7224826657) and \"Send your executives to sit in the waiting room\" (W7213312638): every listening channel has a built-in bias, and swapping one in for another changes which drivers appear to matter.\n- **Experience is market-contingent, not universal.** \"Service robots don't sell themselves the same way in every market\" (W7236809281) and the US/India e-pharmacy comparison (W7240261854) repeat the structure of the Malaysia–Indonesia multi-group result in W7225168433: the mechanics hold across borders, the upstream drivers and the standards customers judge against do not.\n\n**Advances**\n\n- **Immersive retail moves from lab to shop floor — and the store is the bottleneck.** \"Sixty-eight shoppers put on a mixed-reality headset in a real clothing store\" (W7225911871) advances the previous digest's immersive cluster — \"In virtual stores, flash beats substance\" (W7225124455), \"A VR headset after the trip beats a phone screen\" (W7224128805), \"What actually happens when B2B suppliers sell through virtual reality\" (W7223701714) — by testing in a live shop and finding lighting, privacy, safety and layout, not software, decide whether it works.\n- **Recovery splits into two separate outcomes.** \"Money buys satisfaction, an apology buys forgiveness\" (W7240230071) refines the recovery work in W7221491089 and the advocacy-versus-repurchase gap in \"Green credentials buy forgiveness, not a second booking\" (W7225114666): satisfaction and forgiveness are parallel routes to repurchase, bought with different currencies.\n- **Robot research moves from \"do customers accept them\" to which cues matter.** W7236809281 (ease and enjoyment dominate; observability predicts nothing) and \"Male shoppers warmed to male-presenting service robots\" (W7225999022) push past the acceptance framing of last run's machine-versus-human debate into specification-level design variables.\n\n**Counterpoints**\n\n- **Empathy from a machine.** \"When a chatbot says 'I understand how you feel,' customers push back\" (W7112759635) finds bot empathy triggers reactance and depresses perceived competence — in tension with W7221491089, where an AI agent recognizing the customer's emotions raised recovery satisfaction. The open variable is who the customer is (B2B buyer versus consumer), whether the agent is disclosed as AI, and whether the cue is emotional acknowledgment or a claim to feel something.\n- **Satisfaction doesn't always convert into retention.** \"When it's a hassle to leave, happy customers aren't any more likely to stay\" (W7242201875) complicates the whole CX-to-loyalty chain the previous digest's survey models assumed, and extends the advocacy-versus-rebooking gap in W7225114666 into contract design.\n\n**New themes**\n\n- **Measurement validity as a story in its own right:** W7242201875, \"Stars on the rise\" (W7128603871) and W7236641690 all attack numbers managers already trust — no equivalent in the previous digest.\n- **Fairness and framing of money and time:** \"The hidden danger of promising '20 minutes'\" (W7248857534) and \"In 10-minute delivery, the fee isn't the problem\" (W7235668091) open a thread on how charges and promises are communicated rather than what they are.\n- **Synthetic endorsers and cross-border livestream service quality** (W7239889615, \"In cross-border livestream shopping, the most price-conscious viewers want proof,\" W7235566797) are new territory for this topic.",
+    "feature_pitch": "**The pattern:** Four studies in this batch independently show that the customer-experience numbers firms report upward are measuring something other than experience. Renewal rates in a fitness franchise tracked contract friction rather than satisfaction once switching costs rose (\"When it's a hassle to leave, happy customers aren't any more likely to stay,\" W7242201875); a star average hides a trend direction that moves purchase decisions on its own (\"Stars on the rise,\" W7128603871); review mining and survey programs produced structurally different satisfaction models from the same construct (\"Online reviews and customer surveys tell different stories about satisfaction,\" W7236641690); and identical pharmacy apps were judged on insurance integration in the US and delivery reliability in India, with failures punished far harder than good service was rewarded (W7240261854).\n\n**Why pitch this now:** Subscription and membership businesses are facing new cancellation-friction rules on both sides of the Atlantic at the same moment many insight teams are quietly retiring survey programs in favor of cheaper AI review analytics — two changes that hit exactly the metrics these studies find unreliable.\n\n**Angle:** A reported feature on which retention and satisfaction numbers survive scrutiny and which are artifacts of contract design, channel bias or an averaged score, written for CX, insight and finance leaders who defend those numbers in board packs — with a consumer-facing version on why the subscription you keep renewing isn't evidence that you like it.\n\n**Potential headlines:**\n- What renewal rates and star averages are actually measuring\n- Satisfaction stopped predicting renewal — as soon as leaving got hard\n- Your retention numbers won't survive the new cancellation rules\n\n**Potential outlets:**\n- **MIT Sloan Management Review** — built for arguments about metrics that mislead executives, and the lock-in confound is a governance problem, not a marketing one.\n- **Marketing Week** — its readership is already fighting over NPS and CX measurement quality; this gives that fight four fresh empirical pegs.\n- **Digiday** — subscription churn and retention measurement is core beat territory, and the switching-cost finding lands directly on media and membership businesses.\n- **Vox** — the consumer side (why you keep paying for things you don't rate, and why a 4.2 that's falling isn't a 4.2) fits its explanatory money and consumer-behavior coverage.",
+    "pitch_ideas": "- **The hidden danger of promising \"20 minutes\" (Work ID W7248857534):** Precise wait guarantees start a ticking clock that tanks satisfaction near the deadline even when the firm delivers on time, while ranges and late-stage reassurance hold up — for a customer-service or contact-center trade piece, with a consumer-psychology sidebar on why the last five minutes hurt most.\n- **When customers attack each other online, brands almost always take the mild route (Work ID W7234299404):** Firms are eight times likelier to smooth over abusive customer-on-customer exchanges than to call them out, and bystanders reward the firms that call them out — for a social-media or community-management trade feature, or a PR trade column on moderation stance.\n- **Deepfake endorsers out-engaged virtual influencers (Work ID W7239889615):** CGI personas were rated eerier than digitally recreated real humans, and the winner flips by product type — for an influencer-marketing or ad-tech trade piece, with the consent and legal exposure flagged as the unanswered question.\n- **What one-star pharmacy app reviews reveal (Work ID W7240261854):** Identical apps judged on insurance paperwork in the US and delivery in India, with failures penalized far more than successes rewarded — for a retail or health-tech trade explainer on why one global CX scorecard misreads at least one market.\n- **Online reviews and customer surveys tell different stories about satisfaction (Work ID W7236641690):** Before killing a survey program for review analytics, run both and check whether your top drivers survive the switch — for a market-research or customer-insights practitioner outlet.\n- **Money buys satisfaction, an apology buys forgiveness (Work ID W7240230071):** Credits and apologies buy different things, and platforms issue only the first — for a CMO-audience column on recovery policy, with a consumer version on the refund-versus-apology asymmetry.\n- **Service robots don't sell themselves the same way in every market (Work ID W7236809281):** Ease and enjoyment drive the encounter everywhere, but the pitch has to change by market — and a robot being visible to other customers predicted nothing, puncturing the spectacle rationale — for a hospitality or retail-technology trade piece.\n- **In cross-border livestream shopping, the most price-conscious viewers want proof, not fast replies (Work ID W7235566797):** Bargain-hunting viewers trade chat responsiveness for verifiable claims and expert hosts, a direct resource-allocation question for live-commerce teams — for an e-commerce or social-commerce trade outlet.\n- **Sixty-eight shoppers put on a mixed-reality headset in a real clothing store (Work ID W7225911871):** In-store AR pilots fail on lighting, privacy, safety and layout rather than software, with a twelve-factor pre-launch checklist attached — for a retail-technology trade explainer or store-design publication.\n- **When it's a hassle to leave, happy customers aren't any more likely to stay (Work ID W7242201875):** Segment retention analysis by exit friction, because a high renewal rate among locked-in members is measuring the contract — for a membership, fitness or subscription business trade feature, with a personal-finance version on the gym you can't quite cancel.\n- **Male shoppers warmed to male-presenting service robots (Work ID W7225999022):** Default female voices and avatars are an untested design convention; the effect ran through social presence and showed up only in men — for a design or consumer-tech explainer in a general-interest outlet.\n- **What actually gets people to use a parcel locker (Work ID W7234809257):** Locker adoption ran on social proof and first-time guidance rather than reliability specs, with attitude, not perceived value, carrying the effect — for a logistics or last-mile retail trade brief.\n- **When a chatbot says \"I understand how you feel,\" customers push back (Work ID W7112759635):** Emotion-aware service bots can lower perceived competence through reactance, so empathy scripts need A/B testing against plain resolution-focused ones — for a customer-service technology trade piece and a consumer-tech explainer on why bot sympathy grates.\n- **Meta-analysis: for Islamic bank customers, Shariah compliance is table stakes (Work ID W7239402175):** Compliance credentials as hygiene factor across values-based categories — halal, kosher, organic, fair trade — with sincerity as the real differentiator, for a brand-strategy column or financial-services marketing outlet.\n- **Stars on the rise (Work ID W7128603871):** Showing whether a rating is climbing or sliding changes what people buy, which makes trend display a lobbying target for recovering brands and a new exposure for declining ones — for a marketplace or platform-economy trade piece, with a consumer explainer on reading review momentum.\n- **In 10-minute delivery, the fee isn't the problem (Work ID W7235668091):** Perceived fairness of a delivery charge beat its size in predicting satisfaction and loyalty, which makes explanation cheaper than free shipping — for a quick-commerce or grocery retail trade brief, with a consumer angle on checkout fee rage."
+  }
+}

@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 54,
+  "run_count": 55,
   "topics": [
     "advertising",
     "ai & marketing technology",
@@ -17,6 +17,16 @@
     "sustainability & ethical consumption"
   ],
   "runs": [
+    {
+      "id": "marketing-research-digest-customer-experience-service-2026-12-10",
+      "title": "Marketing Research Digest — Customer Experience & Service — 2026-12-10",
+      "topic": "customer experience & service",
+      "run_date": "2026-12-10",
+      "study_count": 16,
+      "total_issues": "19 (16 Minor, 3 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 87
+    },
     {
       "id": "marketing-research-digest-pricing-promotions-2026-12-08",
       "title": "Marketing Research Digest — Pricing & Promotions — 2026-12-08",
