@@ -1,26 +1,27 @@
 # Topic Memory: Food, Health & Wellbeing
-_Last updated: 2026-11-14_
+_Last updated: 2026-12-12_
 
 ## Established findings
-- Knowledge and information rarely change food behavior; effort, friction, price, taste and emotion do — and label-reading can even track with worse outcomes (W7223125428, W7220842762, W7224129116 2026-10; W7225723597 2026-10).
-- Perceived naturalness is the dominant food heuristic, and shoppers compute it crudely: ingredient count (not additives) drives both naturalness and "processed" judgments (W7162453624 2026-10), it outranks meat-mimicry in alternatives (W7223189021), and it splits "food-first" from "medicinal" supplements (W7222525261 2026-10).
-- Labels work by redrawing perceived choice sets, not by informing, and they saturate — 42% of shoppers default to a single cue, usually price (W7216368733, W7224129116 2026-10).
-- Cheap sensory and design cues reliably move perception: name warmth (W7214622498), package color (W7215082714), hand-feel (W7224004846), plain packs (W7224090846), anthropomorphism lifting perceived quality on upcycled food (W7226018155 2026-11).
-- Standard proxies and biomarkers keep failing: rating frequency alters experience (W7214937598), biometric attention predicts nothing without emotional engagement (W7223183113), self-reported waste diverges from weighed waste (W7220842762), PROP supertaster status predicts no alcohol preference (W7223553671 2026-10).
-- Credibility and verification beat creative execution in low-trust categories: premium cues can't buy organic claim credibility (W7224137779), trust outmoved gain/loss framing in adoption agriculture (W7225611263 2026-11).
-- Health and virtue cues function as permission and guilt relief rather than nutrition information (W7208834717; W7221783757 2026-10).
+- Information and labels rarely change food behavior, and context can nullify or reverse them: label literacy tracked with higher sodium (W7225723597 2026-10); Nutri-Score moved supermarket choices but not canteen choices (W7236545337 2026-12); eco-labels barely improved knowledge and within-category benchmarking made it worse (W7230943867 2026-11).
+- Perceived naturalness is the dominant food heuristic, computed crudely from ingredient count and splitting "food-first" from "medicinal" (W7162453624, W7222525261 2026-10).
+- Credibility and verification beat creative execution: premium cues can't buy organic-claim belief (W7224137779); trust outmoved gain/loss framing (W7225611263 2026-11); influencer credentials are invisible unless explicitly cued in-feed (W7238769835 2026-11).
+- Stable individual traits outperform physiology: PROP supertaster status predicted nothing while food neophobia did (W7223553671 2026-10); tactile sensitivity is a stable between-child correlate of food rejection (W7242480898 2026-12); constitutional thinness tracks a narrower liking range (W7222581769 2026-12).
+- Technology delivers well-being only through a relational route, not through the hardware: smart gym kit via brand love (W7221082334 2026-10); AR personas via bodily synchrony and bonding (W7250004799 2026-12).
+- Green/moral framing underperforms health, taste, warmth and quality framing, and can backfire (W7226018155 2026-11; W7241946983, W7242245005 2026-12).
 
 ## Emerging threads
-- Nicotine research moving demand-side: from prevalence to intensity (W7223008126), to pre-initiation marketing exposure (W7224916875), to device interface design as an engagement engine (W7225230645 2026-11), with enforcement/illicit-supply modeling now the policy frontier (W7154486028 2026-10).
-- Lifecourse extremes entering the topic: avoidant feeding set in month one (W7224627412) and oral capability screening plus preventive-nutrition refusal among older adults (W7225292747, W7222525261 2026-10/11).
-- Anti-consumption's class boundary: reflective mortality and mindfulness push toward buying less (W7223010138, W7220360145), but cutting back erodes wellbeing for low-income households (W7222315143 2026-10), and hybrid-product buying raises wellbeing (W7225801646 2026-11).
-- Connected hardware sold as wellbeing: smart gym kit works via perceived value and brand love, not directly (W7221082334 2026-10) — same feature set regulators are citing in vapes.
-- Store social climate and need states as under-used levers: bystander-observed customer kindness tied to trust and commitment (W7225340314 2026-11); unmet needs trigger concrete construal that inflates perceived value (W7222560284 2026-10).
-- GLP-1 consumers remain a distinct, under-measured segment (W7213351764, W7214039691 2026-09); well-powered nulls entering behavior-change tech (W7223232846 2026-10).
+- Nicotine research has moved from product to political operation: astroturfed consultations (W7223845946), Article 5.3 definitional narrowing (W7242015530), face-to-face sampling reaching minors (W7241971112) — all 2026-10/12.
+- Ugly/upcycled produce moving from panels to real tills, with merchandising (display fullness) as an untested lever and store-to-store effect variance (W7250247082 2026-12).
+- Oral processing and texture as a lifecourse design constraint, now spanning toddlers (W7242480898) and older adults (W7225292747).
+- Well-being research broadening beyond consumption: financial stability and social support outweigh workplace levers (W7242582740); youth-defined support bypasses formal services (W7226789199).
+- Label research gaining a processing/format layer (fMRI, graded scales vs seals vs numbers) just as EU front-of-pack policy is contested (W7225612357 2026-11).
+- Household food waste at the ambiguous spoilage threshold driven by guilt and familiarity, not safety or cost (W7250214561 2026-12).
+- GLP-1 consumers still a distinct, under-measured segment (W7213351764, W7214039691 2026-09).
 
 ## Feature ideas already pitched
-- 2026-09-19: "The information-deficit model is dead" — awareness and free healthy food fail without pleasure, availability, ritual (W7202165920, W7213326632, W7206215832, W7213513131).
-- 2026-10-03: "Your satisfaction data isn't measuring satisfaction" — broken proxies (W7214937598, W7210275208, W7215031814, W7214439490).
-- 2026-10-31: "The green stack has hit saturation" — self-licensing, label clutter, motive skepticism, ESG dose (W7223183113, W7224129116, W7224137779, W7223696657, W7223275804).
-- 2026-11-14: "One engagement playbook, two verdicts" — app-style features sold as wellness in gyms, cited as addiction machinery in vapes (W7225230645, W7221082334, W7222560284). Fast Company, WIRED, MIT SMR, Marketing Brew.
-- Reserve for future runs: GLP-1 as a food-marketing regime change; the naturalness heuristic as de facto front-of-pack regulation (ingredient-count minimization vs reformulation); consumption as wellbeing infrastructure for low-income households; the aging mouth as a product-design constraint.
+- 2026-09-19: "The information-deficit model is dead."
+- 2026-10-03: "Your satisfaction data isn't measuring satisfaction" — broken proxies.
+- 2026-10-31: "The green stack has hit saturation" — self-licensing, label clutter, motive skepticism.
+- 2026-11-14: "One engagement playbook, two verdicts" — app-style features as wellness in gyms, addiction machinery in vapes (W7225230645, W7221082334, W7222560284). Fast Company, WIRED, MIT SMR, Marketing Brew.
+- 2026-12-12: "Working around the rules" — bot-flipped consultation, Article 5.3 narrowing, street sampling of minors (W7223845946, W7242015530, W7241971112). PRWeek, The Guardian, Politico Europe, The Drum.
+- Reserve for future runs: GLP-1 as a food-marketing regime change; the naturalness heuristic as de facto front-of-pack regulation; consumption as well-being infrastructure for low-income households; fast-decision channels (canteens, counters, kiosks) as the blind spot of all labeling policy.
