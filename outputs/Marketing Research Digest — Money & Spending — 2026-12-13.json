@@ -1,0 +1,395 @@
+{
+  "schema": 1,
+  "model": "claude-opus-5",
+  "run_date": "2026-12-13",
+  "days_back": 60,
+  "window_from": "2026-10-14",
+  "window_to": "2026-12-13",
+  "focus": "Money & Spending",
+  "topic": "money & spending",
+  "query": "\"financial decision\" OR saving OR debt OR spending OR \"buy now pay later\" OR \"credit card\" OR \"financial well-being\" OR \"mental accounting\" OR cryptocurrency",
+  "journals_searched": 177,
+  "journals_not_indexed": [
+    "Journal of Consumer Satisfaction, Dissatisfaction and Complaining Behavior",
+    "Journal of Services Research",
+    "Journal of Selling",
+    "Journal of Empirical Generalisations in Marketing Science",
+    "Journal of Public Relations Education",
+    "Asian Journal of Marketing (SING)",
+    "Journal of Marketing Trends",
+    "Admap",
+    "Kantar Perspectives / BrandZ",
+    "Marketing Science Institute Working Paper Series",
+    "Nielsen / NIQ Insights",
+    "Think with Google"
+  ],
+  "screening": {
+    "found": 57,
+    "not_research": 0,
+    "no_abstract": 7,
+    "off_topic": 1,
+    "already_covered": 23,
+    "over_journal_cap": 5,
+    "over_cap": 0,
+    "sent": 21
+  },
+  "primary_audience": "marketers and brand leaders",
+  "secondary_audience": "general readers and consumers",
+  "studies": [
+    {
+      "work_id": "W7250084209",
+      "headline": "Tap to pay, forget what you paid: contactless shoppers recall spending less accurately",
+      "the_study": "Two preregistered studies tested whether paying by card or contactless hurts memory for what you just spent. Study 1 was a mall-intercept survey asking shoppers to recall the amount immediately after a grocery transaction; Study 2 was a randomized field experiment in which participants were assigned a payment method for a routine shopping trip and asked to recall the total afterward. Card payers recalled their spending less accurately than cash payers — clearly so for immediate recall, and in the same direction but not statistically significant for delayed recall. Contactless payments also showed lower recall accuracy than cash on the preregistered test, but the effect faded once transaction size was controlled, and contactless did not reliably differ from PIN-verified cards. Notably, self-reported \"pain of paying\" did not explain the gap at all.",
+      "why_it_matters": "The dominant explanation for why cards loosen the purse strings — emotional pain of paying — did not hold up; the mechanism looks more like attention and memory encoding, which points toward different interventions for budgeting apps, receipts and checkout design.",
+      "story_angle_primary": "If the issue is encoding rather than emotional friction, banks and retail apps could test whether making the amount more attentionally salient at the moment of payment — a spoken total, a larger on-screen figure, an immediate push notification with the number — improves customers' spending awareness. That is a testable product hypothesis, not a proven fix: the effects here were small and inconsistent across delays.",
+      "story_angle_secondary": "If you tap your card and genuinely cannot remember what you just spent an hour later, that is a documented pattern, not personal sloppiness. People trying to stick to a budget may get more mileage from checking the number right after paying than from trying to \"feel\" the cost of a purchase.",
+      "caveats": "Effects were statistically clear mainly for immediate recall; the delayed-recall differences were non-significant, and the contactless effect attenuated with transaction amount controlled. Single-country grocery context, modest field samples, and short time horizon.",
+      "journal": "Journal of Consumer Behaviour",
+      "published": "2026-12-08",
+      "doi": "10.1002/cb.70287",
+      "paper_title": "Tapping Out: Payment Method and the Accuracy of Expenditure Recall",
+      "source_id": "S41958068"
+    },
+    {
+      "work_id": "W7239393353",
+      "headline": "In-store navigation doesn't speed shoppers up — it makes them stay longer and spend more",
+      "the_study": "Working with a mobile app provider and two retail stores, researchers analyzed how shoppers' use of an in-app in-store navigation (wayfinding) feature affected real shopping trips. Contrary to the worry that helping people find items faster would cut browsing and basket size, navigation users actually spent longer in store. It did not raise the likelihood of making a purchase at all — but among trips that converted, navigation users spent more money and bought more items. Oddly, the small group who used both pre-visit app search and in-store navigation showed an even longer trip but a lower purchase likelihood.",
+      "why_it_matters": "Retailers have resisted convenience features on the assumption that faster trips mean smaller baskets; this is early real-world evidence that wayfinding is a basket amplifier rather than a conversion tool, which changes how the feature should be targeted and measured.",
+      "story_angle_primary": "Stop evaluating in-store navigation on conversion metrics and start evaluating it on basket size among existing buyers — and consider pushing the feature to shoppers who have already committed to buying rather than to browsers. The combined pre-search-plus-navigation pattern deserves scrutiny before retailers bundle the two features by default.",
+      "story_angle_secondary": "The tool you use to shop faster may be quietly keeping you in the store longer. Shoppers using wayfinding apps appear to wander no less — they just find more things worth putting in the cart.",
+      "caveats": "Observational analysis of app usage rather than randomized assignment, so self-selection by heavier shoppers is hard to rule out entirely; only two stores and one app provider, who was a research collaborator; the dual-use (search plus navigation) subgroup was small.",
+      "journal": "Journal of Retailing",
+      "published": "2026-11-01",
+      "doi": "10.1016/j.jretai.2026.10.004",
+      "paper_title": "In-store navigation: Basket amplifier rather than conversion driver",
+      "source_id": "S159120381"
+    },
+    {
+      "work_id": "W7160142122",
+      "headline": "A S$15 late fee can equal a 75% monthly interest rate — and buy-now-pay-later escapes the cap entirely",
+      "the_study": "This analysis computed the effective monthly interest rate implied by the late-fee schedules of Singapore's three accredited buy-now-pay-later providers (Atome, Grab PayLater, SeaMoney SPayLater) across 17 ticket-size scenarios, benchmarking them against the 4% monthly ceiling that binds licensed moneylenders. In absolute dollars, BNPL late fees look modest. Expressed as rates, they range from roughly 1% to 75% per month on the deferred amount — the same S$15 Atome fee is 75% on a missed S$20 installment, 15% on S$100, and 4.5% on S$333. Because flat fees bind on dollar amount while statutory caps bind on rate, the smallest, most vulnerable balances carry by far the harshest effective pricing.",
+      "why_it_matters": "BNPL sits outside rate-cap regulation through legal classification — \"deferred payment,\" not a loan — rather than through any demonstrated consumer-protection advantage, and the flat-fee structure concentrates the cost on the smallest purchases.",
+      "story_angle_primary": "Any brand offering BNPL at checkout should understand the effective-rate math on its smallest ticket sizes, because this is precisely the framing regulators and journalists will use. The paper's proposed remedy — a capped flat administrative fee plus a percentage rate cap, plus mandatory credit bureau reporting — is a preview of where the policy conversation is heading.",
+      "story_angle_secondary": "Splitting a small purchase into four payments is where BNPL is most expensive if you slip. The flat late fee that feels trivial on a big-ticket item is brutal on a S$20 installment — the lower the balance, the worse the implied rate.",
+      "caveats": "This is a regulatory and calculation-based analysis, not a study of actual consumer behavior or default rates; it is calibrated to one jurisdiction and three providers, and draws on CFPB 2025 figures for loan stacking and borrower risk rather than Singapore-specific outcome data.",
+      "journal": "Journal of Consumer Policy",
+      "published": "2026-11-17",
+      "doi": "10.1007/s10603-026-09637-1",
+      "paper_title": "The Inverted Regulatory Perimeter in Singapore Buy-Now-Pay-Later",
+      "source_id": "S99990550"
+    },
+    {
+      "work_id": "W7250213213",
+      "headline": "People will spend extra money on a deliberately bad gift to punish a bad gift-giver",
+      "the_study": "Across six experiments, researchers tested what happens when someone receives a gift they find offensive or undesirable — a \"consumption-based offense.\" Recipients showed a consistent tendency to retaliate with a deliberately suboptimal return gift, and this impulse was strong enough that participants preferred to spend additional money on a poor gift rather than simply regift the item they had received. The tendency shrank when the original giver offered a plausible justification for the odd gift, and when the giver held higher social power over the recipient.",
+      "why_it_matters": "It reframes bad gift exchanges as retaliation rather than innocent misprediction, which means gift-giving failures can actively damage nascent relationships — and that explanation and framing at the point of giving may matter as much as the gift itself.",
+      "story_angle_primary": "For gifting categories and corporate gift programs, the message that accompanies a gift may do more work than the gift: an explicit rationale appears to defuse the offense response. Retailers could test gift-message prompts and \"why I chose this\" features — though these were scenario-based experiments, so the real-world size of the effect is unknown.",
+      "story_angle_secondary": "That regifting-adjacent urge to send someone a mediocre present after they gave you something insulting is a documented pattern — and people will pay real money to do it. Explaining your reasoning when you give an unusual gift may be the cheapest relationship insurance available.",
+      "caveats": "Six experiments using hypothetical gifting scenarios rather than observed exchanges; sample composition, size and country not specified in the abstract; measures reflect stated choices and intentions rather than real spending.",
+      "journal": "Journal of Consumer Marketing",
+      "published": "2026-12-11",
+      "doi": "10.1108/jcm-10-2024-7291",
+      "paper_title": "Gifting related consumption-based offense – an avenue for suboptimal gifting",
+      "source_id": "S165789823"
+    },
+    {
+      "work_id": "W7237040180",
+      "headline": "On GoFundMe, campaigns run by a friend raise nearly 50% more than campaigns run by the person in need",
+      "the_study": "Researchers analyzed 16,436 GoFundMe campaigns across 17 categories and found that campaigns organized by a third party on someone else's behalf raised about 48% more than campaigns the beneficiary set up for themselves, controlling for observable campaign characteristics. Four preregistered experiments traced the gap to what the authors call \"stewardship trust\" — donors' confidence that the need is genuine and the money will actually be spent as promised. The advantage shrank when the platform independently verified how funds were used, grew when concerns about misuse were made salient, and shrank again when self-organized campaigns published a detailed, itemized spending plan.",
+      "why_it_matters": "A structural feature that platforms display but rarely think about is quietly redistributing billions in charitable giving — and it penalizes exactly the people who have no one else to advocate for them.",
+      "story_angle_primary": "For fundraising platforms and nonprofits, this points to two cheap levers worth testing live: independent verification badges for fund use, and prompting self-organizers to post itemized budgets. Both appear to substitute for the credibility a third-party organizer confers, which suggests trust cues can be engineered rather than inherited.",
+      "story_angle_secondary": "If you are considering a crowdfunding appeal for yourself, the evidence suggests asking a friend or colleague to run it — or, failing that, publishing a line-by-line account of what the money will pay for. Donors are less moved by the story than by the sense that someone trustworthy is minding the money.",
+      "caveats": "The 16,436-campaign field study is correlational and conditional on observed controls — third-party organizers may differ in unmeasured ways (larger networks, stronger causes). The mediation evidence comes from preregistered but online experiments with hypothetical donation decisions, and the data are from a single US-centric platform.",
+      "journal": "Journal of Public Policy & Marketing",
+      "published": "2026-11-20",
+      "doi": "10.1177/07439156261512256",
+      "paper_title": "EXPRESS: The Third-Party Organizer Advantage in Donation-Based Crowdfunding: How Stewardship Trust Shapes Donor Behavior",
+      "source_id": "S37376905"
+    },
+    {
+      "work_id": "W7242539529",
+      "headline": "Half of a supermarket's food waste happens within two days of delivery — and customer campaigns barely touch it",
+      "the_study": "Researchers examined 219,032 product-level scanner waste records collected across all 52 stores of the Spanish chain Supermercados Masymas over 15 months (July 2024–September 2025), using a pre-post design around two consumer-facing interventions: an awareness campaign and a food-saving cooking workshop. Waste turned out to be extraordinarily concentrated across products (Gini = 0.875), and 52.9% of recorded waste value came from items discarded within 0–2 days of the most recent stock delivery for that SKU. Economic losses and waste volume fell 20.4% and 22.0% respectively for solid products during the intervention period, with significant improvements for liquids too, but the authors conclude that the structural driver sits upstream in ordering and inventory decisions, not with shoppers.",
+      "why_it_matters": "Retailers spending on shopper education to cut food waste may be aiming at the wrong end of the supply chain — more than half the losses appear to be ordering decisions, not consumer behavior.",
+      "story_angle_primary": "Grocery retailers already sitting on granular scanner data can replicate this diagnostic cheaply: calculate what share of waste value occurs within days of delivery, and identify the small set of SKUs driving most losses. The concentration finding implies that targeted ordering and replenishment fixes on a handful of products could outperform chain-wide sustainability campaigns — a hypothesis worth testing against the usual marketing-led approach.",
+      "story_angle_secondary": "The food rotting in supermarket bins is often not food shoppers failed to buy — it is food the store over-ordered and that never had a realistic chance of selling. That reframes what \"consumer food waste\" campaigns are really asking of customers.",
+      "caveats": "A single chain in a single country, with a pre-post design rather than a randomized control — so the observed declines cannot be cleanly attributed to the interventions versus seasonality or other concurrent changes. The retailer was a study partner, and the window is 15 months.",
+      "journal": "British Food Journal",
+      "published": "2026-12-04",
+      "doi": "10.1108/bfj-06-2026-1170",
+      "paper_title": "Retail food waste dynamics: evidence from scanner data in a Spanish supermarket chain",
+      "source_id": "S99313352"
+    },
+    {
+      "work_id": "W7242626322",
+      "headline": "Not all AI mistakes get caught: which chatbot errors users actually notice when money is on the line",
+      "the_study": "Using a credit card loss scenario — a high-stakes emergency where a customer needs fast, correct guidance — researchers ran a between-subjects experiment with a 5 (four error types plus no error) x 2 (post-hoc explanation present or absent) design to see when users recognize that an AI assistant is hallucinating. Factual inconsistencies and instruction inconsistencies triggered noticeably stronger hallucination perception than outright content fabrication or context inconsistency. Adding a post-hoc explanation of the AI's reasoning pushed users into more systematic, effortful processing, reduced reliance on mental shortcuts, and made them better at spotting that something was wrong.",
+      "why_it_matters": "Firms deploying generative AI in customer service are liable for the errors customers fail to catch — and the most dangerous errors are the confidently fabricated ones that users are least likely to question.",
+      "story_angle_primary": "For brands rolling out AI support in financial or safety-critical journeys, the actionable test is whether showing the assistant's reasoning improves error detection without tanking satisfaction or containment rates. Audit which error types your system produces most: fabrication appears to slip past users precisely because it reads as coherent.",
+      "story_angle_secondary": "When a chatbot gives you instructions during a crisis — a lost card, a fraud alert — the mistakes you are least likely to notice are the ones it invents wholesale, because invented details sound just as fluent as real ones. Slowing down and asking the system to explain its reasoning measurably improves your odds of catching it.",
+      "caveats": "A single scenario-based lab-style experiment with hypothetical situations rather than real financial emergencies; sample size and country are not reported in the abstract; measures are perceptions rather than observed downstream decisions or losses.",
+      "journal": "Internet Research",
+      "published": "2026-12-07",
+      "doi": "10.1108/intr-12-2025-2173",
+      "paper_title": "AI-generated error types in emergency self-service scenarios: the impact on hallucination perception and the moderating effect of post-hoc explanations",
+      "source_id": "S63576417"
+    },
+    {
+      "work_id": "W7240053032",
+      "headline": "The chairperson's personal reputation shows up in the share price — until regulators step in",
+      "the_study": "Analyzing 1,044 firm-year observations from Sri Lankan listed non-financial firms between 2017 and 2023, researchers built an index of chairperson \"goodwill\" and combined event studies with panel regressions, propensity score matching and a difference-in-differences design around institutional reforms. Positive reputation shocks for the chair drew favorable market reactions and negative shocks drew adverse ones, and stronger chairperson goodwill was associated with higher firm valuation, lower cost of equity and better stock liquidity. Notably, the valuation effect weakened after governance reforms and political transition — when formal institutions strengthened, investors leaned less on an individual's reputation.",
+      "why_it_matters": "It puts a price on leadership reputation as a balance-sheet-adjacent asset, and shows that its value is highest precisely where disclosure and enforcement are weakest.",
+      "story_angle_primary": "For corporate communications and investor relations leaders in emerging markets, this supports treating the chair's public standing as managed reputational capital with a measurable cost-of-equity payoff — while recognizing that the premium is a substitute for institutional trust and erodes as regulation improves.",
+      "story_angle_secondary": "Investors in less-regulated markets are effectively using a person as a proxy for trustworthy accounts — which is a reasonable heuristic and also a fragile one, since a single reputational shock moves the price.",
+      "caveats": "A single country with a relatively small listed market, over a period including COVID-19 and a sovereign debt crisis; the goodwill index is researcher-constructed and the panel results remain associational despite matching and DiD robustness checks.",
+      "journal": "International Journal of Emerging Markets",
+      "published": "2026-11-30",
+      "doi": "10.1108/ijoem-09-2025-2162",
+      "paper_title": "Chairperson goodwill as a priced reputational capital: evidence from Sri Lanka",
+      "source_id": "S116345831"
+    },
+    {
+      "work_id": "W7248829190",
+      "headline": "Keeping up with the ESG Joneses pays off — at least in China's stock market",
+      "the_study": "Researchers analyzed Chinese A-share listed firms from 2009 to 2023, using a text-mining model (BiTerm Topic Model) on companies' own business-scope disclosures to build networks of genuine competitors rather than relying on crude industry codes. They then measured how aggressively each firm responded to the ESG performance of its closest rivals. Firms that responded proactively to ESG peer pressure raised R&D spending, posted stronger core business performance later, and showed greater long-term development potential — with lower debt financing costs and accumulated reputational capital as the main channels.",
+      "why_it_matters": "It reframes ESG from a compliance cost into a competitive signal that moves real money: cheaper borrowing and more innovation spending. It also warns that an ESG rating read in isolation, without the peer benchmark it is implicitly scored against, can mislead investors and boards.",
+      "story_angle_primary": "For brand and sustainability leaders: the relevant ESG benchmark may not be your SIC code but the handful of companies that actually describe their business the way you do. Worth testing internally whether your ESG positioning is being judged against the right peer set — and whether finance teams can document a borrowing-cost benefit from it.",
+      "story_angle_secondary": "For readers who invest: a company's ESG score is a relative grade, not an absolute one, and a firm can look virtuous simply by sitting in a weak peer group. The study suggests ESG competition between rivals can push companies past symbolic gestures toward real spending on innovation.",
+      "caveats": "Single country (China) and a single listing category (A-share firms) with a distinctive institutional and ESG-governance environment; observational panel data, so causal claims rest on modeling assumptions; text-based competitor networks may miss informal or supply-chain rivalry; results depend on the particular ESG ratings used.",
+      "journal": "International Journal of Emerging Markets",
+      "published": "2026-12-08",
+      "doi": "10.1108/ijoem-06-2026-1747",
+      "paper_title": "ESG peer competition, strategic response and sustainable firm development: evidence from Chinese listed firms",
+      "source_id": "S116345831"
+    },
+    {
+      "work_id": "W7225264150",
+      "headline": "Fear of missing out and game-like trading apps aren't just nudges toward crypto — they may be prerequisites",
+      "the_study": "A survey of 208 individual cryptocurrency investors in Croatia tested which behavioral factors predict intention to invest further, combining structural equation modeling with necessary condition analysis. Fear of missing out and gamified trading features both significantly predicted investment intention, while overconfidence and a measure of crypto decision bias did not. The necessity analysis went further: without some level of FOMO and gamification, higher investment intention essentially did not occur in the sample.",
+      "why_it_matters": "It points to platform design and social urgency — not investor self-belief — as the engine of crypto appetite, which is directly relevant to how trading apps are built and how regulators scrutinize them.",
+      "story_angle_primary": "For financial marketers and fintech product teams: the finding implies that engagement mechanics (streaks, leaderboards, celebratory animations) and social urgency cues are doing heavy lifting in conversion. That's a double-edged test — worth measuring in live A/B tests, and worth anticipating as the exact feature set consumer-protection regulators are moving against.",
+      "story_angle_secondary": "For consumers: if your urge to buy crypto spikes when you see others cashing in, or when the app makes trading feel like a game, that's the documented pattern — not a sign of superior insight. Notably, investors' confidence in their own skill predicted nothing here.",
+      "caveats": "Cross-sectional survey, so no causal inference; measures stated investment intentions rather than observed trades or money actually deposited; single country (Croatia) with a modest sample (N=208); necessary condition analysis is a relatively novel technique and its conclusions are sensitive to measurement.",
+      "journal": "International Journal of Emerging Markets",
+      "published": "2026-11-06",
+      "doi": "10.1108/ijoem-05-2026-1482",
+      "paper_title": "Behavioral drivers of cryptocurrency investment intentions: an integrated PLS-SEM and NCA approach",
+      "source_id": "S116345831"
+    }
+  ],
+  "fact_check": [
+    {
+      "number": 1,
+      "work_id": "W7250084209",
+      "headline": "Tap to pay, forget what you paid: contactless shoppers recall spending less accurately",
+      "verdict": "minor",
+      "notes": "Design, two preregistered studies and the pattern of significant/non-significant results are reported faithfully. Two small issues: the mechanism claim goes slightly past what was tested, and the \"single-country\" caveat isn't verifiable from the abstract.",
+      "issues": [
+        {
+          "label": "Mechanism stated more firmly than tested",
+          "severity": "Minor",
+          "as_written": "the mechanism looks more like attention and memory encoding, which points toward different interventions for budgeting apps, receipts and checkout design",
+          "abstract_says": "Self‐reported pain of paying does not account for these differences and does not mediate the relationship between payment method and recall accuracy... We discuss implications for theories of attention, memory encoding, and consumer self‐regulation",
+          "problem": "The studies ruled out pain of paying but did not measure or test an attention/encoding mechanism; the abstract only says the authors discuss implications for those theories.",
+          "suggested_fix": "Reword to \"the authors argue the explanation may lie with attention and memory encoding, though that mechanism was not directly tested here\"."
+        },
+        {
+          "label": "Country of data not in abstract",
+          "severity": "Minor",
+          "as_written": "Single-country grocery context, modest field samples, and short time horizon.",
+          "abstract_says": "Study 1 uses a mall‐intercept design measuring recall immediately after a grocery transaction; Study 2 uses a randomised field experiment",
+          "problem": "The abstract never states a country or sample size, so the single-country and sample-size characterizations are unverifiable from abstract only.",
+          "suggested_fix": "Say the abstract does not report sample sizes or study location, rather than asserting a single-country context."
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "work_id": "W7239393353",
+      "headline": "In-store navigation doesn't speed shoppers up — it makes them stay longer and spend more",
+      "verdict": "accurate",
+      "notes": "Design, collaboration with the app provider and two stores, and all three result directions (longer duration, no effect on purchase likelihood, higher spend/items among converting trips, dual-use anomaly) match the abstract. Caveats appropriately note observational design and the partner relationship.",
+      "issues": []
+    },
+    {
+      "number": 3,
+      "work_id": "W7160142122",
+      "headline": "A S$15 late fee can equal a 75% monthly interest rate — and buy-now-pay-later escapes the cap entirely",
+      "verdict": "accurate",
+      "notes": "Provider names, 17 ticket-size scenarios, the 4% moneylender ceiling, the 1–75% range, the three worked examples and the proposed two-component remedy all match. Caveats correctly flag that this is a calculation/regulatory analysis, not behavioral data, and name the CFPB 2025 calibration.",
+      "issues": []
+    },
+    {
+      "number": 4,
+      "work_id": "W7250213213",
+      "headline": "People will spend extra money on a deliberately bad gift to punish a bad gift-giver",
+      "verdict": "minor",
+      "notes": "Six experiments, the core effect, and both boundary conditions (justification, giver power) are reported correctly. The only soft spot is asserting a hypothetical/scenario-based method that the abstract does not describe.",
+      "issues": [
+        {
+          "label": "Method detail not in abstract",
+          "severity": "Minor",
+          "as_written": "Six experiments using hypothetical gifting scenarios rather than observed exchanges; sample composition, size and country not specified in the abstract; measures reflect stated choices and intentions rather than real spending.",
+          "abstract_says": "With the help of six experiments, this research establishes the primary hypothesis, demonstrates the theoretical underpinning, eliminates alternate explanations and tests two boundary conditions.",
+          "problem": "The abstract gives no information about whether the experiments were scenario-based or involved real choices, so describing them as hypothetical is unverifiable from abstract only (even though the caveat is cautious in spirit).",
+          "suggested_fix": "State that the abstract does not specify experimental format, samples or incentives, rather than asserting the scenarios were hypothetical."
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "work_id": "W7237040180",
+      "headline": "On GoFundMe, campaigns run by a friend raise nearly 50% more than campaigns run by the person in need",
+      "verdict": "minor",
+      "notes": "Sample size, 17 categories, ~48% figure, four preregistered experiments and all three moderators are accurate. One consumer-facing line asserts a comparison (story vs. stewardship trust) the abstract never tested, and a couple of caveat details go beyond the abstract.",
+      "issues": [
+        {
+          "label": "Unsupported comparative claim",
+          "severity": "Moderate",
+          "as_written": "Donors are less moved by the story than by the sense that someone trustworthy is minding the money.",
+          "abstract_says": "Four preregistered experiments establish that the third-party advantage is mediated by stewardship trust, donors' confidence that a genuine need underlies the campaign and that funds will be managed responsibly and used as stated.",
+          "problem": "The research tested stewardship trust as a mediator of the organizer effect; it did not compare the persuasive weight of narrative content against trust cues, so the ranking is not supported.",
+          "suggested_fix": "Reword to \"donors' confidence that funds will be handled responsibly appears to be doing a lot of the work in this particular comparison\"."
+        },
+        {
+          "label": "\"Billions\" attributed to the organizer effect",
+          "severity": "Minor",
+          "as_written": "A structural feature that platforms display but rarely think about is quietly redistributing billions in charitable giving",
+          "abstract_says": "Donation-based crowdfunding raises billions of dollars each year for individuals facing medical bills, disaster losses, and other personal crises",
+          "problem": "The billions figure refers to total crowdfunding volume, not the amount shifted by organizer type; the study did not quantify aggregate redistribution.",
+          "suggested_fix": "Note that crowdfunding moves billions annually and that organizer type is associated with a sizeable per-campaign gap, without implying a measured aggregate transfer."
+        },
+        {
+          "label": "Experiment format and platform geography not in abstract",
+          "severity": "Minor",
+          "as_written": "The mediation evidence comes from preregistered but online experiments with hypothetical donation decisions, and the data are from a single US-centric platform.",
+          "abstract_says": "Four preregistered experiments establish that the third-party advantage is mediated by stewardship trust... In a field study of 16,436 GoFundMe campaigns across 17 categories",
+          "problem": "The abstract does not say the experiments were online or hypothetical, nor does it characterize GoFundMe campaign geography.",
+          "suggested_fix": "Limit the caveat to what the abstract supports: preregistered experiments of unspecified format, plus one platform."
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "work_id": "W7242539529",
+      "headline": "Half of a supermarket's food waste happens within two days of delivery — and customer campaigns barely touch it",
+      "verdict": "minor",
+      "notes": "All the numbers (219,032 records, 52 stores, 15 months, Gini 0.875, 52.9%, 20.4%/22.0%) match. The headline and \"why it matters\" push the authors' hedged conclusion about intervention reach and upstream inventory further than the abstract does.",
+      "issues": [
+        {
+          "label": "Headline understates the reported declines",
+          "severity": "Moderate",
+          "as_written": "Half of a supermarket's food waste happens within two days of delivery — and customer campaigns barely touch it",
+          "abstract_says": "Economic losses and waste volume declined by 20.4% and 22.0% for solid products, while liquid products showed statistically significant improvements. The findings highlight potential limits to the reach of consumer-facing interventions",
+          "problem": "\"Barely touch it\" conflicts with the digest's own body text reporting 20–22% declines during the intervention period; the abstract says only that there are potential limits to reach.",
+          "suggested_fix": "Reframe as \"— and the authors say consumer campaigns can only reach part of it\"."
+        },
+        {
+          "label": "Inventory inference stated as the authors' conclusion",
+          "severity": "Minor",
+          "as_written": "the authors conclude that the structural driver sits upstream in ordering and inventory decisions, not with shoppers",
+          "abstract_says": "The findings highlight potential limits to the reach of consumer-facing interventions and the relevance of upstream inventory decisions.",
+          "problem": "The abstract points to the relevance of upstream inventory decisions; it does not conclude that ordering is the structural driver or rule shoppers out, and the 0–2 day pattern is a correlation, not an attributed cause.",
+          "suggested_fix": "Say the authors point to upstream inventory decisions as highly relevant alongside limits on consumer-facing reach."
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "work_id": "W7242626322",
+      "headline": "Not all AI mistakes get caught: which chatbot errors users actually notice when money is on the line",
+      "verdict": "minor",
+      "notes": "The 5x2 between-subjects design, the credit card loss scenario and the error-type ranking are reported correctly. Two framing slips: perception of hallucination is repeatedly translated into actual detection ability, and the consumer angle attributes a user-initiated action the study did not test.",
+      "issues": [
+        {
+          "label": "Perception presented as detection accuracy",
+          "severity": "Minor",
+          "as_written": "made them better at spotting that something was wrong",
+          "abstract_says": "Post-hoc explanations significantly enhanced users' systematic processing, reduced heuristic reliance and strengthened users' hallucination perception.",
+          "problem": "The outcome is self-reported hallucination perception, not verified accuracy at identifying errors; \"better at spotting\" implies a detection-accuracy measure.",
+          "suggested_fix": "Use \"raised users' sense that the answer might be hallucinated\"."
+        },
+        {
+          "label": "User-initiated explanation not tested",
+          "severity": "Moderate",
+          "as_written": "Slowing down and asking the system to explain its reasoning measurably improves your odds of catching it.",
+          "abstract_says": "a 5 (four error types + no error) × 2 (post-hoc explanations: with/without) design... Post-hoc explanations significantly enhanced users' systematic processing",
+          "problem": "The manipulation was whether the system supplied a post-hoc explanation, not whether users requested one, and the outcome was perception rather than catch rate; \"measurably improves your odds\" overstates both.",
+          "suggested_fix": "Reword to \"when the system supplied an explanation of its reasoning, participants were more likely to sense something was off\"."
+        },
+        {
+          "label": "Causal mechanism for fabrication not tested",
+          "severity": "Minor",
+          "as_written": "fabrication appears to slip past users precisely because it reads as coherent",
+          "abstract_says": "factual inconsistency and instruction inconsistency induced stronger hallucination perception than content fabrication and context inconsistency",
+          "problem": "The abstract reports that fabrication triggered weaker perception but offers no evidence that coherence or fluency is the reason.",
+          "suggested_fix": "Drop the \"because it reads as coherent\" explanation or label it as the authors' interpretation."
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "work_id": "W7240053032",
+      "headline": "The chairperson's personal reputation shows up in the share price — until regulators step in",
+      "verdict": "minor",
+      "notes": "Sample (1,044 firm-year observations, Sri Lankan listed non-financial firms, 2017–2023), methods and all result directions match. One story-angle line implies a causal payoff the abstract frames only as association, though the caveat does flag this.",
+      "issues": [
+        {
+          "label": "Associational result framed as a payoff",
+          "severity": "Minor",
+          "as_written": "treating the chair's public standing as managed reputational capital with a measurable cost-of-equity payoff",
+          "abstract_says": "Panel results show that stronger chairperson goodwill is linked to higher firm valuation, lower cost of equity and improved stock liquidity after controlling for firm and governance characteristics.",
+          "problem": "\"Payoff\" implies that managing the chair's reputation causes lower cost of equity; the abstract reports a link under controls, matching and DiD robustness checks only.",
+          "suggested_fix": "Change to \"an association with lower cost of equity that is worth monitoring\"."
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "work_id": "W7248829190",
+      "headline": "Keeping up with the ESG Joneses pays off — at least in China's stock market",
+      "verdict": "minor",
+      "notes": "Sample, period, BiTerm Topic Model method, outcomes and both channels match the abstract, and the caveats are well calibrated. Only the headline's \"stock market\" phrasing risks implying share-price returns.",
+      "issues": [
+        {
+          "label": "Headline implies share-price returns",
+          "severity": "Minor",
+          "as_written": "Keeping up with the ESG Joneses pays off — at least in China's stock market",
+          "abstract_says": "proactive responses to ESG peer competition significantly increase R&D investment, improve future core business performance, and enhance long-term development potential, primarily through lower debt financing costs and greater reputational capital",
+          "problem": "The outcomes are R&D spending, core business performance and financing costs among listed firms, not stock returns or market valuation; the headline could be read as a trading claim.",
+          "suggested_fix": "Reword to \"— at least among China's listed firms\"."
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "work_id": "W7225264150",
+      "headline": "Fear of missing out and game-like trading apps aren't just nudges toward crypto — they may be prerequisites",
+      "verdict": "minor",
+      "notes": "N=208 Croatian crypto investors, PLS-SEM plus NCA, and the significant/nonsignificant pattern are all correct, and caveats flag the intention-not-behavior limit. The marketer angle still slides from intention into conversion.",
+      "issues": [
+        {
+          "label": "Intention described as conversion",
+          "severity": "Minor",
+          "as_written": "engagement mechanics (streaks, leaderboards, celebratory animations) and social urgency cues are doing heavy lifting in conversion",
+          "abstract_says": "The results show that FOMO and gamified trading have significant positive effects on cryptocurrency investment intention",
+          "problem": "The outcome is self-reported investment intention in a cross-sectional survey, not conversion or observed trades; the specific mechanics listed are also not named in the abstract.",
+          "suggested_fix": "Say the survey links gamified trading features and FOMO to stated intention to invest further, and flag that conversion was not measured."
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "checked": 0,
+    "cached": 0,
+    "skipped": 10,
+    "skipped_reason": "",
+    "partial_reason": "",
+    "by_work": {}
+  },
+  "sections": {
+    "trends": "**Convergent findings**\n- Self-reported psychological constructs keep failing as explanations for money behavior, while objective or structural measures carry the weight. \"Tap to pay, forget what you paid\" (W7250084209) found that self-reported \"pain of paying\" explained none of the card-versus-cash gap, and \"Fear of missing out and game-like trading apps aren't just nudges toward crypto\" (W7225264150) found overconfidence predicted nothing. That is the same split the previous digest reported in \"Your customer's birthday says less about their spending than their cells do\" (W4410489939), where measured physiology beat how healthy people said they felt.\n- Platform and product architecture, not individual disposition, structures how spending escalates. W7225264150 goes further than the previous digest's \"Men who pay for attention online hide the spending even from themselves\" (W7225457690): where the OnlyFans study showed escalation following the platform's monetization devices in a stable sequence, the crypto study treats gamified features and social urgency as *necessary* conditions for higher investment intention, not merely contributing ones.\n- The food-sector story stays one of misattributed causes. \"Half of a supermarket's food waste happens within two days of delivery\" (W7242539529) and the previous run's \"Small food firms survived COVID by borrowing\" (W7225887020) — both in *British Food Journal* — each argue that the visible, headline-level explanation (shopper behavior; small-firm resilience) hides a structural driver sitting upstream in ordering or on the balance sheet.\n\n**Advances**\n- BNPL moves from psychology to pricing math. The previous digest's \"'Buy now, pay later' feels cheaper going in — and poorer for months afterward\" (W7225210307) showed the perceived cost of installment plans lingers; \"A S$15 late fee can equal a 75% monthly interest rate\" (W7160142122) supplies the hard-numbers complement — flat fees that bind on dollars rather than rates mean the smallest balances carry the harshest implied pricing, with the product exempt from rate caps by legal classification rather than by any protective feature. Together they give the BNPL beat both a felt cost and a priced one.\n- Firm-level finance as a consumer-money beat broadens from debt to reputation. W7225887020 established that small firms' headline performance can mask a financing tradeoff; \"The chairperson's personal reputation shows up in the share price\" (W7240053032) and \"Keeping up with the ESG Joneses pays off\" (W7248829190) both now price intangible reputational capital into cost of equity and cost of debt, with the first showing the premium shrinks as formal institutions strengthen.\n\n**Counterpoints**\n- The convenience-versus-basket assumption gets inverted. \"In-store navigation doesn't speed shoppers up\" (W7239393353) finds a tool designed to shorten trips lengthens them and lifts spend among converters — a direct counterpoint to the previous digest's broader theme of mechanics that win at the moment of sale and cost you later (W7225210307). Here the mechanic that was supposed to cost retailers money appears to make them some, though only on basket size, not conversion.\n\n**New themes**\n- Trust as an engineerable interface feature rather than an earned attribute: \"On GoFundMe, campaigns run by a friend raise nearly 50% more\" (W7237040180) shows verification badges and itemized budgets substituting for the credibility a third-party organizer confers — no counterpart in the previous digest.\n- Liability for AI errors customers never catch: \"Not all AI mistakes get caught\" (W7242626322) opens a new strand on generative AI inside financial customer journeys, with fabricated content the hardest error type for users to detect.",
+    "feature_pitch": "**The pattern:** Across this batch, the things that actually move money are interface and structural design choices, while the psychological constructs usually invoked to explain spending fail to predict anything. Pain of paying explained none of the card-versus-cash memory gap (\"Tap to pay, forget what you paid,\" W7250084209) and overconfidence explained none of crypto appetite, where gamified features and FOMO were effectively prerequisites (W7225264150); meanwhile a wayfinding feature lengthened trips and lifted baskets (W7239393353), a visible organizer field shifted GoFundMe totals by roughly 48% with verification badges and itemized budgets substituting for it (W7237040180), and simply showing an AI assistant's reasoning made users markedly better at catching its errors (W7242626322). Add the flat-fee structure that turns a S$15 charge into a 75% monthly rate on a small balance (W7160142122) and the thread is consistent: the screen, the fee schedule and the field layout are the behavior.\n\n**Why pitch this now:** Regulators on both sides of the Atlantic are shifting from disclosure rules to design rules — gamification features in trading apps, BNPL fee structures and credit reporting, and AI in financial customer service are all under active scrutiny — which means marketing and compliance teams are about to be judged on interface decisions they have historically treated as UX housekeeping.\n\n**Angle:** A reported feature arguing that consumer protection and marketing have both been aiming at mindsets while the money is actually decided by layout, defaults and fee arithmetic — with the testable implication that the cheapest interventions (a salient total, a reasoning panel, an itemized budget field) outperform education campaigns. Fits a business-strategy or fintech-policy readership, with a consumer cut for readers who want to know which design cues to distrust.\n\n**Potential headlines:**\n- The design choices that decide what you spend, from the tap screen to the fee schedule\n- Nobody feels the pain of paying anymore, and that was never the reason cards cost you more\n- Six research teams looked for willpower and found interface design instead\n\n**Potential outlets:**\n- **The Drum** — builds its coverage around creative and experience design; a feature arguing that wayfinding screens and payment interfaces outperform persuasion lands squarely in its wheelhouse.\n- **Harvard Business Review** — the managerial version of this argument (stop funding awareness campaigns, start auditing defaults and fee structures) suits its audience of executives allocating budget between the two.\n- **Financial Times** — the BNPL effective-rate math, gamified trading apps and AI error liability together form the kind of regulation-meets-product story FT runs for a finance readership.\n- **The Economist** — a natural fit for a piece connecting behavioral evidence to the regulatory shift from disclosure rules toward design rules, with international cases from Singapore, Croatia and Spain.",
+    "pitch_ideas": "- **Tap to pay, forget what you paid (Work ID W7250084209):** The orthodox \"pain of paying\" explanation for card overspending failed its own test — the mechanism looks like attention and memory encoding, which points at receipts, notifications and checkout screens as the fix, for a personal-finance column or a consumer-psychology explainer in a general-interest outlet (flag that effects were clear mainly for immediate recall).\n- **In-store navigation doesn't speed shoppers up (Work ID W7239393353):** Retailers have resisted convenience features for fear of shrinking baskets; the real-world evidence says wayfinding is a basket amplifier, not a conversion tool, and should be measured and targeted accordingly, for a retail trade explainer or a retail-tech news brief (note the observational design and two-store sample).\n- **A S$15 late fee can equal a 75% monthly interest rate (Work ID W7160142122):** Convert the flat BNPL late fee into an effective monthly rate and the smallest, most vulnerable balances carry the harshest pricing — the exact framing regulators are converging on, for a fintech-policy piece or a consumer-finance investigation (it is a calculation-based analysis, not a behavioral study).\n- **People will spend extra money on a deliberately bad gift (Work ID W7250213213):** Bad gifts provoke paid retaliation, and a stated rationale from the giver defuses it — a seasonal consumer-psychology piece with a practical corporate-gifting takeaway, for a general-interest lifestyle or psychology section plus a short trade brief on gift-message features (scenario-based experiments, so treat as mechanism).\n- **On GoFundMe, campaigns run by a friend raise nearly 50% more (Work ID W7237040180):** A structural platform field is quietly redistributing charitable giving against the people with nobody to advocate for them — and verification badges and itemized budgets appear to close the gap, for a nonprofit/philanthropy trade feature or a public-policy-minded general-interest piece.\n- **Half of a supermarket's food waste happens within two days of delivery (Work ID W7242539529):** More than half of recorded waste value is an ordering decision, not a shopper failure, which calls into question the whole genre of customer-facing food-waste campaigns, for a grocery trade explainer or a sustainability/business-of-food section (pre-post design, single chain).\n- **Not all AI mistakes get caught (Work ID W7242626322):** The chatbot errors customers are least likely to notice are the confidently fabricated ones, and showing the model's reasoning measurably improves detection — a liability story for brands deploying AI in financial journeys, for a CX/AI trade column or a consumer tech-explainer.\n- **The chairperson's personal reputation shows up in the share price (Work ID W7240053032):** Leadership reputation functions as priced capital — lower cost of equity, better liquidity — but only where institutions are weak, and the premium erodes as governance reforms land, for a corporate-governance or investor-relations trade outlet.\n- **Keeping up with the ESG Joneses pays off (Work ID W7248829190):** An ESG score is a relative grade against a peer set most firms never examine; firms that respond to close rivals' ESG performance raise R&D and borrow more cheaply, for a sustainability-business column or an investor-focused explainer on how to read ESG ratings.\n- **Fear of missing out and game-like trading apps aren't just nudges toward crypto (Work ID W7225264150):** FOMO and gamified features functioned as near-prerequisites for investment intention while self-assessed skill predicted nothing — a direct preview of the feature set consumer-protection regulators are targeting, for a fintech trade brief or a money-section consumer piece (small single-country survey, stated intentions only)."
+  }
+}

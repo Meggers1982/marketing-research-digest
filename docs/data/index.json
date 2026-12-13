@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 57,
+  "run_count": 58,
   "topics": [
     "advertising",
     "ai & marketing technology",
@@ -17,6 +17,16 @@
     "sustainability & ethical consumption"
   ],
   "runs": [
+    {
+      "id": "marketing-research-digest-money-spending-2026-12-13",
+      "title": "Marketing Research Digest — Money & Spending — 2026-12-13",
+      "topic": "money & spending",
+      "run_date": "2026-12-13",
+      "study_count": 10,
+      "total_issues": "14 (11 Minor, 3 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 82
+    },
     {
       "id": "marketing-research-digest-food-health-wellbeing-2026-12-12",
       "title": "Marketing Research Digest — Food, Health & Wellbeing — 2026-12-12",
