@@ -1,6 +1,6 @@
 {
   "generated_from": "outputs/*.json",
-  "run_count": 58,
+  "run_count": 59,
   "topics": [
     "advertising",
     "ai & marketing technology",
@@ -17,6 +17,16 @@
     "sustainability & ethical consumption"
   ],
   "runs": [
+    {
+      "id": "marketing-research-digest-public-relations-reputation-2026-12-15",
+      "title": "Marketing Research Digest — Public Relations & Reputation — 2026-12-15",
+      "topic": "public relations & reputation",
+      "run_date": "2026-12-15",
+      "study_count": 17,
+      "total_issues": "26 (15 Minor, 11 Moderate, 0 Major)",
+      "lead_count": 0,
+      "top_score": 78
+    },
     {
       "id": "marketing-research-digest-money-spending-2026-12-13",
       "title": "Marketing Research Digest — Money & Spending — 2026-12-13",

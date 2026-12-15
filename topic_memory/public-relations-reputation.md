@@ -1,23 +1,25 @@
 # Topic Memory: Public Relations & Reputation
-_Last updated: 2026-11-03_
+_Last updated: 2026-12-15_
 
 ## Established findings
-- Information-deficit communication underperforms: barriers to sustainable/stigmatized behavior are structural or social, not knowledge gaps — plastics opportunity constraints and preference for regulation (W7225111854, 2026-11), canteen convenience over eco-concern (W7223028679, 2026-10), stigma as market regulator (W7214428578, 2026-09), moral-orientation personas (W7214777517, 2026-09).
-- Brand meaning is co-created by parties the brand does not control: creators legitimated a new sports league (W7225053690, 2026-11); residents author place brands through ordinary life (W7202171291, 2026-08).
-- Formal apparatus underperforms visible behavior and real conditions: compliance leadership mediated 71% of governance effects (W7213244866, 2026-09); AI training null vs. organizational support (W7205004055, 2026-09); crisis playbooks diluted by legal/client pressure (W7203759226, 2026-08). Partial counterpoint: perceived access to ethics/equity resources mediated crisis leadership perceptions (W7211909650, 2026-09).
-- CSR/purpose communication is routinely audited against underlying conduct and found wanting — bidi CSR atop sub-minimum wages (W7220403023, 2026-10); a century of NFL "racelighting" (W7225126842, 2026-11).
+- Information-deficit communication underperforms; barriers are structural, material or social rather than knowledge gaps — plastics infrastructure and preference for regulation (W7225111854, 2026-11), canteen convenience (W7223028679, 2026-10), inaccessible internal comms formats (W7250368116, 2026-12), dog-friendly branding without access provision (W7249164945, 2026-12), bank derisking of lawful stigmatized work (W7243579249, 2026-12).
+- Legitimacy and credibility are conferred by third parties the brand does not control: creators legitimated a new league (W7225053690, 2026-11); chefs gatekeep cultivated meat (W7250218449, 2026-12); crowd-sourced fact-check flags out-trust professional ones (W7250391038, 2026-12). Nuance: reposting others' content forfeits engagement versus original authorship (W7153438301, 2026-12).
+- CSR/purpose credentials do not buy reputational insurance: no buffering of a preventable crisis regardless of CSR fit (W7242165874, 2026-12); a century of NFL "racelighting" (W7225126842, 2026-11); message format beats partner logo (W7223321733, 2026-10).
+- Formal apparatus generally underperforms visible behavior — compliance leadership (W7213244866), null AI training (W7205004055), non-operational PR AI codes (W7242564954, 2026-12) — with partial counterpoints where support or practice is sustained: ethics/equity resources (W7211909650), reflective ethics journaling moving DIT scores (W7236443614, 2026-11).
+- Corporate AI messaging is overwhelmingly instrumental and upbeat across sectors and regions (W7208830817, 2026-09; W7235868886, 2026-11).
 
 ## Emerging threads
-- AI in PR driven by competitive compulsion rather than demonstrated results, with governance left to individual discretion (W7222613543, 2026-10); efficiency case weakens sharply in under-resourced languages (W7221812755, 2026-10); builds on role-shift toward ethical stewardship (W7213310447, 2026-09).
-- Audience-side response to corporate AI talk is now being measured: instrumental AI messaging draws positive sentiment but less engagement; CSR framing removes the penalty (W7208830817, 2026-09).
-- Sustainability commitments as politically and structurally contingent: green packaging retreats under anti-climate populism (W7214508893, 2026-10); Scope 3 emissions structurally unmeasurable and inflated by supplier diversification (W7224156801, 2026-10); green ambition commercially neutral for scaling (W7224854055, 2026-10).
-- Message format may beat source identity in CSR persuasion — co-creation cues outperform NGO attribution (W7223321733, 2026-10). Watch for replication outside India/Facebook.
-- Epistemic credibility over emotional warmth in contested information environments — neutral factual pharma content outperformed positive framing (W7223996694, 2026-10).
-- Distribution and institutional capacity, not certification, as the bottleneck in origin branding ("terroir paradox," W7223808860, 2026-10).
-- Reputation as pre-crisis asset (heritage heuristic, W7214178032, 2026-09) and geopolitical positioning as reputation decision (full vs. partial market exit, W4414312759, 2026-08) — neither yet replicated.
-- Evidence base remains heavily single-country, cross-sectional, and increasingly non-Western (India, UAE, South Africa, Korea, Arab states, Türkiye, New Zealand).
+- AI has shifted from internal PR tool to external reputational threat and interface: deepfake corrections with accuracy nudges work and AI-drafted corrections can hold up (W7250232243, 2026-12); crisis chatbots where informal tone beats anthropomorphic design (W7242416061, 2026-12).
+- Source attribution of corrections may matter more than content; AI and government flags discounted by high-conspiracy audiences (W7250391038, 2026-12) — watch for replication outside single-country online experiments.
+- "Reputational risk" critically re-examined as a mechanism of exclusion rather than an asset to protect (W7243579249, 2026-12).
+- Policy-discourse layer of reputation: open-access rhetoric repurposed by large tech in AI/copyright submissions (W7248859197, 2026-12).
+- Place branding turning to institutional actors and renaming credibility: municipal official role typologies (W7250359676, 2026-12); euphemistic rebranding conditions (W7236063784, 2026-11).
+- Historical/archival PR scholarship strengthening — voluntary-sector origins of US PR (W7225811774, 2026-11) alongside W7225126842, W7236063784.
+- Reputation as a transferable individual asset: university brand awareness and graduate hiring intent (W7240238219, 2026-11).
+- Evidence base remains heavily single-country, qualitative or cross-sectional, and increasingly non-Western (Brazil, Colombia, Oman, Sweden, Italy, Russia, Gulf states).
 
 ## Feature ideas already pitched
-- 2026-10-06: "The paperwork of good conduct" — gap between documented and observed organization (W7213244866, W7205004055, W7203759226, W7213930759, W7220403023). Pitched to PRWeek, MIT Sloan Management Review, Raconteur, Fortune.
-- 2026-11-03: "Green claims outrunning the system behind them" — sustainability as political/logistical artifact, consumers preferring regulation to persuasion (W7214508893, W7224156801, W7225111854, W7223028679, W7224854055). Pitched to Marketing Week, Retail Dive, Bloomberg Green, Grist.
-- Not yet pitched, held for a future run: AI adoption in PR as competitive compulsion plus governance vacuum plus audience indifference (W7222613543, W7221812755, W7208830817) — pair with W7205004055/W7213310447 if a fourth study lands.
+- 2026-10-06: "The paperwork of good conduct" — documented versus observed organization (W7213244866, W7205004055, W7203759226, W7220403023). Pitched to PRWeek, MIT Sloan Management Review, Raconteur, Fortune.
+- 2026-11-03: "Green claims outrunning the system behind them" — sustainability as political/logistical artifact (W7214508893, W7224156801, W7225111854, W7223028679, W7224854055). Pitched to Marketing Week, Retail Dive, Bloomberg Green, Grist.
+- 2026-12-15: "Verification authority has collapsed and brands are improvising" — deepfake labeling, crisis chatbots, who-flags-it credibility, hollow AI codes, open-access inversion (W7250232243, W7242416061, W7250391038, W7242564954, W7248859197). Pitched to Nieman Lab, The Drum, Digiday, MIT Technology Review.
+- Not yet pitched, held for a future run: "symbolic inclusion versus material access" — inclusive brand promises, accessible internal comms and financial exclusion (W7249164945, W7250368116, W7243579249); needs one or two more studies to carry a feature.
